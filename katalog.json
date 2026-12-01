@@ -1,8 +1,8 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-01T14:44:30.708Z",
+ "updatedAt": "2026-12-01T16:37:36.482Z",
  "harmo": {
-  "fetchedAt": "2026-12-01T09:10:51.760Z",
+  "fetchedAt": "2026-12-01T15:37:23.761Z",
   "rows": [
    {
     "key": "2026-12-04|18:30|beerpong tournament vsem",
@@ -57,11 +57,11 @@
     "online": true
    },
    {
-    "key": "2026-12-15|17:30|podcast knajpa",
+    "key": "2026-12-15|17:15|podcast knajpa",
     "type": "Podcast Knajpa",
     "date": "2026-12-15",
-    "time": "17:30",
-    "terminRaw": "15.12.2026, 17:30 hod.",
+    "time": "17:15",
+    "terminRaw": "15.12.2026, 17:15 hod.",
     "speaker": "Václav Moravec, moderátor diskuzních pořadů & Michal Slavík a Michal Gross, moderátoři podcastu Knajpa",
     "title": "Podcast Knajpa LIVE",
     "place": "prezenčně",
@@ -150,7 +150,7 @@
   ]
  },
  "sis": {
-  "fetchedAt": "2026-12-01T14:44:23.608Z",
+  "fetchedAt": "2026-12-01T16:37:31.898Z",
   "rows": [
    {
     "id": null,
@@ -173,7 +173,7 @@
      "date": "2026-12-06",
      "time": "12:00"
     },
-    "seenAt": "2026-12-01T14:44:23.608Z"
+    "seenAt": "2026-12-01T16:37:31.898Z"
    },
    {
     "id": null,
@@ -196,7 +196,7 @@
      "date": "2026-12-06",
      "time": "17:00"
     },
-    "seenAt": "2026-12-01T14:44:23.608Z"
+    "seenAt": "2026-12-01T16:37:31.898Z"
    },
    {
     "id": null,
@@ -219,7 +219,7 @@
      "date": "2027-06-03",
      "time": "20:30"
     },
-    "seenAt": "2026-12-01T14:44:23.608Z"
+    "seenAt": "2026-12-01T16:37:31.898Z"
    },
    {
     "id": null,
@@ -242,7 +242,7 @@
      "date": "2026-12-24",
      "time": "20:00"
     },
-    "seenAt": "2026-12-01T14:44:23.608Z"
+    "seenAt": "2026-12-01T16:37:31.898Z"
    },
    {
     "id": null,
@@ -265,7 +265,7 @@
      "date": "2026-12-02",
      "time": "12:00"
     },
-    "seenAt": "2026-12-01T14:44:23.608Z"
+    "seenAt": "2026-12-01T16:37:31.898Z"
    },
    {
     "id": null,
@@ -288,7 +288,7 @@
      "date": "2026-12-03",
      "time": "12:00"
     },
-    "seenAt": "2026-12-01T14:44:23.608Z"
+    "seenAt": "2026-12-01T16:37:31.898Z"
    },
    {
     "id": null,
@@ -311,7 +311,7 @@
      "date": "2027-06-15",
      "time": "20:30"
     },
-    "seenAt": "2026-12-01T14:44:23.608Z"
+    "seenAt": "2026-12-01T16:37:31.898Z"
    },
    {
     "id": null,
@@ -334,7 +334,7 @@
      "date": "2026-12-04",
      "time": "10:30"
     },
-    "seenAt": "2026-12-01T14:44:23.608Z"
+    "seenAt": "2026-12-01T16:37:31.898Z"
    },
    {
     "id": null,
@@ -357,7 +357,7 @@
      "date": "2026-12-31",
      "time": "22:00"
     },
-    "seenAt": "2026-12-01T14:44:23.608Z"
+    "seenAt": "2026-12-01T16:37:31.898Z"
    },
    {
     "id": null,
@@ -380,7 +380,7 @@
      "date": "2027-05-17",
      "time": "20:30"
     },
-    "seenAt": "2026-12-01T14:44:23.608Z"
+    "seenAt": "2026-12-01T16:37:31.898Z"
    },
    {
     "id": null,
@@ -403,7 +403,7 @@
      "date": "2026-12-05",
      "time": "14:30"
     },
-    "seenAt": "2026-12-01T14:44:23.608Z"
+    "seenAt": "2026-12-01T16:37:31.898Z"
    },
    {
     "id": null,
@@ -426,7 +426,7 @@
      "date": "2026-12-08",
      "time": "20:30"
     },
-    "seenAt": "2026-12-01T14:44:23.608Z"
+    "seenAt": "2026-12-01T16:37:31.898Z"
    },
    {
     "id": null,
@@ -472,7 +472,7 @@
      "date": "2027-06-02",
      "time": "20:30"
     },
-    "seenAt": "2026-12-01T14:44:23.608Z"
+    "seenAt": "2026-12-01T16:37:31.898Z"
    },
    {
     "id": null,
@@ -495,7 +495,7 @@
      "date": "2026-12-12",
      "time": "10:30"
     },
-    "seenAt": "2026-12-01T14:44:23.608Z"
+    "seenAt": "2026-12-01T16:37:31.898Z"
    },
    {
     "id": null,
@@ -518,13 +518,13 @@
      "date": "2026-12-07",
      "time": "15:00"
     },
-    "seenAt": "2026-12-01T14:44:23.608Z"
+    "seenAt": "2026-12-01T16:37:31.898Z"
    },
    {
     "id": 6775,
     "name": "Diplomový seminář (DP/DPR)",
     "descrip": "Diplomový seminář - povinná účast pro studenty, kteří plánují zpracování diplomové práce (DP) nebo profesní diplomové práce (DPR). Přihlášení do 09. 12. 2026 (23:59). REALIZACE V BUDOVĚ VŠEM.",
-    "capacity": 147,
+    "capacity": 146,
     "signinFrom": {
      "date": "2026-09-01",
      "time": "20:00"
@@ -541,7 +541,7 @@
      "date": "2026-12-10",
      "time": "13:30"
     },
-    "seenAt": "2026-12-01T14:44:23.608Z"
+    "seenAt": "2026-12-01T16:37:31.898Z"
    },
    {
     "id": 6856,
@@ -564,7 +564,7 @@
      "date": "2026-12-10",
      "time": "13:30"
     },
-    "seenAt": "2026-12-01T14:44:23.608Z"
+    "seenAt": "2026-12-01T16:37:31.898Z"
    },
    {
     "id": 6801,
@@ -587,7 +587,7 @@
      "date": "2026-12-10",
      "time": "16:00"
     },
-    "seenAt": "2026-12-01T14:44:23.608Z"
+    "seenAt": "2026-12-01T16:37:31.898Z"
    },
    {
     "id": null,
@@ -610,7 +610,7 @@
      "date": "2026-12-10",
      "time": "19:30"
     },
-    "seenAt": "2026-12-01T13:22:55.242Z"
+    "seenAt": "2026-12-01T16:37:31.898Z"
    },
    {
     "id": 6762,
@@ -633,7 +633,7 @@
      "date": "2026-12-13",
      "time": "12:00"
     },
-    "seenAt": "2026-12-01T14:44:23.608Z"
+    "seenAt": "2026-12-01T16:37:31.898Z"
    },
    {
     "id": 6852,
@@ -656,7 +656,7 @@
      "date": "2026-12-14",
      "time": "15:00"
     },
-    "seenAt": "2026-12-01T14:44:23.608Z"
+    "seenAt": "2026-12-01T16:37:31.898Z"
    },
    {
     "id": 6857,
@@ -679,13 +679,13 @@
      "date": "2026-12-14",
      "time": "18:30"
     },
-    "seenAt": "2026-12-01T14:44:23.608Z"
+    "seenAt": "2026-12-01T16:37:31.898Z"
    },
    {
     "id": 6858,
     "name": "Václav Moravec a Bohumil Kartous živě na VŠEM: Buďte součástí natáčení podcastu Knajpa",
     "descrip": "Václav Moravec živě na VŠEM: Buďte součástí natáčení podcastu Knajpa. Termín konání: úterý 15. 12. 2026 (17:15 - 19:30). Podcast moderují Michal Gross a Michal Slavík. Přihlášení/odhlášení do pondělí 14. 12. 2026, 11:59 hod. Možnost uplatnit v rámci plnění studijní povinnosti - účast na 10 akcích v rámci přednáškových cyklů VŠEM a relevantní vyplnění ankety k akci v SIS VŠEM do 7 dnů. Docházku je",
-    "capacity": 189,
+    "capacity": 186,
     "signinFrom": {
      "date": "2026-12-01",
      "time": "12:00"
@@ -702,7 +702,7 @@
      "date": "2026-12-15",
      "time": "19:30"
     },
-    "seenAt": "2026-12-01T14:44:23.608Z"
+    "seenAt": "2026-12-01T16:37:31.898Z"
    },
    {
     "id": null,
@@ -771,7 +771,7 @@
      "date": "2027-04-06",
      "time": "20:30"
     },
-    "seenAt": "2026-12-01T14:44:23.608Z"
+    "seenAt": "2026-12-01T16:37:31.898Z"
    }
   ]
  }
