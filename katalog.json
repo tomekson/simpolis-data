@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-06T09:46:38.177Z",
+ "updatedAt": "2026-12-06T10:52:38.660Z",
  "harmo": {
   "fetchedAt": "2026-12-06T05:25:09.336Z",
   "rows": [
@@ -150,7 +150,7 @@
   ]
  },
  "sis": {
-  "fetchedAt": "2026-12-06T09:46:31.668Z",
+  "fetchedAt": "2026-12-06T10:52:31.852Z",
   "rows": [
    {
     "id": null,
@@ -173,7 +173,7 @@
      "date": "2026-12-06",
      "time": "12:00"
     },
-    "seenAt": "2026-12-06T09:46:31.668Z"
+    "seenAt": "2026-12-06T10:52:31.852Z"
    },
    {
     "id": null,
@@ -196,13 +196,13 @@
      "date": "2026-12-06",
      "time": "17:00"
     },
-    "seenAt": "2026-12-06T09:46:31.668Z"
+    "seenAt": "2026-12-06T10:52:31.852Z"
    },
    {
     "id": null,
     "name": "Ateliér VŠEM: Od frustrace k angažovanosti",
     "descrip": "Ateliér VŠEM. Termíny konání: 26. 10. 2026 (17:30 - 20:30) 03. 12. 2026 (17:30 - 20:30) 04. 02. 2027 (17:30 - 20:30) 01. 04. 2027 (17:30 - 20:30) 03. 06. 2027 (17:30 - 20:30) Lektor: Mgr. Julie Kaletová. Ateliéry VŠEM vytváří paralelní linii k běžnému studiu – umožňují zažít něco, co se do klasické přednášky zpravidla nevejde: osobní zkušenost, hlubokou interakci a prostor pro vlastní hledání. Pre",
-    "capacity": 12,
+    "capacity": 13,
     "signinFrom": {
      "date": "2026-09-15",
      "time": "08:00"
@@ -219,7 +219,7 @@
      "date": "2027-06-03",
      "time": "20:30"
     },
-    "seenAt": "2026-12-06T09:46:31.668Z"
+    "seenAt": "2026-12-06T10:52:31.852Z"
    },
    {
     "id": null,
@@ -242,7 +242,7 @@
      "date": "2026-12-24",
      "time": "20:00"
     },
-    "seenAt": "2026-12-06T09:46:31.668Z"
+    "seenAt": "2026-12-06T10:52:31.852Z"
    },
    {
     "id": null,
@@ -265,7 +265,7 @@
      "date": "2027-06-15",
      "time": "20:30"
     },
-    "seenAt": "2026-12-06T09:46:31.668Z"
+    "seenAt": "2026-12-06T10:52:31.852Z"
    },
    {
     "id": null,
@@ -288,7 +288,7 @@
      "date": "2026-12-31",
      "time": "22:00"
     },
-    "seenAt": "2026-12-06T09:46:31.668Z"
+    "seenAt": "2026-12-06T10:52:31.852Z"
    },
    {
     "id": null,
@@ -311,7 +311,7 @@
      "date": "2027-05-17",
      "time": "20:30"
     },
-    "seenAt": "2026-12-06T09:46:31.668Z"
+    "seenAt": "2026-12-06T10:52:31.852Z"
    },
    {
     "id": null,
@@ -334,7 +334,7 @@
      "date": "2026-12-08",
      "time": "20:30"
     },
-    "seenAt": "2026-12-06T09:46:31.668Z"
+    "seenAt": "2026-12-06T10:52:31.852Z"
    },
    {
     "id": null,
@@ -380,7 +380,7 @@
      "date": "2027-06-02",
      "time": "20:30"
     },
-    "seenAt": "2026-12-06T09:46:31.668Z"
+    "seenAt": "2026-12-06T10:52:31.852Z"
    },
    {
     "id": null,
@@ -403,7 +403,7 @@
      "date": "2026-12-12",
      "time": "10:30"
     },
-    "seenAt": "2026-12-06T09:46:31.668Z"
+    "seenAt": "2026-12-06T10:52:31.852Z"
    },
    {
     "id": null,
@@ -426,7 +426,7 @@
      "date": "2026-12-07",
      "time": "15:00"
     },
-    "seenAt": "2026-12-06T09:46:31.668Z"
+    "seenAt": "2026-12-06T10:52:31.852Z"
    },
    {
     "id": 6775,
@@ -449,7 +449,7 @@
      "date": "2026-12-10",
      "time": "13:30"
     },
-    "seenAt": "2026-12-06T09:46:31.668Z"
+    "seenAt": "2026-12-06T10:52:31.852Z"
    },
    {
     "id": 6856,
@@ -472,13 +472,13 @@
      "date": "2026-12-10",
      "time": "13:30"
     },
-    "seenAt": "2026-12-06T09:46:31.668Z"
+    "seenAt": "2026-12-06T10:52:31.852Z"
    },
    {
     "id": 6801,
     "name": "Seminář BPR",
     "descrip": "Seminář k Bakalářskému projektu (seminář zahrnuje informace k Praktické práci i ke Klauzurní práci, student absolvuje pouze jeden termín). Přihlášení možné do 9. 12. 2026 (23:59). REALIZACE ON-LINE PROSTŘEDNICTVÍM MS TEAMS, KDY KÓD PRO PŘIHLÁŠENÍ DO TÝMU MÁ STUDENT K DISPOZICI V PORTÁLU STUDENTA VŠEM NEJPOZDĚJI V DEN KONÁNÍ AKCE.",
-    "capacity": 127,
+    "capacity": 126,
     "signinFrom": {
      "date": "2026-09-01",
      "time": "20:00"
@@ -495,7 +495,7 @@
      "date": "2026-12-10",
      "time": "16:00"
     },
-    "seenAt": "2026-12-06T09:46:31.668Z"
+    "seenAt": "2026-12-06T10:52:31.852Z"
    },
    {
     "id": 6850,
@@ -518,7 +518,7 @@
      "date": "2026-12-10",
      "time": "19:30"
     },
-    "seenAt": "2026-12-06T08:52:15.829Z"
+    "seenAt": "2026-12-06T10:52:31.852Z"
    },
    {
     "id": 6762,
@@ -541,7 +541,7 @@
      "date": "2026-12-13",
      "time": "12:00"
     },
-    "seenAt": "2026-12-06T09:46:31.668Z"
+    "seenAt": "2026-12-06T10:52:31.852Z"
    },
    {
     "id": null,
@@ -564,7 +564,7 @@
      "date": "2026-12-14",
      "time": "15:00"
     },
-    "seenAt": "2026-12-06T09:46:31.668Z"
+    "seenAt": "2026-12-06T10:52:31.852Z"
    },
    {
     "id": 6857,
@@ -587,13 +587,13 @@
      "date": "2026-12-14",
      "time": "18:30"
     },
-    "seenAt": "2026-12-06T09:46:31.668Z"
+    "seenAt": "2026-12-06T10:52:31.852Z"
    },
    {
     "id": 6858,
     "name": "Václav Moravec v podcastu Knajpa živě na VŠEM",
     "descrip": "Václav Moravec živě na VŠEM: Buďte součástí natáčení podcastu Knajpa. Termín konání: úterý 15. 12. 2026 (17:15 - 20:00). Podcast moderují Michal Gross a Michal Slavík. Přihlášení/odhlášení do pondělí 14. 12. 2026, 11:59 hod. Možnost uplatnit v rámci plnění studijní povinnosti - účast na 10 akcích v rámci přednáškových cyklů VŠEM a relevantní vyplnění ankety k akci v SIS VŠEM do 7 dnů. Docházku je",
-    "capacity": 10,
+    "capacity": 8,
     "signinFrom": {
      "date": "2026-12-01",
      "time": "12:00"
@@ -610,7 +610,7 @@
      "date": "2026-12-15",
      "time": "20:00"
     },
-    "seenAt": "2026-12-06T09:46:31.668Z"
+    "seenAt": "2026-12-06T10:52:31.852Z"
    },
    {
     "id": 6758,
@@ -639,7 +639,7 @@
     "id": 6875,
     "name": "Praktický seminář k BPR",
     "descrip": "Praktický seminář k bakalářskému projektu, povinná účast na všech 3 termínech, které na sebe obsahově navazují. Seminář povede Ing. Kamila Tišlerová, Ph.D. Termíny konání: 15.01.2027, 29.01.2027, 12.02.2027 (vždy 9:00-12:00 hod.). REALIZACE V BUDOVĚ VŠEM.",
-    "capacity": 43,
+    "capacity": 42,
     "signinFrom": {
      "date": "2026-12-05",
      "time": "00:01"
@@ -656,7 +656,7 @@
      "date": "2027-02-12",
      "time": "12:00"
     },
-    "seenAt": "2026-12-06T09:46:31.668Z"
+    "seenAt": "2026-12-06T10:52:31.852Z"
    },
    {
     "id": 6860,
@@ -679,7 +679,7 @@
      "date": "2027-01-16",
      "time": "15:00"
     },
-    "seenAt": "2026-12-06T09:46:31.668Z"
+    "seenAt": "2026-12-06T10:52:31.852Z"
    },
    {
     "id": 6877,
@@ -702,7 +702,7 @@
      "date": "2027-01-17",
      "time": "11:00"
     },
-    "seenAt": "2026-12-06T09:46:31.668Z"
+    "seenAt": "2026-12-06T10:52:31.852Z"
    },
    {
     "id": 6876,
@@ -725,7 +725,7 @@
      "date": "2027-01-17",
      "time": "12:30"
     },
-    "seenAt": "2026-12-06T09:46:31.668Z"
+    "seenAt": "2026-12-06T10:52:31.852Z"
    },
    {
     "id": 6878,
@@ -748,7 +748,7 @@
      "date": "2027-01-21",
      "time": "13:30"
     },
-    "seenAt": "2026-12-06T09:46:31.668Z"
+    "seenAt": "2026-12-06T10:52:31.852Z"
    },
    {
     "id": 6874,
@@ -771,7 +771,7 @@
      "date": "2027-03-14",
      "time": "16:00"
     },
-    "seenAt": "2026-12-06T09:46:31.668Z"
+    "seenAt": "2026-12-06T10:52:31.852Z"
    },
    {
     "id": 6872,
@@ -794,7 +794,7 @@
      "date": "2027-03-13",
      "time": "12:00"
     },
-    "seenAt": "2026-12-06T09:46:31.668Z"
+    "seenAt": "2026-12-06T10:52:31.852Z"
    },
    {
     "id": 6873,
@@ -817,7 +817,7 @@
      "date": "2027-03-21",
      "time": "20:00"
     },
-    "seenAt": "2026-12-06T09:46:31.668Z"
+    "seenAt": "2026-12-06T10:52:31.852Z"
    },
    {
     "id": null,
@@ -840,7 +840,7 @@
      "date": "2027-02-26",
      "time": "15:00"
     },
-    "seenAt": "2026-12-06T09:46:31.668Z"
+    "seenAt": "2026-12-06T10:52:31.852Z"
    },
    {
     "id": null,
@@ -863,7 +863,7 @@
      "date": "2027-03-21",
      "time": "15:00"
     },
-    "seenAt": "2026-12-06T09:46:31.668Z"
+    "seenAt": "2026-12-06T10:52:31.852Z"
    },
    {
     "id": null,
@@ -886,7 +886,7 @@
      "date": "2027-04-06",
      "time": "20:30"
     },
-    "seenAt": "2026-12-06T09:46:31.668Z"
+    "seenAt": "2026-12-06T10:52:31.852Z"
    },
    {
     "id": null,
@@ -909,7 +909,7 @@
      "date": "2027-04-26",
      "time": "15:00"
     },
-    "seenAt": "2026-12-06T09:46:31.668Z"
+    "seenAt": "2026-12-06T10:52:31.852Z"
    }
   ]
  }
