@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-07T08:33:40.831Z",
+ "updatedAt": "2026-12-07T09:33:50.934Z",
  "harmo": {
   "fetchedAt": "2026-12-07T06:08:16.082Z",
   "rows": [
@@ -150,7 +150,7 @@
   ]
  },
  "sis": {
-  "fetchedAt": "2026-12-07T08:33:33.405Z",
+  "fetchedAt": "2026-12-07T09:33:48.903Z",
   "rows": [
    {
     "id": null,
@@ -173,7 +173,7 @@
      "date": "2027-06-03",
      "time": "20:30"
     },
-    "seenAt": "2026-12-07T08:33:33.405Z"
+    "seenAt": "2026-12-07T09:33:48.903Z"
    },
    {
     "id": null,
@@ -196,7 +196,7 @@
      "date": "2026-12-24",
      "time": "20:00"
     },
-    "seenAt": "2026-12-07T08:33:33.405Z"
+    "seenAt": "2026-12-07T09:33:48.903Z"
    },
    {
     "id": null,
@@ -219,7 +219,7 @@
      "date": "2027-06-15",
      "time": "20:30"
     },
-    "seenAt": "2026-12-07T08:33:33.405Z"
+    "seenAt": "2026-12-07T09:33:48.903Z"
    },
    {
     "id": null,
@@ -242,7 +242,7 @@
      "date": "2026-12-31",
      "time": "22:00"
     },
-    "seenAt": "2026-12-07T08:33:33.405Z"
+    "seenAt": "2026-12-07T09:33:48.903Z"
    },
    {
     "id": null,
@@ -265,7 +265,7 @@
      "date": "2027-05-17",
      "time": "20:30"
     },
-    "seenAt": "2026-12-07T08:33:33.405Z"
+    "seenAt": "2026-12-07T09:33:48.903Z"
    },
    {
     "id": null,
@@ -288,7 +288,7 @@
      "date": "2026-12-08",
      "time": "20:30"
     },
-    "seenAt": "2026-12-07T08:33:33.405Z"
+    "seenAt": "2026-12-07T09:33:48.903Z"
    },
    {
     "id": null,
@@ -334,7 +334,7 @@
      "date": "2027-06-02",
      "time": "20:30"
     },
-    "seenAt": "2026-12-07T08:33:33.405Z"
+    "seenAt": "2026-12-07T09:33:48.903Z"
    },
    {
     "id": null,
@@ -357,7 +357,7 @@
      "date": "2026-12-12",
      "time": "10:30"
     },
-    "seenAt": "2026-12-07T08:33:33.405Z"
+    "seenAt": "2026-12-07T09:33:48.903Z"
    },
    {
     "id": null,
@@ -380,7 +380,7 @@
      "date": "2026-12-07",
      "time": "15:00"
     },
-    "seenAt": "2026-12-07T08:33:33.405Z"
+    "seenAt": "2026-12-07T09:33:48.903Z"
    },
    {
     "id": 6775,
@@ -403,13 +403,13 @@
      "date": "2026-12-10",
      "time": "13:30"
     },
-    "seenAt": "2026-12-07T08:33:33.405Z"
+    "seenAt": "2026-12-07T09:33:48.903Z"
    },
    {
     "id": 6856,
     "name": "Studenti studentům: Jak na studium VŠEM",
     "descrip": "Zahájili jste aktuálně studium na VŠEM? Přijďte si poslechnout osvědčené rady od studentky 3. ročníku bakalářského studia v prezenční formě, Hanky Koppové. Během své prezentace z vlastní zkušenosti popíše jak efektivně plnit jednotlivé náležitosti studia, vysvětlí administraci studia a studentský informační systém z pohledu studenta a přidá osobní doporučení a tajné tipy. ÚČAST NENÍ PRO STUDENTY P",
-    "capacity": 137,
+    "capacity": 136,
     "signinFrom": {
      "date": "2026-11-27",
      "time": "00:01"
@@ -426,7 +426,7 @@
      "date": "2026-12-10",
      "time": "13:30"
     },
-    "seenAt": "2026-12-07T08:33:33.405Z"
+    "seenAt": "2026-12-07T09:33:48.903Z"
    },
    {
     "id": 6801,
@@ -449,7 +449,7 @@
      "date": "2026-12-10",
      "time": "16:00"
     },
-    "seenAt": "2026-12-07T08:33:33.405Z"
+    "seenAt": "2026-12-07T09:33:48.903Z"
    },
    {
     "id": null,
@@ -472,7 +472,7 @@
      "date": "2026-12-10",
      "time": "19:30"
     },
-    "seenAt": "2026-12-07T08:33:33.405Z"
+    "seenAt": "2026-12-07T09:33:48.903Z"
    },
    {
     "id": 6762,
@@ -518,13 +518,13 @@
      "date": "2026-12-13",
      "time": "12:00"
     },
-    "seenAt": "2026-12-07T08:33:33.405Z"
+    "seenAt": "2026-12-07T09:33:48.903Z"
    },
    {
     "id": null,
     "name": "Prezentace SP/ZP/PP/praxe prezenčně v budově VŠEM",
     "descrip": "Přihlášení na daný termín Prezentace SP/ZP/PP/praxe je podmíněno klasifikací písemné části práce od akademického pracovníka v SIS VŠEM/E-index (1 - 3) nebo klasifikace odborné praxe (ZP). Student s více klasifikovanými pracemi po přihlášení informuje IPC VŠEM, kterou z prací bude prezentovat.",
-    "capacity": 1,
+    "capacity": 0,
     "signinFrom": {
      "date": "2026-11-12",
      "time": "12:00"
@@ -541,7 +541,7 @@
      "date": "2026-12-14",
      "time": "15:00"
     },
-    "seenAt": "2026-12-07T08:33:33.405Z"
+    "seenAt": "2026-12-07T09:33:48.903Z"
    },
    {
     "id": 6857,
@@ -564,7 +564,7 @@
      "date": "2026-12-14",
      "time": "18:30"
     },
-    "seenAt": "2026-12-07T08:33:33.405Z"
+    "seenAt": "2026-12-07T09:33:48.903Z"
    },
    {
     "id": null,
@@ -587,7 +587,7 @@
      "date": "2026-12-15",
      "time": "20:00"
     },
-    "seenAt": "2026-12-07T08:33:33.405Z"
+    "seenAt": "2026-12-07T09:33:48.903Z"
    },
    {
     "id": 6758,
@@ -613,6 +613,29 @@
     "seenAt": "2026-12-07T07:08:26.361Z"
    },
    {
+    "id": null,
+    "name": "PA Daně a daňová politika (Bc./Ing.)",
+    "descrip": "Praktická aplikace. Termíny konání: 07.01.2027 (přednáška 09:00 - 12:00) 14.01.2027 (přednáška 09:00 - 12:00) 21.01.2027 (přednáška 09:00 - 12:00) 28.01.2027 (videocvičení 09:00 - 10:30) Vyučující: Ing. David Mareš, M.B.A., Ph.D. PŘIHLÁŠENÍ NA PA JE ZÁVAZNÉ S POVINNOU ÚČASTÍ, KTEROU STANOVUJE VYUČUJÍCÍ. Termíny praktické aplikace nesmí kolidovat s termíny výuky studijních předmětů, které má studen",
+    "capacity": 30,
+    "signinFrom": {
+     "date": "2026-12-17",
+     "time": "10:00"
+    },
+    "signinTo": {
+     "date": "2027-01-04",
+     "time": "12:00"
+    },
+    "start": {
+     "date": "2027-01-07",
+     "time": "09:00"
+    },
+    "end": {
+     "date": "2027-01-28",
+     "time": "10:30"
+    },
+    "seenAt": "2026-12-07T09:33:48.903Z"
+   },
+   {
     "id": 6875,
     "name": "Praktický seminář k BPR",
     "descrip": "Praktický seminář k bakalářskému projektu, povinná účast na všech 3 termínech, které na sebe obsahově navazují. Seminář povede Ing. Kamila Tišlerová, Ph.D. Termíny konání: 15.01.2027, 29.01.2027, 12.02.2027 (vždy 9:00-12:00 hod.). REALIZACE V BUDOVĚ VŠEM.",
@@ -633,7 +656,7 @@
      "date": "2027-02-12",
      "time": "12:00"
     },
-    "seenAt": "2026-12-07T08:33:33.405Z"
+    "seenAt": "2026-12-07T09:33:48.903Z"
    },
    {
     "id": 6860,
@@ -656,7 +679,7 @@
      "date": "2027-01-16",
      "time": "15:00"
     },
-    "seenAt": "2026-12-07T08:33:33.405Z"
+    "seenAt": "2026-12-07T09:33:48.903Z"
    },
    {
     "id": 6877,
@@ -679,7 +702,7 @@
      "date": "2027-01-17",
      "time": "11:00"
     },
-    "seenAt": "2026-12-07T08:33:33.405Z"
+    "seenAt": "2026-12-07T09:33:48.903Z"
    },
    {
     "id": 6876,
@@ -702,7 +725,7 @@
      "date": "2027-01-17",
      "time": "12:30"
     },
-    "seenAt": "2026-12-07T08:33:33.405Z"
+    "seenAt": "2026-12-07T09:33:48.903Z"
    },
    {
     "id": 6878,
@@ -725,7 +748,7 @@
      "date": "2027-01-21",
      "time": "13:30"
     },
-    "seenAt": "2026-12-07T08:33:33.405Z"
+    "seenAt": "2026-12-07T09:33:48.903Z"
    },
    {
     "id": 6874,
@@ -748,7 +771,7 @@
      "date": "2027-03-14",
      "time": "16:00"
     },
-    "seenAt": "2026-12-07T08:33:33.405Z"
+    "seenAt": "2026-12-07T09:33:48.903Z"
    },
    {
     "id": 6872,
@@ -771,7 +794,30 @@
      "date": "2027-03-13",
      "time": "12:00"
     },
-    "seenAt": "2026-12-07T08:33:33.405Z"
+    "seenAt": "2026-12-07T09:33:48.903Z"
+   },
+   {
+    "id": null,
+    "name": "PA Kryptoměny (Bc./Ing.)",
+    "descrip": "Praktická aplikace. Termíny konání: 19.02.2027 (přednáška 14:00 - 17:00) 26.02.2027 (přednáška 14:00 - 17:00) 05.03.2027 (přednáška 14:00 - 17:00) 12.03.2027 (přednáška 14:00 - 17:00) 19.03.2027 (videocvičení 13:00 - 14:30) Vyučující: Ing. et Mgr. Václav Baroch, Ph.D. PŘIHLÁŠENÍ NA PA JE ZÁVAZNÉ S POVINNOU ÚČASTÍ, KTEROU STANOVUJE VYUČUJÍCÍ. Termíny praktické aplikace nesmí kolidovat s termíny výu",
+    "capacity": 30,
+    "signinFrom": {
+     "date": "2026-12-17",
+     "time": "10:00"
+    },
+    "signinTo": {
+     "date": "2027-02-16",
+     "time": "12:00"
+    },
+    "start": {
+     "date": "2027-02-19",
+     "time": "14:00"
+    },
+    "end": {
+     "date": "2027-03-19",
+     "time": "14:30"
+    },
+    "seenAt": "2026-12-07T09:33:48.903Z"
    },
    {
     "id": 6873,
@@ -794,7 +840,7 @@
      "date": "2027-03-21",
      "time": "20:00"
     },
-    "seenAt": "2026-12-07T08:33:33.405Z"
+    "seenAt": "2026-12-07T09:33:48.903Z"
    },
    {
     "id": null,
@@ -817,30 +863,7 @@
      "date": "2027-02-26",
      "time": "15:00"
     },
-    "seenAt": "2026-12-07T08:33:33.405Z"
-   },
-   {
-    "id": null,
-    "name": "Prezentace odborných praxí (prezenčně v budově VŠEM)",
-    "descrip": "Přihlášení na daný termín Prezentací odborných praxí je podmíněno klasifikací odborné praxe (ZP).",
-    "capacity": 15,
-    "signinFrom": {
-     "date": "2026-12-10",
-     "time": "10:00"
-    },
-    "signinTo": {
-     "date": "2027-02-16",
-     "time": "23:59"
-    },
-    "start": {
-     "date": "2027-02-26",
-     "time": "09:00"
-    },
-    "end": {
-     "date": "2027-02-26",
-     "time": "15:00"
-    },
-    "seenAt": "2026-12-06T20:54:21.064Z"
+    "seenAt": "2026-12-07T09:33:48.903Z"
    },
    {
     "id": null,
@@ -863,30 +886,7 @@
      "date": "2027-03-21",
      "time": "15:00"
     },
-    "seenAt": "2026-12-07T08:33:33.405Z"
-   },
-   {
-    "id": null,
-    "name": "Prezentace odborných praxí (prezenčně v budově VŠEM)",
-    "descrip": "Přihlášení na daný termín Prezentací odborných praxí je podmíněno klasifikací odborné praxe (ZP).",
-    "capacity": 15,
-    "signinFrom": {
-     "date": "2026-12-10",
-     "time": "10:00"
-    },
-    "signinTo": {
-     "date": "2027-03-11",
-     "time": "23:59"
-    },
-    "start": {
-     "date": "2027-03-21",
-     "time": "09:00"
-    },
-    "end": {
-     "date": "2027-03-21",
-     "time": "15:00"
-    },
-    "seenAt": "2026-12-06T20:54:21.064Z"
+    "seenAt": "2026-12-07T09:33:48.903Z"
    },
    {
     "id": null,
@@ -909,7 +909,7 @@
      "date": "2027-04-06",
      "time": "20:30"
     },
-    "seenAt": "2026-12-07T08:33:33.405Z"
+    "seenAt": "2026-12-07T09:33:48.903Z"
    },
    {
     "id": null,
@@ -932,30 +932,7 @@
      "date": "2027-04-26",
      "time": "15:00"
     },
-    "seenAt": "2026-12-07T08:33:33.405Z"
-   },
-   {
-    "id": null,
-    "name": "Prezentace odborných praxí (prezenčně v budově VŠEM)",
-    "descrip": "Přihlášení na daný termín Prezentací odborných praxí je podmíněno klasifikací odborné praxe (ZP).",
-    "capacity": 15,
-    "signinFrom": {
-     "date": "2026-12-10",
-     "time": "10:00"
-    },
-    "signinTo": {
-     "date": "2027-04-16",
-     "time": "23:59"
-    },
-    "start": {
-     "date": "2027-04-26",
-     "time": "09:00"
-    },
-    "end": {
-     "date": "2027-04-26",
-     "time": "15:00"
-    },
-    "seenAt": "2026-12-06T20:54:21.064Z"
+    "seenAt": "2026-12-07T09:33:48.903Z"
    }
   ]
  }
