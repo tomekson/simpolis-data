@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-07T10:34:10.230Z",
+ "updatedAt": "2026-12-07T12:01:47.656Z",
  "harmo": {
   "fetchedAt": "2026-12-07T06:08:16.082Z",
   "rows": [
@@ -150,7 +150,7 @@
   ]
  },
  "sis": {
-  "fetchedAt": "2026-12-07T10:34:03.171Z",
+  "fetchedAt": "2026-12-07T12:01:40.649Z",
   "rows": [
    {
     "id": null,
@@ -173,7 +173,7 @@
      "date": "2027-06-03",
      "time": "20:30"
     },
-    "seenAt": "2026-12-07T10:34:03.171Z"
+    "seenAt": "2026-12-07T12:01:40.649Z"
    },
    {
     "id": null,
@@ -196,7 +196,7 @@
      "date": "2026-12-24",
      "time": "20:00"
     },
-    "seenAt": "2026-12-07T10:34:03.171Z"
+    "seenAt": "2026-12-07T12:01:40.649Z"
    },
    {
     "id": null,
@@ -219,7 +219,7 @@
      "date": "2027-06-15",
      "time": "20:30"
     },
-    "seenAt": "2026-12-07T10:34:03.171Z"
+    "seenAt": "2026-12-07T12:01:40.649Z"
    },
    {
     "id": null,
@@ -242,7 +242,7 @@
      "date": "2026-12-31",
      "time": "22:00"
     },
-    "seenAt": "2026-12-07T10:34:03.171Z"
+    "seenAt": "2026-12-07T12:01:40.649Z"
    },
    {
     "id": null,
@@ -265,7 +265,7 @@
      "date": "2027-05-17",
      "time": "20:30"
     },
-    "seenAt": "2026-12-07T10:34:03.171Z"
+    "seenAt": "2026-12-07T12:01:40.649Z"
    },
    {
     "id": null,
@@ -288,7 +288,7 @@
      "date": "2026-12-08",
      "time": "20:30"
     },
-    "seenAt": "2026-12-07T10:34:03.171Z"
+    "seenAt": "2026-12-07T12:01:40.649Z"
    },
    {
     "id": null,
@@ -311,7 +311,7 @@
      "date": "2026-12-18",
      "time": "12:00"
     },
-    "seenAt": "2026-12-07T07:08:26.361Z"
+    "seenAt": "2026-12-07T12:01:40.649Z"
    },
    {
     "id": null,
@@ -334,7 +334,7 @@
      "date": "2027-06-02",
      "time": "20:30"
     },
-    "seenAt": "2026-12-07T10:34:03.171Z"
+    "seenAt": "2026-12-07T12:01:40.649Z"
    },
    {
     "id": null,
@@ -357,7 +357,7 @@
      "date": "2026-12-12",
      "time": "10:30"
     },
-    "seenAt": "2026-12-07T10:34:03.171Z"
+    "seenAt": "2026-12-07T12:01:40.649Z"
    },
    {
     "id": null,
@@ -380,7 +380,7 @@
      "date": "2026-12-07",
      "time": "15:00"
     },
-    "seenAt": "2026-12-07T10:34:03.171Z"
+    "seenAt": "2026-12-07T12:01:40.649Z"
    },
    {
     "id": 6775,
@@ -403,7 +403,7 @@
      "date": "2026-12-10",
      "time": "13:30"
     },
-    "seenAt": "2026-12-07T10:34:03.171Z"
+    "seenAt": "2026-12-07T12:01:40.649Z"
    },
    {
     "id": 6856,
@@ -426,7 +426,7 @@
      "date": "2026-12-10",
      "time": "13:30"
     },
-    "seenAt": "2026-12-07T10:34:03.171Z"
+    "seenAt": "2026-12-07T12:01:40.649Z"
    },
    {
     "id": 6801,
@@ -449,7 +449,7 @@
      "date": "2026-12-10",
      "time": "16:00"
     },
-    "seenAt": "2026-12-07T10:34:03.171Z"
+    "seenAt": "2026-12-07T12:01:40.649Z"
    },
    {
     "id": null,
@@ -495,7 +495,7 @@
      "date": "2026-12-13",
      "time": "12:00"
     },
-    "seenAt": "2026-12-07T10:34:03.171Z"
+    "seenAt": "2026-12-07T12:01:40.649Z"
    },
    {
     "id": null,
@@ -518,7 +518,7 @@
      "date": "2026-12-14",
      "time": "15:00"
     },
-    "seenAt": "2026-12-07T10:34:03.171Z"
+    "seenAt": "2026-12-07T12:01:40.649Z"
    },
    {
     "id": 6857,
@@ -541,7 +541,7 @@
      "date": "2026-12-14",
      "time": "18:30"
     },
-    "seenAt": "2026-12-07T10:34:03.171Z"
+    "seenAt": "2026-12-07T12:01:40.649Z"
    },
    {
     "id": null,
@@ -564,13 +564,13 @@
      "date": "2026-12-15",
      "time": "20:00"
     },
-    "seenAt": "2026-12-07T10:34:03.171Z"
+    "seenAt": "2026-12-07T12:01:40.649Z"
    },
    {
     "id": 6758,
     "name": "Prezentace SP/ZP/PP/praxe prezenčně v budově VŠEM",
     "descrip": "Přihlášení na daný termín Prezentace SP/ZP/PP/praxe je podmíněno klasifikací písemné části práce od akademického pracovníka v SIS VŠEM/E-index (1 - 3) nebo klasifikace odborné praxe (ZP). Student s více klasifikovanými pracemi po přihlášení informuje IPC VŠEM, kterou z prací bude prezentovat.",
-    "capacity": 12,
+    "capacity": 11,
     "signinFrom": {
      "date": "2026-07-31",
      "time": "09:00"
@@ -587,7 +587,7 @@
      "date": "2026-12-19",
      "time": "15:00"
     },
-    "seenAt": "2026-12-07T07:08:26.361Z"
+    "seenAt": "2026-12-07T12:01:40.649Z"
    },
    {
     "id": null,
@@ -610,7 +610,53 @@
      "date": "2027-01-28",
      "time": "10:30"
     },
-    "seenAt": "2026-12-07T10:34:03.171Z"
+    "seenAt": "2026-12-07T12:01:40.649Z"
+   },
+   {
+    "id": null,
+    "name": "PA Mezinárodní vztahy (Bc./Ing.)",
+    "descrip": "Praktická aplikace. Termíny konání: 09.01.2027 (13:00 - 16:00) 06.02.2027 (11:00 - 12:30) 20.02.2027 (13:00 - 16:00) Vyučující: PhDr. Ing. Petr Mašín, Ph.D., DBA PŘIHLÁŠENÍ NA PA JE ZÁVAZNÉ S POVINNOU ÚČASTÍ, KTEROU STANOVUJE VYUČUJÍCÍ. Termíny praktické aplikace nesmí kolidovat s termíny výuky studijních předmětů, které má student ve svém rozvrhu. Přihlášení/Odhlášení do: 3 dny před konáním PA (d",
+    "capacity": 30,
+    "signinFrom": {
+     "date": "2026-12-17",
+     "time": "10:00"
+    },
+    "signinTo": {
+     "date": "2027-01-06",
+     "time": "12:00"
+    },
+    "start": {
+     "date": "2027-01-09",
+     "time": "13:00"
+    },
+    "end": {
+     "date": "2027-02-20",
+     "time": "16:00"
+    },
+    "seenAt": "2026-12-07T12:01:40.649Z"
+   },
+   {
+    "id": null,
+    "name": "PA Právo ve sportu (Bc./Ing.)",
+    "descrip": "Praktická aplikace. Termíny konání: 09.01.2027 (13:00 - 16:00) 24.01.2027 (09:00 - 12:00) 06.02.2027 (15:00 - 16:30) Vyučující: JUDr. Denisa Kubová PŘIHLÁŠENÍ NA PA JE ZÁVAZNÉ S POVINNOU ÚČASTÍ, KTEROU STANOVUJE VYUČUJÍCÍ. Termíny praktické aplikace nesmí kolidovat s termíny výuky studijních předmětů, které má student ve svém rozvrhu. Přihlášení/Odhlášení do: 3 dny před konáním PA (do 12:00). Není",
+    "capacity": 30,
+    "signinFrom": {
+     "date": "2026-12-17",
+     "time": "10:00"
+    },
+    "signinTo": {
+     "date": "2027-01-06",
+     "time": "12:00"
+    },
+    "start": {
+     "date": "2027-01-09",
+     "time": "13:00"
+    },
+    "end": {
+     "date": "2027-02-06",
+     "time": "16:30"
+    },
+    "seenAt": "2026-12-07T12:01:40.649Z"
    },
    {
     "id": null,
@@ -633,13 +679,59 @@
      "date": "2027-02-13",
      "time": "12:00"
     },
-    "seenAt": "2026-12-07T10:34:03.171Z"
+    "seenAt": "2026-12-07T12:01:40.649Z"
+   },
+   {
+    "id": null,
+    "name": "PA Event marketing (Bc./Ing.)",
+    "descrip": "Praktická aplikace. Termíny konání: 10.01.2027 (přednáška 09:00 - 12:00) 23.01.2027 (videocvičení 13:00 - 14:30) 07.02.2027 (přednáška 09:00 - 12:00) Vyučující: Mgr. Kateřina Chvátalová, Ph.D. PŘIHLÁŠENÍ NA PA JE ZÁVAZNÉ S POVINNOU ÚČASTÍ, KTEROU STANOVUJE VYUČUJÍCÍ. Termíny praktické aplikace nesmí kolidovat s termíny výuky studijních předmětů, které má student ve svém rozvrhu. Přihlášení/Odhláše",
+    "capacity": 30,
+    "signinFrom": {
+     "date": "2026-12-17",
+     "time": "10:00"
+    },
+    "signinTo": {
+     "date": "2027-01-07",
+     "time": "12:00"
+    },
+    "start": {
+     "date": "2027-01-10",
+     "time": "09:00"
+    },
+    "end": {
+     "date": "2027-02-07",
+     "time": "12:00"
+    },
+    "seenAt": "2026-12-07T12:01:40.649Z"
+   },
+   {
+    "id": null,
+    "name": "PA Google analytics (Bc./Ing.)",
+    "descrip": "Praktická aplikace. Termíny konání: 10.01.2027 (13:00 - 16:00) 24.01.2027 (11:00 - 12:30) 07.02.2027 (09:00 - 12:00) Vyučující: Ing. Lenka Anna Moravec PŘIHLÁŠENÍ NA PA JE ZÁVAZNÉ S POVINNOU ÚČASTÍ, KTEROU STANOVUJE VYUČUJÍCÍ. Termíny praktické aplikace nesmí kolidovat s termíny výuky studijních předmětů, které má student ve svém rozvrhu. Přihlášení/Odhlášení do: 3 dny před konáním PA (do 12:00).",
+    "capacity": 30,
+    "signinFrom": {
+     "date": "2026-12-17",
+     "time": "10:00"
+    },
+    "signinTo": {
+     "date": "2027-02-04",
+     "time": "12:00"
+    },
+    "start": {
+     "date": "2027-01-10",
+     "time": "13:00"
+    },
+    "end": {
+     "date": "2027-02-07",
+     "time": "12:00"
+    },
+    "seenAt": "2026-12-07T12:01:40.649Z"
    },
    {
     "id": 6875,
     "name": "Praktický seminář k BPR",
     "descrip": "Praktický seminář k bakalářskému projektu, povinná účast na všech 3 termínech, které na sebe obsahově navazují. Seminář povede Ing. Kamila Tišlerová, Ph.D. Termíny konání: 15.01.2027, 29.01.2027, 12.02.2027 (vždy 9:00-12:00 hod.). REALIZACE V BUDOVĚ VŠEM.",
-    "capacity": 38,
+    "capacity": 37,
     "signinFrom": {
      "date": "2026-12-05",
      "time": "00:01"
@@ -656,7 +748,7 @@
      "date": "2027-02-12",
      "time": "12:00"
     },
-    "seenAt": "2026-12-07T10:34:03.171Z"
+    "seenAt": "2026-12-07T12:01:40.649Z"
    },
    {
     "id": 6860,
@@ -679,7 +771,7 @@
      "date": "2027-01-16",
      "time": "15:00"
     },
-    "seenAt": "2026-12-07T10:34:03.171Z"
+    "seenAt": "2026-12-07T12:01:40.649Z"
    },
    {
     "id": 6877,
@@ -702,7 +794,7 @@
      "date": "2027-01-17",
      "time": "11:00"
     },
-    "seenAt": "2026-12-07T10:34:03.171Z"
+    "seenAt": "2026-12-07T12:01:40.649Z"
    },
    {
     "id": 6876,
@@ -725,7 +817,7 @@
      "date": "2027-01-17",
      "time": "12:30"
     },
-    "seenAt": "2026-12-07T10:34:03.171Z"
+    "seenAt": "2026-12-07T12:01:40.649Z"
    },
    {
     "id": 6878,
@@ -748,7 +840,7 @@
      "date": "2027-01-21",
      "time": "13:30"
     },
-    "seenAt": "2026-12-07T10:34:03.171Z"
+    "seenAt": "2026-12-07T12:01:40.649Z"
    },
    {
     "id": null,
@@ -771,7 +863,7 @@
      "date": "2027-03-21",
      "time": "10:30"
     },
-    "seenAt": "2026-12-07T10:34:03.171Z"
+    "seenAt": "2026-12-07T12:01:40.649Z"
    },
    {
     "id": null,
@@ -794,7 +886,30 @@
      "date": "2027-03-14",
      "time": "16:30"
     },
-    "seenAt": "2026-12-07T10:34:03.171Z"
+    "seenAt": "2026-12-07T12:01:40.649Z"
+   },
+   {
+    "id": null,
+    "name": "PA Mentální hygiena (Bc./Ing.)",
+    "descrip": "Praktická aplikace. Termíny konání: 07.02.2027 (09:00 - 12:00) 21.02.2027 (09:00 - 12:00) 07.03.2027 (09:00 - 10:30) Vyučující: Mgr. Petra Kafková, MBA, MBE PŘIHLÁŠENÍ NA PA JE ZÁVAZNÉ S POVINNOU ÚČASTÍ, KTEROU STANOVUJE VYUČUJÍCÍ. Termíny praktické aplikace nesmí kolidovat s termíny výuky studijních předmětů, které má student ve svém rozvrhu. Přihlášení/Odhlášení do: 3 dny před konáním PA (do 12:",
+    "capacity": 30,
+    "signinFrom": {
+     "date": "2026-12-17",
+     "time": "10:00"
+    },
+    "signinTo": {
+     "date": "2027-02-04",
+     "time": "12:00"
+    },
+    "start": {
+     "date": "2027-02-07",
+     "time": "09:00"
+    },
+    "end": {
+     "date": "2027-03-07",
+     "time": "10:30"
+    },
+    "seenAt": "2026-12-07T12:01:40.649Z"
    },
    {
     "id": null,
@@ -817,7 +932,7 @@
      "date": "2027-03-21",
      "time": "12:30"
     },
-    "seenAt": "2026-12-07T10:34:03.171Z"
+    "seenAt": "2026-12-07T12:01:40.649Z"
    },
    {
     "id": null,
@@ -840,7 +955,7 @@
      "date": "2027-03-07",
      "time": "12:30"
     },
-    "seenAt": "2026-12-07T10:34:03.171Z"
+    "seenAt": "2026-12-07T12:01:40.649Z"
    },
    {
     "id": 6874,
@@ -863,13 +978,13 @@
      "date": "2027-03-14",
      "time": "16:00"
     },
-    "seenAt": "2026-12-07T10:34:03.171Z"
+    "seenAt": "2026-12-07T12:01:40.649Z"
    },
    {
     "id": 6872,
     "name": "Praktický seminář k BPR",
     "descrip": "Praktický seminář k bakalářskému projektu, povinná účast na všech 3 termínech, které na sebe obsahově navazují. Seminář povede Ing. Dagmar Čámská, Ph.D. Termíny konání: 13.02.2027, 27.02.2027, 13.03.2027 (vždy 09:00 - 12:00 hod.). REALIZACE V BUDOVĚ VŠEM.",
-    "capacity": 39,
+    "capacity": 38,
     "signinFrom": {
      "date": "2026-12-05",
      "time": "00:01"
@@ -886,7 +1001,7 @@
      "date": "2027-03-13",
      "time": "12:00"
     },
-    "seenAt": "2026-12-07T10:34:03.171Z"
+    "seenAt": "2026-12-07T12:01:40.649Z"
    },
    {
     "id": null,
@@ -909,7 +1024,30 @@
      "date": "2027-03-19",
      "time": "14:30"
     },
-    "seenAt": "2026-12-07T10:34:03.171Z"
+    "seenAt": "2026-12-07T12:01:40.649Z"
+   },
+   {
+    "id": null,
+    "name": "PA Podnikatelský plán a startup (Bc./Ing.)",
+    "descrip": "Praktická aplikace. Termíny konání: 20.02.2027 (09:00 - 12:00) 06.03.2027 (13:00 - 16:00) 07.03.2027 (09:00 - 10:30) Vyučující: doc. Ing. Petra Taušl Procházková, Ph.D. PŘIHLÁŠENÍ NA PA JE ZÁVAZNÉ S POVINNOU ÚČASTÍ, KTEROU STANOVUJE VYUČUJÍCÍ. Termíny praktické aplikace nesmí kolidovat s termíny výuky studijních předmětů, které má student ve svém rozvrhu. Přihlášení/Odhlášení do: 3 dny před konání",
+    "capacity": 30,
+    "signinFrom": {
+     "date": "2026-12-17",
+     "time": "10:00"
+    },
+    "signinTo": {
+     "date": "2027-02-17",
+     "time": "12:00"
+    },
+    "start": {
+     "date": "2027-02-20",
+     "time": "09:00"
+    },
+    "end": {
+     "date": "2027-03-07",
+     "time": "10:30"
+    },
+    "seenAt": "2026-12-07T12:01:40.649Z"
    },
    {
     "id": null,
@@ -932,13 +1070,13 @@
      "date": "2027-03-07",
      "time": "10:30"
     },
-    "seenAt": "2026-12-07T10:34:03.171Z"
+    "seenAt": "2026-12-07T12:01:40.649Z"
    },
    {
     "id": 6873,
     "name": "Praktický seminář k BPR",
     "descrip": "Praktický seminář k bakalářskému projektu, povinná účast na všech 3 termínech, které na sebe obsahově navazují. Seminář povede doc. Ing. Martina Fejfarová, Ph.D. Termíny konání: 20.02.2027, 27.02.2027, 21.03.2027 (vždy 17:00 - 20:00 hod.). REALIZACE ON-LINE PROSTŘEDNICTVÍM MS TEAMS, KDY KÓD PRO PŘIHLÁŠENÍ DO TÝMU MÁ STUDENT K DISPOZICI V PORTÁLU STUDENTA VŠEM NEJPOZDĚJI DEN PŘED KONÁNÍM AKCE.",
-    "capacity": 43,
+    "capacity": 41,
     "signinFrom": {
      "date": "2026-12-05",
      "time": "00:01"
@@ -955,7 +1093,7 @@
      "date": "2027-03-21",
      "time": "20:00"
     },
-    "seenAt": "2026-12-07T10:34:03.171Z"
+    "seenAt": "2026-12-07T12:01:40.649Z"
    },
    {
     "id": null,
@@ -978,7 +1116,30 @@
      "date": "2027-02-26",
      "time": "15:00"
     },
-    "seenAt": "2026-12-07T10:34:03.171Z"
+    "seenAt": "2026-12-07T12:01:40.649Z"
+   },
+   {
+    "id": null,
+    "name": "PA Marketing inovací na webu (Bc./Ing.)",
+    "descrip": "Praktická aplikace. Termíny konání: 07.03.2027 (09:00 - 12:00) 07.03.2027 (13:00 - 16:00) 20.03.2027 (09:00 - 10:30) Vyučující: Ing. Olga Kutnohorská, Ph.D. PŘIHLÁŠENÍ NA PA JE ZÁVAZNÉ S POVINNOU ÚČASTÍ, KTEROU STANOVUJE VYUČUJÍCÍ. Termíny praktické aplikace nesmí kolidovat s termíny výuky studijních předmětů, které má student ve svém rozvrhu. Přihlášení/Odhlášení do: 3 dny před konáním PA (do 12:",
+    "capacity": 30,
+    "signinFrom": {
+     "date": "2026-12-17",
+     "time": "10:00"
+    },
+    "signinTo": {
+     "date": "2027-03-04",
+     "time": "12:00"
+    },
+    "start": {
+     "date": "2027-03-07",
+     "time": "09:00"
+    },
+    "end": {
+     "date": "2027-03-20",
+     "time": "10:30"
+    },
+    "seenAt": "2026-12-07T12:01:40.649Z"
    },
    {
     "id": null,
@@ -1001,7 +1162,7 @@
      "date": "2027-03-21",
      "time": "15:00"
     },
-    "seenAt": "2026-12-07T10:34:03.171Z"
+    "seenAt": "2026-12-07T12:01:40.649Z"
    },
    {
     "id": null,
@@ -1024,7 +1185,7 @@
      "date": "2027-04-06",
      "time": "20:30"
     },
-    "seenAt": "2026-12-07T10:34:03.171Z"
+    "seenAt": "2026-12-07T12:01:40.649Z"
    },
    {
     "id": null,
@@ -1047,7 +1208,7 @@
      "date": "2027-04-26",
      "time": "15:00"
     },
-    "seenAt": "2026-12-07T10:34:03.171Z"
+    "seenAt": "2026-12-07T12:01:40.649Z"
    }
   ]
  }
