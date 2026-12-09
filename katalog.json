@@ -1,35 +1,9 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-09T13:18:17.250Z",
+ "updatedAt": "2026-12-09T14:26:25.455Z",
  "harmo": {
-  "fetchedAt": "2026-12-09T07:25:19.819Z",
+  "fetchedAt": "2026-12-09T13:26:07.494Z",
   "rows": [
-   {
-    "key": "2026-12-04|18:30|beerpong tournament vsem",
-    "type": "BeerPong Tournament VŠEM",
-    "date": "2026-12-04",
-    "time": "18:30",
-    "terminRaw": "4.12.2026, 18:30 hod.",
-    "speaker": "Studentský klub VŠEM",
-    "title": "BeerPong evening na VŠEM",
-    "place": "prezenčně",
-    "signup": "na webu",
-    "viaSis": false,
-    "online": false
-   },
-   {
-    "key": "2026-12-09|08:00|predvanocni snidane",
-    "type": "Předvánoční snídaně",
-    "date": "2026-12-09",
-    "time": "08:00",
-    "terminRaw": "9.12.2026, 8:00 hod.",
-    "speaker": "VŠEM",
-    "title": "Christmas Breakfast",
-    "place": "prezenčně",
-    "signup": "bez přihlašování",
-    "viaSis": false,
-    "online": false
-   },
    {
     "key": "2026-12-10|17:30|advertising night vsem",
     "type": "Advertising Night VŠEM",
@@ -150,7 +124,7 @@
   ]
  },
  "sis": {
-  "fetchedAt": "2026-12-09T13:18:10.629Z",
+  "fetchedAt": "2026-12-09T14:26:15.084Z",
   "rows": [
    {
     "id": null,
@@ -173,7 +147,7 @@
      "date": "2027-06-03",
      "time": "20:30"
     },
-    "seenAt": "2026-12-09T13:18:10.629Z"
+    "seenAt": "2026-12-09T14:26:15.084Z"
    },
    {
     "id": null,
@@ -196,7 +170,7 @@
      "date": "2026-12-24",
      "time": "20:00"
     },
-    "seenAt": "2026-12-09T13:18:10.629Z"
+    "seenAt": "2026-12-09T14:26:15.084Z"
    },
    {
     "id": null,
@@ -219,7 +193,7 @@
      "date": "2027-06-15",
      "time": "20:30"
     },
-    "seenAt": "2026-12-09T13:18:10.629Z"
+    "seenAt": "2026-12-09T14:26:15.084Z"
    },
    {
     "id": null,
@@ -242,7 +216,7 @@
      "date": "2026-12-31",
      "time": "22:00"
     },
-    "seenAt": "2026-12-09T13:18:10.629Z"
+    "seenAt": "2026-12-09T14:26:15.084Z"
    },
    {
     "id": null,
@@ -265,7 +239,7 @@
      "date": "2027-05-17",
      "time": "20:30"
     },
-    "seenAt": "2026-12-09T13:18:10.629Z"
+    "seenAt": "2026-12-09T14:26:15.084Z"
    },
    {
     "id": null,
@@ -288,7 +262,7 @@
      "date": "2026-12-18",
      "time": "12:00"
     },
-    "seenAt": "2026-12-09T08:25:32.292Z"
+    "seenAt": "2026-12-09T14:26:15.084Z"
    },
    {
     "id": null,
@@ -311,7 +285,7 @@
      "date": "2027-06-02",
      "time": "20:30"
     },
-    "seenAt": "2026-12-09T13:18:10.629Z"
+    "seenAt": "2026-12-09T14:26:15.084Z"
    },
    {
     "id": null,
@@ -334,13 +308,13 @@
      "date": "2026-12-12",
      "time": "10:30"
     },
-    "seenAt": "2026-12-09T13:18:10.629Z"
+    "seenAt": "2026-12-09T14:26:15.084Z"
    },
    {
     "id": 6775,
     "name": "Diplomový seminář (DP/DPR)",
     "descrip": "Diplomový seminář - povinná účast pro studenty, kteří plánují zpracování diplomové práce (DP) nebo profesní diplomové práce (DPR). Přihlášení do 09. 12. 2026 (23:59). REALIZACE V BUDOVĚ VŠEM.",
-    "capacity": 146,
+    "capacity": 147,
     "signinFrom": {
      "date": "2026-09-01",
      "time": "20:00"
@@ -357,13 +331,13 @@
      "date": "2026-12-10",
      "time": "13:30"
     },
-    "seenAt": "2026-12-09T13:18:10.629Z"
+    "seenAt": "2026-12-09T14:26:15.084Z"
    },
    {
     "id": 6856,
     "name": "Studenti studentům: Jak na studium VŠEM",
     "descrip": "Zahájili jste aktuálně studium na VŠEM? Přijďte si poslechnout osvědčené rady od studentky 3. ročníku bakalářského studia v prezenční formě, Hanky Koppové. Během své prezentace z vlastní zkušenosti popíše jak efektivně plnit jednotlivé náležitosti studia, vysvětlí administraci studia a studentský informační systém z pohledu studenta a přidá osobní doporučení a tajné tipy. ÚČAST NENÍ PRO STUDENTY P",
-    "capacity": 131,
+    "capacity": 130,
     "signinFrom": {
      "date": "2026-11-27",
      "time": "00:01"
@@ -380,7 +354,7 @@
      "date": "2026-12-10",
      "time": "13:30"
     },
-    "seenAt": "2026-12-09T13:18:10.629Z"
+    "seenAt": "2026-12-09T14:26:15.084Z"
    },
    {
     "id": null,
@@ -449,7 +423,7 @@
      "date": "2026-12-10",
      "time": "16:00"
     },
-    "seenAt": "2026-12-09T13:18:10.629Z"
+    "seenAt": "2026-12-09T14:26:15.084Z"
    },
    {
     "id": 6850,
@@ -495,7 +469,7 @@
      "date": "2026-12-13",
      "time": "12:00"
     },
-    "seenAt": "2026-12-09T13:18:10.629Z"
+    "seenAt": "2026-12-09T14:26:15.084Z"
    },
    {
     "id": null,
@@ -518,7 +492,7 @@
      "date": "2026-12-14",
      "time": "15:00"
     },
-    "seenAt": "2026-12-09T13:18:10.629Z"
+    "seenAt": "2026-12-09T14:26:15.084Z"
    },
    {
     "id": 6857,
@@ -564,7 +538,7 @@
      "date": "2026-12-14",
      "time": "18:30"
     },
-    "seenAt": "2026-12-09T13:18:10.629Z"
+    "seenAt": "2026-12-09T14:26:15.084Z"
    },
    {
     "id": null,
@@ -587,7 +561,7 @@
      "date": "2026-12-15",
      "time": "20:00"
     },
-    "seenAt": "2026-12-09T13:18:10.629Z"
+    "seenAt": "2026-12-09T14:26:15.084Z"
    },
    {
     "id": 6758,
@@ -610,7 +584,7 @@
      "date": "2026-12-19",
      "time": "15:00"
     },
-    "seenAt": "2026-12-09T08:25:32.292Z"
+    "seenAt": "2026-12-09T14:26:15.084Z"
    },
    {
     "id": null,
@@ -633,7 +607,7 @@
      "date": "2027-01-28",
      "time": "10:30"
     },
-    "seenAt": "2026-12-09T13:18:10.629Z"
+    "seenAt": "2026-12-09T14:26:15.084Z"
    },
    {
     "id": null,
@@ -656,7 +630,7 @@
      "date": "2027-02-20",
      "time": "16:00"
     },
-    "seenAt": "2026-12-09T13:18:10.629Z"
+    "seenAt": "2026-12-09T14:26:15.084Z"
    },
    {
     "id": null,
@@ -679,7 +653,7 @@
      "date": "2027-02-06",
      "time": "16:30"
     },
-    "seenAt": "2026-12-09T13:18:10.629Z"
+    "seenAt": "2026-12-09T14:26:15.084Z"
    },
    {
     "id": null,
@@ -702,7 +676,7 @@
      "date": "2027-02-13",
      "time": "12:00"
     },
-    "seenAt": "2026-12-09T13:18:10.629Z"
+    "seenAt": "2026-12-09T14:26:15.084Z"
    },
    {
     "id": null,
@@ -725,7 +699,7 @@
      "date": "2027-02-07",
      "time": "12:00"
     },
-    "seenAt": "2026-12-09T13:18:10.629Z"
+    "seenAt": "2026-12-09T14:26:15.084Z"
    },
    {
     "id": null,
@@ -748,7 +722,7 @@
      "date": "2027-02-06",
      "time": "12:00"
     },
-    "seenAt": "2026-12-09T13:18:10.629Z"
+    "seenAt": "2026-12-09T14:26:15.084Z"
    },
    {
     "id": null,
@@ -771,7 +745,7 @@
      "date": "2027-02-07",
      "time": "12:00"
     },
-    "seenAt": "2026-12-09T13:18:10.629Z"
+    "seenAt": "2026-12-09T14:26:15.084Z"
    },
    {
     "id": null,
@@ -794,7 +768,7 @@
      "date": "2027-02-21",
      "time": "17:00"
     },
-    "seenAt": "2026-12-09T13:18:10.629Z"
+    "seenAt": "2026-12-09T14:26:15.084Z"
    },
    {
     "id": 6875,
@@ -817,7 +791,7 @@
      "date": "2027-02-12",
      "time": "12:00"
     },
-    "seenAt": "2026-12-09T13:18:10.629Z"
+    "seenAt": "2026-12-09T14:26:15.084Z"
    },
    {
     "id": 6860,
@@ -840,13 +814,13 @@
      "date": "2027-01-16",
      "time": "15:00"
     },
-    "seenAt": "2026-12-09T13:18:10.629Z"
+    "seenAt": "2026-12-09T14:26:15.084Z"
    },
    {
     "id": 6877,
     "name": "Diplomový seminář (DP/DPR)",
     "descrip": "Diplomový seminář - povinná účast pro studenty, kteří plánují zpracování diplomové práce (DP) nebo profesní diplomové práce (DPR). Termín konání 17. 1. 2027 (10:00 - 11:00 hod.). Přihlášení do 16. 1. 2027 (12:00). REALIZACE ON-LINE PROSTŘEDNICTVÍM MS TEAMS, KDY KÓD PRO PŘIHLÁŠENÍ DO TÝMU MÁ STUDENT K DISPOZICI V PORTÁLU STUDENTA VŠEM NEJPOZDĚJI V DEN KONÁNÍ AKCE.",
-    "capacity": 192,
+    "capacity": 191,
     "signinFrom": {
      "date": "2026-12-05",
      "time": "00:01"
@@ -863,7 +837,7 @@
      "date": "2027-01-17",
      "time": "11:00"
     },
-    "seenAt": "2026-12-09T13:18:10.629Z"
+    "seenAt": "2026-12-09T14:26:15.084Z"
    },
    {
     "id": 6876,
@@ -886,7 +860,7 @@
      "date": "2027-01-17",
      "time": "12:30"
     },
-    "seenAt": "2026-12-09T13:18:10.629Z"
+    "seenAt": "2026-12-09T14:26:15.084Z"
    },
    {
     "id": null,
@@ -909,7 +883,7 @@
      "date": "2027-01-19",
      "time": "19:00"
     },
-    "seenAt": "2026-12-09T13:18:10.629Z"
+    "seenAt": "2026-12-09T14:26:15.084Z"
    },
    {
     "id": 6878,
@@ -932,7 +906,7 @@
      "date": "2027-01-21",
      "time": "13:30"
     },
-    "seenAt": "2026-12-09T13:18:10.629Z"
+    "seenAt": "2026-12-09T14:26:15.084Z"
    },
    {
     "id": null,
@@ -955,7 +929,7 @@
      "date": "2027-02-19",
      "time": "17:00"
     },
-    "seenAt": "2026-12-09T13:18:10.629Z"
+    "seenAt": "2026-12-09T14:26:15.084Z"
    },
    {
     "id": null,
@@ -978,7 +952,7 @@
      "date": "2027-03-21",
      "time": "10:30"
     },
-    "seenAt": "2026-12-09T13:18:10.629Z"
+    "seenAt": "2026-12-09T14:26:15.084Z"
    },
    {
     "id": null,
@@ -1001,7 +975,7 @@
      "date": "2027-03-14",
      "time": "16:30"
     },
-    "seenAt": "2026-12-09T13:18:10.629Z"
+    "seenAt": "2026-12-09T14:26:15.084Z"
    },
    {
     "id": null,
@@ -1024,7 +998,7 @@
      "date": "2027-05-17",
      "time": "19:30"
     },
-    "seenAt": "2026-12-09T13:18:10.629Z"
+    "seenAt": "2026-12-09T14:26:15.084Z"
    },
    {
     "id": null,
@@ -1047,7 +1021,7 @@
      "date": "2027-03-07",
      "time": "10:30"
     },
-    "seenAt": "2026-12-09T13:18:10.629Z"
+    "seenAt": "2026-12-09T14:26:15.084Z"
    },
    {
     "id": null,
@@ -1070,7 +1044,7 @@
      "date": "2027-03-21",
      "time": "12:30"
     },
-    "seenAt": "2026-12-09T13:18:10.629Z"
+    "seenAt": "2026-12-09T14:26:15.084Z"
    },
    {
     "id": null,
@@ -1093,7 +1067,7 @@
      "date": "2027-03-07",
      "time": "12:30"
     },
-    "seenAt": "2026-12-09T13:18:10.629Z"
+    "seenAt": "2026-12-09T14:26:15.084Z"
    },
    {
     "id": 6874,
@@ -1116,7 +1090,7 @@
      "date": "2027-03-14",
      "time": "16:00"
     },
-    "seenAt": "2026-12-09T13:18:10.629Z"
+    "seenAt": "2026-12-09T14:26:15.084Z"
    },
    {
     "id": 6872,
@@ -1139,7 +1113,7 @@
      "date": "2027-03-13",
      "time": "12:00"
     },
-    "seenAt": "2026-12-09T13:18:10.629Z"
+    "seenAt": "2026-12-09T14:26:15.084Z"
    },
    {
     "id": null,
@@ -1162,7 +1136,7 @@
      "date": "2027-03-19",
      "time": "14:30"
     },
-    "seenAt": "2026-12-09T13:18:10.629Z"
+    "seenAt": "2026-12-09T14:26:15.084Z"
    },
    {
     "id": null,
@@ -1185,7 +1159,7 @@
      "date": "2027-03-07",
      "time": "10:30"
     },
-    "seenAt": "2026-12-09T13:18:10.629Z"
+    "seenAt": "2026-12-09T14:26:15.084Z"
    },
    {
     "id": null,
@@ -1208,7 +1182,7 @@
      "date": "2027-03-07",
      "time": "10:30"
     },
-    "seenAt": "2026-12-09T13:18:10.629Z"
+    "seenAt": "2026-12-09T14:26:15.084Z"
    },
    {
     "id": 6873,
@@ -1231,7 +1205,7 @@
      "date": "2027-03-21",
      "time": "20:00"
     },
-    "seenAt": "2026-12-09T13:18:10.629Z"
+    "seenAt": "2026-12-09T14:26:15.084Z"
    },
    {
     "id": null,
@@ -1254,7 +1228,7 @@
      "date": "2027-02-26",
      "time": "15:00"
     },
-    "seenAt": "2026-12-09T13:18:10.629Z"
+    "seenAt": "2026-12-09T14:26:15.084Z"
    },
    {
     "id": null,
@@ -1277,7 +1251,7 @@
      "date": "2027-03-20",
      "time": "10:30"
     },
-    "seenAt": "2026-12-09T13:18:10.629Z"
+    "seenAt": "2026-12-09T14:26:15.084Z"
    },
    {
     "id": null,
@@ -1300,7 +1274,7 @@
      "date": "2027-03-21",
      "time": "15:00"
     },
-    "seenAt": "2026-12-09T13:18:10.629Z"
+    "seenAt": "2026-12-09T14:26:15.084Z"
    },
    {
     "id": null,
@@ -1323,7 +1297,7 @@
      "date": "2027-04-06",
      "time": "20:30"
     },
-    "seenAt": "2026-12-09T13:18:10.629Z"
+    "seenAt": "2026-12-09T14:26:15.084Z"
    },
    {
     "id": null,
@@ -1346,12 +1320,12 @@
      "date": "2027-04-26",
      "time": "15:00"
     },
-    "seenAt": "2026-12-09T13:18:10.629Z"
+    "seenAt": "2026-12-09T14:26:15.084Z"
    }
   ]
  },
  "stats": {
-  "at": "2026-12-09T13:18:17.250Z",
+  "at": "2026-12-09T14:26:25.455Z",
   "online": 3,
   "students": 3,
   "installs": 4
