@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-11T10:37:16.042Z",
+ "updatedAt": "2026-12-11T12:03:24.931Z",
  "harmo": {
   "fetchedAt": "2026-12-11T07:36:24.161Z",
   "rows": [
@@ -137,7 +137,7 @@
   ]
  },
  "sis": {
-  "fetchedAt": "2026-12-11T10:37:08.758Z",
+  "fetchedAt": "2026-12-11T12:03:17.065Z",
   "rows": [
    {
     "id": null,
@@ -160,7 +160,7 @@
      "date": "2027-06-03",
      "time": "20:30"
     },
-    "seenAt": "2026-12-11T10:37:08.758Z"
+    "seenAt": "2026-12-11T12:03:17.065Z"
    },
    {
     "id": null,
@@ -183,7 +183,7 @@
      "date": "2026-12-24",
      "time": "20:00"
     },
-    "seenAt": "2026-12-11T10:37:08.758Z"
+    "seenAt": "2026-12-11T12:03:17.065Z"
    },
    {
     "id": null,
@@ -206,7 +206,7 @@
      "date": "2027-06-15",
      "time": "20:30"
     },
-    "seenAt": "2026-12-11T10:37:08.758Z"
+    "seenAt": "2026-12-11T12:03:17.065Z"
    },
    {
     "id": null,
@@ -229,7 +229,7 @@
      "date": "2026-12-31",
      "time": "22:00"
     },
-    "seenAt": "2026-12-11T10:37:08.758Z"
+    "seenAt": "2026-12-11T12:03:17.065Z"
    },
    {
     "id": null,
@@ -252,7 +252,7 @@
      "date": "2027-05-17",
      "time": "20:30"
     },
-    "seenAt": "2026-12-11T10:37:08.758Z"
+    "seenAt": "2026-12-11T12:03:17.065Z"
    },
    {
     "id": null,
@@ -275,7 +275,7 @@
      "date": "2026-12-18",
      "time": "12:00"
     },
-    "seenAt": "2026-12-11T10:37:08.758Z"
+    "seenAt": "2026-12-11T12:03:17.065Z"
    },
    {
     "id": null,
@@ -298,7 +298,7 @@
      "date": "2027-06-02",
      "time": "20:30"
     },
-    "seenAt": "2026-12-11T10:37:08.758Z"
+    "seenAt": "2026-12-11T12:03:17.065Z"
    },
    {
     "id": null,
@@ -321,7 +321,7 @@
      "date": "2026-12-12",
      "time": "10:30"
     },
-    "seenAt": "2026-12-11T10:37:08.758Z"
+    "seenAt": "2026-12-11T12:03:17.065Z"
    },
    {
     "id": null,
@@ -344,7 +344,7 @@
      "date": "2026-12-13",
      "time": "12:00"
     },
-    "seenAt": "2026-12-11T10:37:08.758Z"
+    "seenAt": "2026-12-11T12:03:17.065Z"
    },
    {
     "id": null,
@@ -367,7 +367,7 @@
      "date": "2026-12-14",
      "time": "15:00"
     },
-    "seenAt": "2026-12-11T10:37:08.758Z"
+    "seenAt": "2026-12-11T12:03:17.065Z"
    },
    {
     "id": null,
@@ -390,7 +390,7 @@
      "date": "2026-12-14",
      "time": "18:30"
     },
-    "seenAt": "2026-12-11T10:37:08.758Z"
+    "seenAt": "2026-12-11T12:03:17.065Z"
    },
    {
     "id": 6858,
@@ -417,9 +417,32 @@
    },
    {
     "id": null,
+    "name": "Václav Moravec v podcastu Knajpa živě na VŠEM",
+    "descrip": "Václav Moravec živě na VŠEM: Buďte součástí natáčení podcastu Knajpa. Termín konání: úterý 15. 12. 2026 (17:15 - 20:00). Podcast moderují Michal Gross a Michal Slavík. Přihlášení/odhlášení do pondělí 14. 12. 2026, 11:59 hod. Možnost uplatnit v rámci plnění studijní povinnosti - účast na 10 akcích v rámci přednáškových cyklů VŠEM a relevantní vyplnění ankety k akci v SIS VŠEM do 7 dnů. Docházku je",
+    "capacity": 0,
+    "signinFrom": {
+     "date": "2026-12-01",
+     "time": "12:00"
+    },
+    "signinTo": {
+     "date": "2026-12-14",
+     "time": "11:59"
+    },
+    "start": {
+     "date": "2026-12-15",
+     "time": "17:15"
+    },
+    "end": {
+     "date": "2026-12-15",
+     "time": "20:00"
+    },
+    "seenAt": "2026-12-11T12:03:17.065Z"
+   },
+   {
+    "id": null,
     "name": "Prezentace SP/ZP/PP/praxe prezenčně v budově VŠEM",
     "descrip": "Přihlášení na daný termín Prezentace SP/ZP/PP/praxe je podmíněno klasifikací písemné části práce od akademického pracovníka v SIS VŠEM/E-index (1 - 3) nebo klasifikace odborné praxe (ZP). Student s více klasifikovanými pracemi po přihlášení informuje IPC VŠEM, kterou z prací bude prezentovat.",
-    "capacity": 11,
+    "capacity": 10,
     "signinFrom": {
      "date": "2026-07-31",
      "time": "09:00"
@@ -436,7 +459,7 @@
      "date": "2026-12-19",
      "time": "15:00"
     },
-    "seenAt": "2026-12-11T10:37:08.758Z"
+    "seenAt": "2026-12-11T12:03:17.065Z"
    },
    {
     "id": null,
@@ -462,6 +485,29 @@
     "seenAt": "2026-12-11T10:37:08.758Z"
    },
    {
+    "id": 6915,
+    "name": "Opakování ke státnicím (ing/EM)",
+    "descrip": "Seminář Opakování ke státnicím s PhDr. Markétou Šnýdrovou, Ph.D. mohou studenti magisterského programu využít v rámci přípravy na písemné a ústní závěrečné zkoušky. Seminář se bude týkat ZZK Management (zahájení studia od 10/2020), otázky 11 - 13. Realizace on-line prostřednictvím MS Teams, kdy kód pro přihlášení do týmu má student k dispozici v Portálu studenta VŠEM nejpozději v den konání akce.",
+    "capacity": 200,
+    "signinFrom": {
+     "date": "2026-12-11",
+     "time": "12:00"
+    },
+    "signinTo": {
+     "date": "2027-01-03",
+     "time": "23:59"
+    },
+    "start": {
+     "date": "2027-01-05",
+     "time": "17:30"
+    },
+    "end": {
+     "date": "2027-01-05",
+     "time": "19:30"
+    },
+    "seenAt": "2026-12-11T12:03:17.065Z"
+   },
+   {
     "id": null,
     "name": "Opakování ke státnicím (bc/LZ)",
     "descrip": "Seminář Opakování ke státnicím s Mgr. Jiřím Boháčkem, Dr. mohou studenti bakalářského programu využít v rámci přípravy na písemné a ústní závěrečné zkoušky. Seminář se bude týkat ZZK Sociologie í (zahájení studia od 10/2024), otázky 1 - 5. Realizace on-line prostřednictvím MS Teams, kdy kód pro přihlášení do týmu má student k dispozici v Portálu studenta VŠEM nejpozději v den konání akce.",
@@ -485,6 +531,29 @@
     "seenAt": "2026-12-11T10:37:08.758Z"
    },
    {
+    "id": 6911,
+    "name": "Opakování ke státnicím (bc/LZ)",
+    "descrip": "Seminář Opakování ke státnicím s Mgr. Jiřím Boháčkem, Dr. mohou studenti bakalářského programu využít v rámci přípravy na písemné a ústní závěrečné zkoušky. Seminář se bude týkat ZZK Sociologie í (zahájení studia od 10/2024), otázky 1 - 5. Realizace on-line prostřednictvím MS Teams, kdy kód pro přihlášení do týmu má student k dispozici v Portálu studenta VŠEM nejpozději v den konání akce.",
+    "capacity": 200,
+    "signinFrom": {
+     "date": "2026-12-11",
+     "time": "12:00"
+    },
+    "signinTo": {
+     "date": "2027-01-04",
+     "time": "23:59"
+    },
+    "start": {
+     "date": "2027-01-06",
+     "time": "18:00"
+    },
+    "end": {
+     "date": "2027-01-06",
+     "time": "20:00"
+    },
+    "seenAt": "2026-12-11T12:03:17.065Z"
+   },
+   {
     "id": null,
     "name": "PA Daně a daňová politika (Bc./Ing.)",
     "descrip": "Praktická aplikace. Termíny konání: 07.01.2027 (přednáška 09:00 - 12:00) 14.01.2027 (přednáška 09:00 - 12:00) 21.01.2027 (přednáška 09:00 - 12:00) 28.01.2027 (videocvičení 09:00 - 10:30) Vyučující: Ing. David Mareš, M.B.A., Ph.D. PŘIHLÁŠENÍ NA PA JE ZÁVAZNÉ S POVINNOU ÚČASTÍ, KTEROU STANOVUJE VYUČUJÍCÍ. Termíny praktické aplikace nesmí kolidovat s termíny výuky studijních předmětů, které má studen",
@@ -505,7 +574,7 @@
      "date": "2027-01-28",
      "time": "10:30"
     },
-    "seenAt": "2026-12-11T10:37:08.758Z"
+    "seenAt": "2026-12-11T12:03:17.065Z"
    },
    {
     "id": null,
@@ -528,7 +597,7 @@
      "date": "2027-02-12",
      "time": "12:00"
     },
-    "seenAt": "2026-12-11T10:37:08.758Z"
+    "seenAt": "2026-12-11T12:03:17.065Z"
    },
    {
     "id": null,
@@ -551,7 +620,7 @@
      "date": "2027-02-20",
      "time": "16:00"
     },
-    "seenAt": "2026-12-11T10:37:08.758Z"
+    "seenAt": "2026-12-11T12:03:17.065Z"
    },
    {
     "id": null,
@@ -574,7 +643,7 @@
      "date": "2027-02-06",
      "time": "16:30"
     },
-    "seenAt": "2026-12-11T10:37:08.758Z"
+    "seenAt": "2026-12-11T12:03:17.065Z"
    },
    {
     "id": null,
@@ -597,7 +666,7 @@
      "date": "2027-02-13",
      "time": "12:00"
     },
-    "seenAt": "2026-12-11T10:37:08.758Z"
+    "seenAt": "2026-12-11T12:03:17.065Z"
    },
    {
     "id": null,
@@ -620,7 +689,7 @@
      "date": "2027-02-07",
      "time": "12:00"
     },
-    "seenAt": "2026-12-11T10:37:08.758Z"
+    "seenAt": "2026-12-11T12:03:17.065Z"
    },
    {
     "id": null,
@@ -643,7 +712,7 @@
      "date": "2027-02-06",
      "time": "12:00"
     },
-    "seenAt": "2026-12-11T10:37:08.758Z"
+    "seenAt": "2026-12-11T12:03:17.065Z"
    },
    {
     "id": null,
@@ -666,7 +735,7 @@
      "date": "2027-02-07",
      "time": "12:00"
     },
-    "seenAt": "2026-12-11T10:37:08.758Z"
+    "seenAt": "2026-12-11T12:03:17.065Z"
    },
    {
     "id": null,
@@ -689,7 +758,7 @@
      "date": "2027-02-21",
      "time": "17:00"
     },
-    "seenAt": "2026-12-11T10:37:08.758Z"
+    "seenAt": "2026-12-11T12:03:17.065Z"
    },
    {
     "id": null,
@@ -715,6 +784,29 @@
     "seenAt": "2026-12-11T10:37:08.758Z"
    },
    {
+    "id": 6916,
+    "name": "Opakování ke státnicím (ing/EM)",
+    "descrip": "Seminář Opakování ke státnicím s PhDr. Markétou Šnýdrovou, Ph.D. mohou studenti magisterského programu využít v rámci přípravy na písemné a ústní závěrečné zkoušky. Seminář se bude týkat ZZK Management (zahájení studia od 10/2020), otázky 14 - 15. Realizace on-line prostřednictvím MS Teams, kdy kód pro přihlášení do týmu má student k dispozici v Portálu studenta VŠEM nejpozději v den konání akce.",
+    "capacity": 200,
+    "signinFrom": {
+     "date": "2026-12-11",
+     "time": "12:00"
+    },
+    "signinTo": {
+     "date": "2027-01-10",
+     "time": "23:59"
+    },
+    "start": {
+     "date": "2027-01-12",
+     "time": "17:30"
+    },
+    "end": {
+     "date": "2027-01-12",
+     "time": "19:30"
+    },
+    "seenAt": "2026-12-11T12:03:17.065Z"
+   },
+   {
     "id": null,
     "name": "Opakování ke státnicím (bc/LZ)",
     "descrip": "Seminář Opakování ke státnicím s Mgr. Jiřím Boháčkem, Dr. mohou studenti bakalářského programu využít v rámci přípravy na písemné a ústní závěrečné zkoušky. Seminář se bude týkat ZZK Sociologie (zahájení studia od 10/2024), otázky 6 - 11. Realizace on-line prostřednictvím MS Teams, kdy kód pro přihlášení do týmu má student k dispozici v Portálu studenta VŠEM nejpozději v den konání akce.",
@@ -736,6 +828,29 @@
      "time": "20:00"
     },
     "seenAt": "2026-12-11T10:37:08.758Z"
+   },
+   {
+    "id": 6912,
+    "name": "Opakování ke státnicím (bc/LZ)",
+    "descrip": "Seminář Opakování ke státnicím s Mgr. Jiřím Boháčkem, Dr. mohou studenti bakalářského programu využít v rámci přípravy na písemné a ústní závěrečné zkoušky. Seminář se bude týkat ZZK Sociologie (zahájení studia od 10/2024), otázky 6 - 11. Realizace on-line prostřednictvím MS Teams, kdy kód pro přihlášení do týmu má student k dispozici v Portálu studenta VŠEM nejpozději v den konání akce.",
+    "capacity": 200,
+    "signinFrom": {
+     "date": "2026-12-11",
+     "time": "12:00"
+    },
+    "signinTo": {
+     "date": "2027-01-10",
+     "time": "23:59"
+    },
+    "start": {
+     "date": "2027-01-12",
+     "time": "18:00"
+    },
+    "end": {
+     "date": "2027-01-12",
+     "time": "20:00"
+    },
+    "seenAt": "2026-12-11T12:03:17.065Z"
    },
    {
     "id": null,
@@ -761,6 +876,29 @@
     "seenAt": "2026-12-11T10:37:08.758Z"
    },
    {
+    "id": 6909,
+    "name": "Opakování ke státnicím (bc/EM)",
+    "descrip": "Seminář Opakování ke státnicím s PhDr. Ing. Petrem Mašínem, Ph.D., DBA mohou studenti bakalářského programu využít v rámci přípravy na písemné a ústní závěrečné zkoušky. Seminář se bude týkat ZZK Management (zahájení studia od 04/2020), otázky 1 - 10. Realizace on-line prostřednictvím MS Teams, kdy kód pro přihlášení do týmu má student k dispozici v Portálu studenta VŠEM nejpozději v den konání ak",
+    "capacity": 198,
+    "signinFrom": {
+     "date": "2026-12-11",
+     "time": "12:00"
+    },
+    "signinTo": {
+     "date": "2027-01-11",
+     "time": "23:59"
+    },
+    "start": {
+     "date": "2027-01-13",
+     "time": "15:00"
+    },
+    "end": {
+     "date": "2027-01-13",
+     "time": "17:00"
+    },
+    "seenAt": "2026-12-11T12:03:17.065Z"
+   },
+   {
     "id": null,
     "name": "Opakování ke státnicím (bc/LZ)",
     "descrip": "Seminář Opakování ke státnicím s Mgr. Jiřím Boháčkem, Dr. mohou studenti bakalářského programu využít v rámci přípravy na písemné a ústní závěrečné zkoušky. Seminář se bude týkat ZZK Sociologie (zahájení studia od 10/2024), otázky 12 - 15. Realizace on-line prostřednictvím MS Teams, kdy kód pro přihlášení do týmu má student k dispozici v Portálu studenta VŠEM nejpozději v den konání akce.",
@@ -784,6 +922,29 @@
     "seenAt": "2026-12-11T10:37:08.758Z"
    },
    {
+    "id": 6913,
+    "name": "Opakování ke státnicím (bc/LZ)",
+    "descrip": "Seminář Opakování ke státnicím s Mgr. Jiřím Boháčkem, Dr. mohou studenti bakalářského programu využít v rámci přípravy na písemné a ústní závěrečné zkoušky. Seminář se bude týkat ZZK Sociologie (zahájení studia od 10/2024), otázky 12 - 15. Realizace on-line prostřednictvím MS Teams, kdy kód pro přihlášení do týmu má student k dispozici v Portálu studenta VŠEM nejpozději v den konání akce.",
+    "capacity": 200,
+    "signinFrom": {
+     "date": "2026-12-11",
+     "time": "12:00"
+    },
+    "signinTo": {
+     "date": "2027-01-11",
+     "time": "23:59"
+    },
+    "start": {
+     "date": "2027-01-13",
+     "time": "18:00"
+    },
+    "end": {
+     "date": "2027-01-13",
+     "time": "20:00"
+    },
+    "seenAt": "2026-12-11T12:03:17.065Z"
+   },
+   {
     "id": null,
     "name": "PA Budování osobního/firemního brandu na sociálních sítích (Bc./Ing.)",
     "descrip": "Praktická aplikace. Termíny konání: 14.01.2027 (přednáška 09:00 - 12:00) 21.01.2027 (přednáška 09:00 - 12:00) 04.02.2027 (přednáška 09:00 - 12:00) 10.02.2027 (přednáška 14:00 - 17:00) 24.02.2027 (videocvičení 13:00 - 14:30) Vyučující: Mgr. Radka Mikulíková PŘIHLÁŠENÍ NA PA JE ZÁVAZNÉ S POVINNOU ÚČASTÍ, KTEROU STANOVUJE VYUČUJÍCÍ. Termíny praktické aplikace nesmí kolidovat s termíny výuky studijníc",
@@ -804,7 +965,7 @@
      "date": "2027-02-24",
      "time": "14:30"
     },
-    "seenAt": "2026-12-11T10:37:08.758Z"
+    "seenAt": "2026-12-11T12:03:17.065Z"
    },
    {
     "id": null,
@@ -827,7 +988,7 @@
      "date": "2027-02-24",
      "time": "16:30"
     },
-    "seenAt": "2026-12-11T10:37:08.758Z"
+    "seenAt": "2026-12-11T12:03:17.065Z"
    },
    {
     "id": null,
@@ -853,6 +1014,29 @@
     "seenAt": "2026-12-11T10:37:08.758Z"
    },
    {
+    "id": 6910,
+    "name": "Opakování ke státnicím (bc/EM)",
+    "descrip": "Seminář Opakování ke státnicím PhDr. Gabrielou Ježkovou Petrů, Ph.D. mohou studenti bakalářského programu využít v rámci přípravy na písemné a ústní závěrečné zkoušky. Seminář se bude týkat ZZK Management (zahájení studia od 04/2020), otázky 11 - 15. Realizace on-line prostřednictvím MS Teams, kdy kód pro přihlášení do týmu má student k dispozici v Portálu studenta VŠEM nejpozději v den konání akc",
+    "capacity": 199,
+    "signinFrom": {
+     "date": "2026-12-11",
+     "time": "12:00"
+    },
+    "signinTo": {
+     "date": "2027-01-12",
+     "time": "23:59"
+    },
+    "start": {
+     "date": "2027-01-14",
+     "time": "17:30"
+    },
+    "end": {
+     "date": "2027-01-14",
+     "time": "19:30"
+    },
+    "seenAt": "2026-12-11T12:03:17.065Z"
+   },
+   {
     "id": 6875,
     "name": "Praktický seminář k BPR",
     "descrip": "Praktický seminář k bakalářskému projektu, povinná účast na všech 3 termínech, které na sebe obsahově navazují. Seminář povede Ing. Kamila Tišlerová, Ph.D. Termíny konání: 15.01.2027, 29.01.2027, 12.02.2027 (vždy 9:00-12:00 hod.). REALIZACE V BUDOVĚ VŠEM.",
@@ -873,7 +1057,7 @@
      "date": "2027-02-12",
      "time": "12:00"
     },
-    "seenAt": "2026-12-11T10:37:08.758Z"
+    "seenAt": "2026-12-11T12:03:17.065Z"
    },
    {
     "id": null,
@@ -896,7 +1080,7 @@
      "date": "2027-03-05",
      "time": "17:00"
     },
-    "seenAt": "2026-12-11T10:37:08.758Z"
+    "seenAt": "2026-12-11T12:03:17.065Z"
    },
    {
     "id": null,
@@ -922,6 +1106,29 @@
     "seenAt": "2026-12-11T10:37:08.758Z"
    },
    {
+    "id": 6914,
+    "name": "Opakování ke státnicím (ing/EM)",
+    "descrip": "Seminář Opakování ke státnicím s Ing. Martinem Řehořem, Ph.D., MBA mohou studenti magisterského programu využít v rámci přípravy na písemné a ústní závěrečné zkoušky. Seminář se bude týkat ZZK Ekonomika (zahájení studia od 10/2020), otázky 17 - 20. Realizace on-line prostřednictvím MS Teams, kdy kód pro přihlášení do týmu má student k dispozici v Portálu studenta VŠEM nejpozději v den konání akce.",
+    "capacity": 200,
+    "signinFrom": {
+     "date": "2026-12-11",
+     "time": "12:00"
+    },
+    "signinTo": {
+     "date": "2027-01-13",
+     "time": "23:59"
+    },
+    "start": {
+     "date": "2027-01-15",
+     "time": "17:00"
+    },
+    "end": {
+     "date": "2027-01-15",
+     "time": "18:30"
+    },
+    "seenAt": "2026-12-11T12:03:17.065Z"
+   },
+   {
     "id": 6860,
     "name": "Prezentace odborné praxe (prezenčně v budově VŠEM)",
     "descrip": "Přihlášení na daný termín Prezentace odborné praxe je podmíněno klasifikací odborné praxe (ZP).",
@@ -942,7 +1149,7 @@
      "date": "2027-01-16",
      "time": "15:00"
     },
-    "seenAt": "2026-12-11T10:37:08.758Z"
+    "seenAt": "2026-12-11T12:03:17.065Z"
    },
    {
     "id": null,
@@ -968,6 +1175,29 @@
     "seenAt": "2026-12-11T10:37:08.758Z"
    },
    {
+    "id": 6917,
+    "name": "Opakování ke státnicím (ing/LZ)",
+    "descrip": "Seminář Opakování ke státnicím s PhDr. Marcelou Palíškovou, Ph.D. mohou studenti magisterského programu využít v rámci přípravy na písemné a ústní závěrečné zkoušky. Seminář se bude týkat ZZK Lidské zdroje (zahájení studia od 10/2024), otázky 11 - 15. Realizace on-line prostřednictvím MS Teams, kdy kód pro přihlášení do týmu má student k dispozici v Portálu studenta VŠEM nejpozději v den konání ak",
+    "capacity": 200,
+    "signinFrom": {
+     "date": "2026-12-11",
+     "time": "12:00"
+    },
+    "signinTo": {
+     "date": "2027-01-14",
+     "time": "23:59"
+    },
+    "start": {
+     "date": "2027-01-16",
+     "time": "13:00"
+    },
+    "end": {
+     "date": "2027-01-16",
+     "time": "14:30"
+    },
+    "seenAt": "2026-12-11T12:03:17.065Z"
+   },
+   {
     "id": null,
     "name": "Opakování ke státnicím (ing/LZ)",
     "descrip": "Seminář Opakování ke státnicím s PhDr. Marcelou Palíškovou, Ph.D. mohou studenti magisterského programu využít v rámci přípravy na písemné a ústní závěrečné zkoušky. Seminář se bude týkat ZZK Lidské zdroje (zahájení studia od 10/2024), otázky 16 - 20. Realizace on-line prostřednictvím MS Teams, kdy kód pro přihlášení do týmu má student k dispozici v Portálu studenta VŠEM nejpozději v den konání ak",
@@ -991,6 +1221,29 @@
     "seenAt": "2026-12-11T10:37:08.758Z"
    },
    {
+    "id": 6918,
+    "name": "Opakování ke státnicím (ing/LZ)",
+    "descrip": "Seminář Opakování ke státnicím s PhDr. Marcelou Palíškovou, Ph.D. mohou studenti magisterského programu využít v rámci přípravy na písemné a ústní závěrečné zkoušky. Seminář se bude týkat ZZK Lidské zdroje (zahájení studia od 10/2024), otázky 16 - 20. Realizace on-line prostřednictvím MS Teams, kdy kód pro přihlášení do týmu má student k dispozici v Portálu studenta VŠEM nejpozději v den konání ak",
+    "capacity": 200,
+    "signinFrom": {
+     "date": "2026-12-11",
+     "time": "12:00"
+    },
+    "signinTo": {
+     "date": "2027-01-14",
+     "time": "23:59"
+    },
+    "start": {
+     "date": "2027-01-16",
+     "time": "15:00"
+    },
+    "end": {
+     "date": "2027-01-16",
+     "time": "16:30"
+    },
+    "seenAt": "2026-12-11T12:03:17.065Z"
+   },
+   {
     "id": 6877,
     "name": "Diplomový seminář (DP/DPR)",
     "descrip": "Diplomový seminář - povinná účast pro studenty, kteří plánují zpracování diplomové práce (DP) nebo profesní diplomové práce (DPR). Termín konání 17. 1. 2027 (10:00 - 11:00 hod.). Přihlášení do 16. 1. 2027 (12:00). REALIZACE ON-LINE PROSTŘEDNICTVÍM MS TEAMS, KDY KÓD PRO PŘIHLÁŠENÍ DO TÝMU MÁ STUDENT K DISPOZICI V PORTÁLU STUDENTA VŠEM NEJPOZDĚJI V DEN KONÁNÍ AKCE.",
@@ -1011,7 +1264,7 @@
      "date": "2027-01-17",
      "time": "11:00"
     },
-    "seenAt": "2026-12-11T10:37:08.758Z"
+    "seenAt": "2026-12-11T12:03:17.065Z"
    },
    {
     "id": 6876,
@@ -1034,7 +1287,7 @@
      "date": "2027-01-17",
      "time": "12:30"
     },
-    "seenAt": "2026-12-11T10:37:08.758Z"
+    "seenAt": "2026-12-11T12:03:17.065Z"
    },
    {
     "id": null,
@@ -1080,7 +1333,7 @@
      "date": "2027-01-21",
      "time": "13:30"
     },
-    "seenAt": "2026-12-11T10:37:08.758Z"
+    "seenAt": "2026-12-11T12:03:17.065Z"
    },
    {
     "id": null,
@@ -1103,7 +1356,7 @@
      "date": "2027-02-12",
      "time": "16:00"
     },
-    "seenAt": "2026-12-11T10:37:08.758Z"
+    "seenAt": "2026-12-11T12:03:17.065Z"
    },
    {
     "id": null,
@@ -1126,7 +1379,7 @@
      "date": "2027-02-19",
      "time": "17:00"
     },
-    "seenAt": "2026-12-11T10:37:08.758Z"
+    "seenAt": "2026-12-11T12:03:17.065Z"
    },
    {
     "id": null,
@@ -1149,7 +1402,7 @@
      "date": "2027-03-21",
      "time": "10:30"
     },
-    "seenAt": "2026-12-11T10:37:08.758Z"
+    "seenAt": "2026-12-11T12:03:17.065Z"
    },
    {
     "id": null,
@@ -1172,7 +1425,7 @@
      "date": "2027-02-07",
      "time": "12:00"
     },
-    "seenAt": "2026-12-11T10:37:08.758Z"
+    "seenAt": "2026-12-11T12:03:17.065Z"
    },
    {
     "id": null,
@@ -1195,7 +1448,7 @@
      "date": "2027-03-14",
      "time": "16:30"
     },
-    "seenAt": "2026-12-11T10:37:08.758Z"
+    "seenAt": "2026-12-11T12:03:17.065Z"
    },
    {
     "id": null,
@@ -1218,7 +1471,7 @@
      "date": "2027-02-07",
      "time": "17:00"
     },
-    "seenAt": "2026-12-11T10:37:08.758Z"
+    "seenAt": "2026-12-11T12:03:17.065Z"
    },
    {
     "id": null,
@@ -1241,7 +1494,7 @@
      "date": "2027-05-17",
      "time": "19:30"
     },
-    "seenAt": "2026-12-11T10:37:08.758Z"
+    "seenAt": "2026-12-11T12:03:17.065Z"
    },
    {
     "id": null,
@@ -1264,7 +1517,7 @@
      "date": "2027-03-07",
      "time": "10:30"
     },
-    "seenAt": "2026-12-11T10:37:08.758Z"
+    "seenAt": "2026-12-11T12:03:17.065Z"
    },
    {
     "id": null,
@@ -1287,7 +1540,7 @@
      "date": "2027-03-21",
      "time": "12:30"
     },
-    "seenAt": "2026-12-11T10:37:08.758Z"
+    "seenAt": "2026-12-11T12:03:17.065Z"
    },
    {
     "id": null,
@@ -1310,7 +1563,7 @@
      "date": "2027-03-07",
      "time": "12:30"
     },
-    "seenAt": "2026-12-11T10:37:08.758Z"
+    "seenAt": "2026-12-11T12:03:17.065Z"
    },
    {
     "id": 6874,
@@ -1333,7 +1586,7 @@
      "date": "2027-03-14",
      "time": "16:00"
     },
-    "seenAt": "2026-12-11T10:37:08.758Z"
+    "seenAt": "2026-12-11T12:03:17.065Z"
    },
    {
     "id": 6872,
@@ -1356,7 +1609,7 @@
      "date": "2027-03-13",
      "time": "12:00"
     },
-    "seenAt": "2026-12-11T10:37:08.758Z"
+    "seenAt": "2026-12-11T12:03:17.065Z"
    },
    {
     "id": null,
@@ -1379,7 +1632,7 @@
      "date": "2027-03-22",
      "time": "10:30"
     },
-    "seenAt": "2026-12-11T10:37:08.758Z"
+    "seenAt": "2026-12-11T12:03:17.065Z"
    },
    {
     "id": null,
@@ -1402,7 +1655,7 @@
      "date": "2027-03-19",
      "time": "14:30"
     },
-    "seenAt": "2026-12-11T10:37:08.758Z"
+    "seenAt": "2026-12-11T12:03:17.065Z"
    },
    {
     "id": null,
@@ -1425,7 +1678,7 @@
      "date": "2027-03-07",
      "time": "10:30"
     },
-    "seenAt": "2026-12-11T10:37:08.758Z"
+    "seenAt": "2026-12-11T12:03:17.065Z"
    },
    {
     "id": null,
@@ -1448,7 +1701,7 @@
      "date": "2027-03-07",
      "time": "10:30"
     },
-    "seenAt": "2026-12-11T10:37:08.758Z"
+    "seenAt": "2026-12-11T12:03:17.065Z"
    },
    {
     "id": 6873,
@@ -1471,7 +1724,7 @@
      "date": "2027-03-21",
      "time": "20:00"
     },
-    "seenAt": "2026-12-11T10:37:08.758Z"
+    "seenAt": "2026-12-11T12:03:17.065Z"
    },
    {
     "id": 6866,
@@ -1494,7 +1747,7 @@
      "date": "2027-02-26",
      "time": "15:00"
     },
-    "seenAt": "2026-12-11T10:37:08.758Z"
+    "seenAt": "2026-12-11T12:03:17.065Z"
    },
    {
     "id": null,
@@ -1517,7 +1770,7 @@
      "date": "2027-03-20",
      "time": "10:30"
     },
-    "seenAt": "2026-12-11T10:37:08.758Z"
+    "seenAt": "2026-12-11T12:03:17.065Z"
    },
    {
     "id": 6867,
@@ -1540,7 +1793,7 @@
      "date": "2027-03-21",
      "time": "15:00"
     },
-    "seenAt": "2026-12-11T10:37:08.758Z"
+    "seenAt": "2026-12-11T12:03:17.065Z"
    },
    {
     "id": null,
@@ -1563,7 +1816,7 @@
      "date": "2027-04-06",
      "time": "20:30"
     },
-    "seenAt": "2026-12-11T10:37:08.758Z"
+    "seenAt": "2026-12-11T12:03:17.065Z"
    },
    {
     "id": 6868,
@@ -1586,12 +1839,12 @@
      "date": "2027-04-26",
      "time": "15:00"
     },
-    "seenAt": "2026-12-11T10:37:08.758Z"
+    "seenAt": "2026-12-11T12:03:17.065Z"
    }
   ]
  },
  "stats": {
-  "at": "2026-12-11T10:37:16.042Z",
+  "at": "2026-12-11T12:03:24.931Z",
   "online": 3,
   "students": 3,
   "installs": 4
