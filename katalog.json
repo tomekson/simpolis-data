@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-15T15:00:24.269Z",
+ "updatedAt": "2026-12-15T16:36:04.253Z",
  "harmo": {
   "fetchedAt": "2026-12-15T11:35:41.110Z",
   "rows": [
@@ -111,12 +111,12 @@
   ]
  },
  "sis": {
-  "fetchedAt": "2026-12-15T15:00:25.270Z",
+  "fetchedAt": "2026-12-15T16:36:02.082Z",
   "rows": [
    {
     "id": null,
     "name": "Ateliér VŠEM: Od frustrace k angažovanosti",
-    "descrip": "Ateliér VŠEM. Termíny konání: 26. 10. 2026 (17:30 - 20:30) 03. 12. 2026 (17:30 - 20:30) 04. 02. 2027 (17:30 - 20:30) 01. 04. 2027 (17:30 - 20:30) 03. 06. 2027 (17:30 - 20:30) Lektor: Mgr. Julie Kaletová. Ateliéry VŠEM vytváří paralelní linii k běžnému studiu – umožňují zažít něco, co se do klasické přednášky zpravidla nevejde: osobní zkušenost, hlubokou interakci a prostor pro vlastní hledání. Pre",
+    "descrip": "Ateliér VŠEM. Termíny konání: 26. 10. 2026 (17:30 - 20:30) 03. 12. 2026 (17:30 - 20:30) 04. 02. 2027 (17:30 - 20:30) 01. 04. 2027 (17:30 - 20:30) 03. 06. 2027 (17:30 - 20:30) Lektor: Mgr. Julie Kaletová. Ateliéry VŠEM vytváří paralelní linii k běžnému studiu – umožňují zažít něco, co se do klasické přednášky zpravidla nevejde: osobní zkušenost, hlubokou interakci a prostor pro vlastní hledání. Prezenční formou v budově VŠEM.",
     "capacity": 13,
     "signinFrom": {
      "date": "2026-09-15",
@@ -134,7 +134,7 @@
      "date": "2027-06-03",
      "time": "20:30"
     },
-    "seenAt": "2026-12-15T15:00:25.270Z"
+    "seenAt": "2026-12-15T16:36:02.082Z"
    },
    {
     "id": null,
@@ -157,12 +157,12 @@
      "date": "2026-12-24",
      "time": "20:00"
     },
-    "seenAt": "2026-12-15T15:00:25.270Z"
+    "seenAt": "2026-12-15T16:36:02.082Z"
    },
    {
     "id": null,
     "name": "Ateliér VŠEM: Sebepoznání",
-    "descrip": "Ateliér VŠEM. Termíny konání: 10. 11. 2026 (17:30 - 20:30) 15. 12. 2026 (17:30 - 20:30) 09. 02. 2027 (17:30 - 20:30) 09. 03. 2027 (17:30 - 20:30) 11. 05. 2027 (17:30 - 20:30) 15. 06. 2027 (17:30 - 20:30) Lektor: Mgr. Petra Kafková, MBA, MBE. Ateliéry VŠEM vytváří paralelní linii k běžnému studiu – umožňují zažít něco, co se do klasické přednášky zpravidla nevejde: osobní zkušenost, hlubokou intera",
+    "descrip": "Ateliér VŠEM. Termíny konání: 10. 11. 2026 (17:30 - 20:30) 15. 12. 2026 (17:30 - 20:30) 09. 02. 2027 (17:30 - 20:30) 09. 03. 2027 (17:30 - 20:30) 11. 05. 2027 (17:30 - 20:30) 15. 06. 2027 (17:30 - 20:30) Lektor: Mgr. Petra Kafková, MBA, MBE. Ateliéry VŠEM vytváří paralelní linii k běžnému studiu – umožňují zažít něco, co se do klasické přednášky zpravidla nevejde: osobní zkušenost, hlubokou interakci a prostor pro vlastní hledání. Přihlášení/Odhlášení do: 3 dny před konáním prvního setkání (do 12:00). Prezenční formou v budově VŠEM.",
     "capacity": 1,
     "signinFrom": {
      "date": "2026-09-15",
@@ -180,7 +180,7 @@
      "date": "2027-06-15",
      "time": "20:30"
     },
-    "seenAt": "2026-12-15T15:00:25.270Z"
+    "seenAt": "2026-12-15T16:36:02.082Z"
    },
    {
     "id": null,
@@ -203,12 +203,12 @@
      "date": "2026-12-31",
      "time": "22:00"
     },
-    "seenAt": "2026-12-15T15:00:25.270Z"
+    "seenAt": "2026-12-15T16:36:02.082Z"
    },
    {
     "id": null,
     "name": "Ateliér VŠEM: Marketing bez filtrů",
-    "descrip": "Ateliér VŠEM. Termíny konání 16.11.2026 (17:30 - 20:30) 15.02.2027 (17:30 - 20:30) 17.05.2027 (17:30 - 20:30) Lektor: Mgr. Radka Mikulíková. Ateliéry VŠEM vytváří paralelní linii k běžnému studiu – umožňují zažít něco, co se do klasické přednášky zpravidla nevejde: osobní zkušenost, hlubokou interakci a prostor pro vlastní hledání. Přihlášení/Odhlášení do: 3 dny před konáním prvního setkání (do 12",
+    "descrip": "Ateliér VŠEM. Termíny konání 16.11.2026 (17:30 - 20:30) 15.02.2027 (17:30 - 20:30) 17.05.2027 (17:30 - 20:30) Lektor: Mgr. Radka Mikulíková. Ateliéry VŠEM vytváří paralelní linii k běžnému studiu – umožňují zažít něco, co se do klasické přednášky zpravidla nevejde: osobní zkušenost, hlubokou interakci a prostor pro vlastní hledání. Přihlášení/Odhlášení do: 3 dny před konáním prvního setkání (do 12:00). Prezenční formou v budově VŠEM.",
     "capacity": 0,
     "signinFrom": {
      "date": "2026-09-15",
@@ -226,7 +226,7 @@
      "date": "2027-05-17",
      "time": "20:30"
     },
-    "seenAt": "2026-12-15T15:00:25.270Z"
+    "seenAt": "2026-12-15T16:36:02.082Z"
    },
    {
     "id": null,
@@ -249,12 +249,12 @@
      "date": "2026-12-18",
      "time": "12:00"
     },
-    "seenAt": "2026-12-15T13:21:57.920Z"
+    "seenAt": "2026-12-15T16:36:02.082Z"
    },
    {
     "id": null,
     "name": "Ateliér VŠEM: Od nápadu k fungujícímu projektu",
-    "descrip": "Ateliér VŠEM. Termíny konání: 02.12.2026 (17:30 - 20:30) 14.04.2027 (17:30 - 20:30) 02.06.2027 (17:30 - 20:30) Lektor: Bc. Firas Oukde. Ateliéry VŠEM vytváří paralelní linii k běžnému studiu – umožňují zažít něco, co se do klasické přednášky zpravidla nevejde: osobní zkušenost, hlubokou interakci a prostor pro vlastní hledání. Přihlášení/Odhlášení do: 3 dny před konáním prvního setkání (do 12:00).",
+    "descrip": "Ateliér VŠEM. Termíny konání: 02.12.2026 (17:30 - 20:30) 14.04.2027 (17:30 - 20:30) 02.06.2027 (17:30 - 20:30) Lektor: Bc. Firas Oukde. Ateliéry VŠEM vytváří paralelní linii k běžnému studiu – umožňují zažít něco, co se do klasické přednášky zpravidla nevejde: osobní zkušenost, hlubokou interakci a prostor pro vlastní hledání. Přihlášení/Odhlášení do: 3 dny před konáním prvního setkání (do 12:00). Prezenční formou v budově VŠEM.",
     "capacity": 1,
     "signinFrom": {
      "date": "2026-09-15",
@@ -272,12 +272,12 @@
      "date": "2027-06-02",
      "time": "20:30"
     },
-    "seenAt": "2026-12-15T15:00:25.270Z"
+    "seenAt": "2026-12-15T16:36:02.082Z"
    },
    {
     "id": null,
     "name": "Václav Moravec v podcastu Knajpa živě na VŠEM",
-    "descrip": "Václav Moravec živě na VŠEM: Buďte součástí natáčení podcastu Knajpa. Termín konání: úterý 15. 12. 2026 (17:15 - 20:00). Podcast moderují Michal Gross a Michal Slavík. Přihlášení/odhlášení do pondělí 14. 12. 2026, 11:59 hod. Možnost uplatnit v rámci plnění studijní povinnosti - účast na 10 akcích v rámci přednáškových cyklů VŠEM a relevantní vyplnění ankety k akci v SIS VŠEM do 7 dnů. Docházku je",
+    "descrip": "Václav Moravec živě na VŠEM: Buďte součástí natáčení podcastu Knajpa. Termín konání: úterý 15. 12. 2026 (17:15 - 20:00). Podcast moderují Michal Gross a Michal Slavík. Přihlášení/odhlášení do pondělí 14. 12. 2026, 11:59 hod. Možnost uplatnit v rámci plnění studijní povinnosti - účast na 10 akcích v rámci přednáškových cyklů VŠEM a relevantní vyplnění ankety k akci v SIS VŠEM do 7 dnů. Docházku je nutné vždy řádně registrovat studentským průkazem.",
     "capacity": 8,
     "signinFrom": {
      "date": "2026-12-01",
@@ -295,7 +295,7 @@
      "date": "2026-12-15",
      "time": "20:00"
     },
-    "seenAt": "2026-12-15T15:00:25.270Z"
+    "seenAt": "2026-12-15T16:36:02.082Z"
    },
    {
     "id": null,
@@ -318,7 +318,7 @@
      "date": "2026-12-19",
      "time": "15:00"
     },
-    "seenAt": "2026-12-15T13:21:57.920Z"
+    "seenAt": "2026-12-15T16:36:02.082Z"
    },
    {
     "id": 6915,
@@ -341,7 +341,7 @@
      "date": "2027-01-05",
      "time": "19:30"
     },
-    "seenAt": "2026-12-15T15:00:25.270Z"
+    "seenAt": "2026-12-15T16:36:02.082Z"
    },
    {
     "id": 6911,
@@ -364,12 +364,12 @@
      "date": "2027-01-06",
      "time": "20:00"
     },
-    "seenAt": "2026-12-15T15:00:25.270Z"
+    "seenAt": "2026-12-15T16:36:02.082Z"
    },
    {
     "id": null,
     "name": "PA Daně a daňová politika (Bc./Ing.)",
-    "descrip": "Praktická aplikace. Termíny konání: 07.01.2027 (přednáška 09:00 - 12:00) 14.01.2027 (přednáška 09:00 - 12:00) 21.01.2027 (přednáška 09:00 - 12:00) 28.01.2027 (videocvičení 09:00 - 10:30) Vyučující: Ing. David Mareš, M.B.A., Ph.D. PŘIHLÁŠENÍ NA PA JE ZÁVAZNÉ S POVINNOU ÚČASTÍ, KTEROU STANOVUJE VYUČUJÍCÍ. Termíny praktické aplikace nesmí kolidovat s termíny výuky studijních předmětů, které má studen",
+    "descrip": "Praktická aplikace. Termíny konání: 07.01.2027 (přednáška 09:00 - 12:00) 14.01.2027 (přednáška 09:00 - 12:00) 21.01.2027 (přednáška 09:00 - 12:00) 28.01.2027 (videocvičení 09:00 - 10:30) Vyučující: Ing. David Mareš, M.B.A., Ph.D. PŘIHLÁŠENÍ NA PA JE ZÁVAZNÉ S POVINNOU ÚČASTÍ, KTEROU STANOVUJE VYUČUJÍCÍ. Termíny praktické aplikace nesmí kolidovat s termíny výuky studijních předmětů, které má student ve svém rozvrhu. Přihlášení/Odhlášení do: 3 dny před konáním PA (do 12:00). Není určeno pro studenty, kteří mají tento předmět jako součást zaměření studia. Kód pro připojení k videocvičení má student k dispozici v Portálu studenta VŠEM nejpozději 24 hod. před zahájením první výuky.",
     "capacity": 30,
     "signinFrom": {
      "date": "2026-12-17",
@@ -387,12 +387,12 @@
      "date": "2027-01-28",
      "time": "10:30"
     },
-    "seenAt": "2026-12-15T15:00:25.270Z"
+    "seenAt": "2026-12-15T16:36:02.082Z"
    },
    {
     "id": null,
     "name": "PA Tvorba webu (Bc./Ing.)",
-    "descrip": "Praktická aplikace. Termíny konání: 08.01.2027 (přednáška 09:00 - 12:00) 15.01.2027 (přednáška 09:00 - 12:00) 29.01.2027 (videocvičení 11:00 - 12:30) 03.02.2027 (přednáška 09:00 - 12:00) 12.02.2027(přednáška 09:00 - 12:00) Vyučující: Ing. Vítězslav Klement, MBA PŘIHLÁŠENÍ NA PA JE ZÁVAZNÉ S POVINNOU ÚČASTÍ, KTEROU STANOVUJE VYUČUJÍCÍ. Termíny praktické aplikace nesmí kolidovat s termíny výuky stud",
+    "descrip": "Praktická aplikace. Termíny konání: 08.01.2027 (přednáška 09:00 - 12:00) 15.01.2027 (přednáška 09:00 - 12:00) 29.01.2027 (videocvičení 11:00 - 12:30) 03.02.2027 (přednáška 09:00 - 12:00) 12.02.2027(přednáška 09:00 - 12:00) Vyučující: Ing. Vítězslav Klement, MBA PŘIHLÁŠENÍ NA PA JE ZÁVAZNÉ S POVINNOU ÚČASTÍ, KTEROU STANOVUJE VYUČUJÍCÍ. Termíny praktické aplikace nesmí kolidovat s termíny výuky studijních předmětů, které má student ve svém rozvrhu. Přihlášení/Odhlášení do: 3 dny před konáním PA (do 12:00). Není určeno pro studenty, kteří mají tento předmět jako součást zaměření studia. Kód pro připojení k videocvičení má student k dispozici v Portálu studenta VŠEM nejpozději 24 hod. před zahájením první výuky.",
     "capacity": 30,
     "signinFrom": {
      "date": "2026-12-17",
@@ -410,12 +410,12 @@
      "date": "2027-02-12",
      "time": "12:00"
     },
-    "seenAt": "2026-12-15T15:00:25.270Z"
+    "seenAt": "2026-12-15T16:36:02.082Z"
    },
    {
     "id": null,
     "name": "PA Mezinárodní vztahy (Bc./Ing.)",
-    "descrip": "Praktická aplikace. Termíny konání: 09.01.2027 (13:00 - 16:00) 06.02.2027 (11:00 - 12:30) 20.02.2027 (13:00 - 16:00) Vyučující: PhDr. Ing. Petr Mašín, Ph.D., DBA PŘIHLÁŠENÍ NA PA JE ZÁVAZNÉ S POVINNOU ÚČASTÍ, KTEROU STANOVUJE VYUČUJÍCÍ. Termíny praktické aplikace nesmí kolidovat s termíny výuky studijních předmětů, které má student ve svém rozvrhu. Přihlášení/Odhlášení do: 3 dny před konáním PA (d",
+    "descrip": "Praktická aplikace. Termíny konání: 09.01.2027 (13:00 - 16:00) 06.02.2027 (11:00 - 12:30) 20.02.2027 (13:00 - 16:00) Vyučující: PhDr. Ing. Petr Mašín, Ph.D., DBA PŘIHLÁŠENÍ NA PA JE ZÁVAZNÉ S POVINNOU ÚČASTÍ, KTEROU STANOVUJE VYUČUJÍCÍ. Termíny praktické aplikace nesmí kolidovat s termíny výuky studijních předmětů, které má student ve svém rozvrhu. Přihlášení/Odhlášení do: 3 dny před konáním PA (do 12:00). Není určeno pro studenty, kteří mají tento předmět jako součást zaměření studia. Realizace výuky on-line prostřednictvím MS Teams, kdy kód pro přihlášení do týmu má student k dispozici v Portálu studenta VŠEM nejpozději 24 hod. před zahájením první výuky.",
     "capacity": 30,
     "signinFrom": {
      "date": "2026-12-17",
@@ -433,12 +433,12 @@
      "date": "2027-02-20",
      "time": "16:00"
     },
-    "seenAt": "2026-12-15T15:00:25.270Z"
+    "seenAt": "2026-12-15T16:36:02.082Z"
    },
    {
     "id": null,
     "name": "PA Právo ve sportu (Bc./Ing.)",
-    "descrip": "Praktická aplikace. Termíny konání: 09.01.2027 (13:00 - 16:00) 24.01.2027 (09:00 - 12:00) 06.02.2027 (15:00 - 16:30) Vyučující: JUDr. Denisa Kubová PŘIHLÁŠENÍ NA PA JE ZÁVAZNÉ S POVINNOU ÚČASTÍ, KTEROU STANOVUJE VYUČUJÍCÍ. Termíny praktické aplikace nesmí kolidovat s termíny výuky studijních předmětů, které má student ve svém rozvrhu. Přihlášení/Odhlášení do: 3 dny před konáním PA (do 12:00). Není",
+    "descrip": "Praktická aplikace. Termíny konání: 09.01.2027 (13:00 - 16:00) 24.01.2027 (09:00 - 12:00) 06.02.2027 (15:00 - 16:30) Vyučující: JUDr. Denisa Kubová PŘIHLÁŠENÍ NA PA JE ZÁVAZNÉ S POVINNOU ÚČASTÍ, KTEROU STANOVUJE VYUČUJÍCÍ. Termíny praktické aplikace nesmí kolidovat s termíny výuky studijních předmětů, které má student ve svém rozvrhu. Přihlášení/Odhlášení do: 3 dny před konáním PA (do 12:00). Není určeno pro studenty, kteří mají tento předmět jako součást zaměření studia. Realizace výuky on-line prostřednictvím MS Teams, kdy kód pro přihlášení do týmu má student k dispozici v Portálu studenta VŠEM nejpozději 24 hod. před zahájením první výuky.",
     "capacity": 30,
     "signinFrom": {
      "date": "2026-12-17",
@@ -456,12 +456,12 @@
      "date": "2027-02-06",
      "time": "16:30"
     },
-    "seenAt": "2026-12-15T15:00:25.270Z"
+    "seenAt": "2026-12-15T16:36:02.082Z"
    },
    {
     "id": null,
     "name": "PA Web product placement (Bc./Ing.)",
-    "descrip": "Praktická aplikace. Termíny konání: 09.01.2027 (13:00-16:00) 24.01.2027 (09:00-10:30) 13.02.2027 (09:00-12:00) Vyučující: Ing. Kamila Tišlerová, Ph.D. PŘIHLÁŠENÍ NA PA JE ZÁVAZNÉ S POVINNOU ÚČASTÍ, KTEROU STANOVUJE VYUČUJÍCÍ. Termíny praktické aplikace nesmí kolidovat s termíny výuky studijních předmětů, které má student ve svém rozvrhu. Přihlášení/Odhlášení do: 3 dny před konáním PA (do 12:00). N",
+    "descrip": "Praktická aplikace. Termíny konání: 09.01.2027 (13:00-16:00) 24.01.2027 (09:00-10:30) 13.02.2027 (09:00-12:00) Vyučující: Ing. Kamila Tišlerová, Ph.D. PŘIHLÁŠENÍ NA PA JE ZÁVAZNÉ S POVINNOU ÚČASTÍ, KTEROU STANOVUJE VYUČUJÍCÍ. Termíny praktické aplikace nesmí kolidovat s termíny výuky studijních předmětů, které má student ve svém rozvrhu. Přihlášení/Odhlášení do: 3 dny před konáním PA (do 12:00). Není určeno pro studenty, kteří mají tento předmět jako součást zaměření studia. Realizace výuky on-line prostřednictvím MS Teams, kdy kód pro přihlášení do týmu má student k dispozici v Portálu studenta VŠEM nejpozději 24 hod. před zahájením první výuky.",
     "capacity": 30,
     "signinFrom": {
      "date": "2026-12-17",
@@ -479,12 +479,12 @@
      "date": "2027-02-13",
      "time": "12:00"
     },
-    "seenAt": "2026-12-15T15:00:25.270Z"
+    "seenAt": "2026-12-15T16:36:02.082Z"
    },
    {
     "id": null,
     "name": "PA Event marketing (Bc./Ing.)",
-    "descrip": "Praktická aplikace. Termíny konání: 10.01.2027 (přednáška 09:00 - 12:00) 23.01.2027 (videocvičení 13:00 - 14:30) 07.02.2027 (přednáška 09:00 - 12:00) Vyučující: Mgr. Kateřina Chvátalová, Ph.D. PŘIHLÁŠENÍ NA PA JE ZÁVAZNÉ S POVINNOU ÚČASTÍ, KTEROU STANOVUJE VYUČUJÍCÍ. Termíny praktické aplikace nesmí kolidovat s termíny výuky studijních předmětů, které má student ve svém rozvrhu. Přihlášení/Odhláše",
+    "descrip": "Praktická aplikace. Termíny konání: 10.01.2027 (přednáška 09:00 - 12:00) 23.01.2027 (videocvičení 13:00 - 14:30) 07.02.2027 (přednáška 09:00 - 12:00) Vyučující: Mgr. Kateřina Chvátalová, Ph.D. PŘIHLÁŠENÍ NA PA JE ZÁVAZNÉ S POVINNOU ÚČASTÍ, KTEROU STANOVUJE VYUČUJÍCÍ. Termíny praktické aplikace nesmí kolidovat s termíny výuky studijních předmětů, které má student ve svém rozvrhu. Přihlášení/Odhlášení do: 3 dny před konáním PA (do 12:00). Není určeno pro studenty, kteří mají tento předmět jako součást zaměření studia. Realizace výuky on-line prostřednictvím MS Teams, kdy kód pro přihlášení do týmu má student k dispozici v Portálu studenta VŠEM nejpozději 24 hod. před zahájením první výuky.",
     "capacity": 30,
     "signinFrom": {
      "date": "2026-12-17",
@@ -502,12 +502,12 @@
      "date": "2027-02-07",
      "time": "12:00"
     },
-    "seenAt": "2026-12-15T15:00:25.270Z"
+    "seenAt": "2026-12-15T16:36:02.082Z"
    },
    {
     "id": null,
     "name": "PA Psychologie osobnosti (Bc./Ing.)",
-    "descrip": "Praktická aplikace. Termíny konání: 10.01.2027 (přednáška 09:00 - 12:00) 23.01.2027 (videocvičení 13:00 - 14:30) 06.02.2027 (přednáška 09:00 - 12:00) Vyučující: Mgr. Aneta Boháčová, Ph.D. PŘIHLÁŠENÍ NA PA JE ZÁVAZNÉ S POVINNOU ÚČASTÍ, KTEROU STANOVUJE VYUČUJÍCÍ. Termíny praktické aplikace nesmí kolidovat s termíny výuky studijních předmětů, které má student ve svém rozvrhu. Přihlášení/Odhlášení do",
+    "descrip": "Praktická aplikace. Termíny konání: 10.01.2027 (přednáška 09:00 - 12:00) 23.01.2027 (videocvičení 13:00 - 14:30) 06.02.2027 (přednáška 09:00 - 12:00) Vyučující: Mgr. Aneta Boháčová, Ph.D. PŘIHLÁŠENÍ NA PA JE ZÁVAZNÉ S POVINNOU ÚČASTÍ, KTEROU STANOVUJE VYUČUJÍCÍ. Termíny praktické aplikace nesmí kolidovat s termíny výuky studijních předmětů, které má student ve svém rozvrhu. Přihlášení/Odhlášení do: 3 dny před konáním PA (do 12:00). Není určeno pro studenty, kteří mají tento předmět jako součást zaměření studia. Realizace výuky on-line prostřednictvím MS Teams, kdy kód pro přihlášení do týmu má student k dispozici v Portálu studenta VŠEM nejpozději 24 hod. před zahájením první výuky.",
     "capacity": 30,
     "signinFrom": {
      "date": "2026-12-17",
@@ -525,12 +525,12 @@
      "date": "2027-02-06",
      "time": "12:00"
     },
-    "seenAt": "2026-12-15T15:00:25.270Z"
+    "seenAt": "2026-12-15T16:36:02.082Z"
    },
    {
     "id": null,
     "name": "PA Google analytics (Bc./Ing.)",
-    "descrip": "Praktická aplikace. Termíny konání: 10.01.2027 (13:00 - 16:00) 24.01.2027 (11:00 - 12:30) 07.02.2027 (09:00 - 12:00) Vyučující: Ing. Lenka Anna Moravec PŘIHLÁŠENÍ NA PA JE ZÁVAZNÉ S POVINNOU ÚČASTÍ, KTEROU STANOVUJE VYUČUJÍCÍ. Termíny praktické aplikace nesmí kolidovat s termíny výuky studijních předmětů, které má student ve svém rozvrhu. Přihlášení/Odhlášení do: 3 dny před konáním PA (do 12:00).",
+    "descrip": "Praktická aplikace. Termíny konání: 10.01.2027 (13:00 - 16:00) 24.01.2027 (11:00 - 12:30) 07.02.2027 (09:00 - 12:00) Vyučující: Ing. Lenka Anna Moravec PŘIHLÁŠENÍ NA PA JE ZÁVAZNÉ S POVINNOU ÚČASTÍ, KTEROU STANOVUJE VYUČUJÍCÍ. Termíny praktické aplikace nesmí kolidovat s termíny výuky studijních předmětů, které má student ve svém rozvrhu. Přihlášení/Odhlášení do: 3 dny před konáním PA (do 12:00). Není určeno pro studenty, kteří mají tento předmět jako součást zaměření studia. Realizace výuky on-line prostřednictvím MS Teams, kdy kód pro přihlášení do týmu má student k dispozici v Portálu studenta VŠEM nejpozději 24 hod. před zahájením první výuky.",
     "capacity": 30,
     "signinFrom": {
      "date": "2026-12-17",
@@ -548,12 +548,12 @@
      "date": "2027-02-07",
      "time": "12:00"
     },
-    "seenAt": "2026-12-15T15:00:25.270Z"
+    "seenAt": "2026-12-15T16:36:02.082Z"
    },
    {
     "id": null,
     "name": "PA Event management (Bc./Ing.)",
-    "descrip": "Praktická aplikace. Termíny konání: 10.01.2027 (přednáška 14:00 - 17:00) 23.01.2027 (viceocvičení 15:00 - 16:30) 21.02.2027 (přednáška 14:00 - 17:00) Vyučující: Mgr. Kateřina Chvátalová, Ph.D. PŘIHLÁŠENÍ NA PA JE ZÁVAZNÉ S POVINNOU ÚČASTÍ, KTEROU STANOVUJE VYUČUJÍCÍ. Termíny praktické aplikace nesmí kolidovat s termíny výuky studijních předmětů, které má student ve svém rozvrhu. Přihlášení/Odhláše",
+    "descrip": "Praktická aplikace. Termíny konání: 10.01.2027 (přednáška 14:00 - 17:00) 23.01.2027 (viceocvičení 15:00 - 16:30) 21.02.2027 (přednáška 14:00 - 17:00) Vyučující: Mgr. Kateřina Chvátalová, Ph.D. PŘIHLÁŠENÍ NA PA JE ZÁVAZNÉ S POVINNOU ÚČASTÍ, KTEROU STANOVUJE VYUČUJÍCÍ. Termíny praktické aplikace nesmí kolidovat s termíny výuky studijních předmětů, které má student ve svém rozvrhu. Přihlášení/Odhlášení do: 3 dny před konáním PA (do 12:00). Není určeno pro studenty, kteří mají tento předmět jako součást zaměření studia. Realizace výuky on-line prostřednictvím MS Teams, kdy kód pro přihlášení do týmu má student k dispozici v Portálu studenta VŠEM nejpozději 24 hod. před zahájením první výuky.",
     "capacity": 30,
     "signinFrom": {
      "date": "2026-12-17",
@@ -571,7 +571,7 @@
      "date": "2027-02-21",
      "time": "17:00"
     },
-    "seenAt": "2026-12-15T15:00:25.270Z"
+    "seenAt": "2026-12-15T16:36:02.082Z"
    },
    {
     "id": 6916,
@@ -594,7 +594,7 @@
      "date": "2027-01-12",
      "time": "19:30"
     },
-    "seenAt": "2026-12-15T15:00:25.270Z"
+    "seenAt": "2026-12-15T16:36:02.082Z"
    },
    {
     "id": 6912,
@@ -617,13 +617,13 @@
      "date": "2027-01-12",
      "time": "20:00"
     },
-    "seenAt": "2026-12-15T15:00:25.270Z"
+    "seenAt": "2026-12-15T16:36:02.082Z"
    },
    {
     "id": 6909,
     "name": "Opakování ke státnicím (bc/EM)",
     "descrip": "Seminář Opakování ke státnicím s PhDr. Ing. Petrem Mašínem, Ph.D., DBA mohou studenti bakalářského programu využít v rámci přípravy na písemné a ústní závěrečné zkoušky. Seminář se bude týkat ZZK Management (zahájení studia od 04/2020), otázky 1 - 10. Realizace on-line prostřednictvím MS Teams, kdy kód pro přihlášení do týmu má student k dispozici v Portálu studenta VŠEM nejpozději v den konání ak",
-    "capacity": 183,
+    "capacity": 182,
     "signinFrom": {
      "date": "2026-12-11",
      "time": "12:00"
@@ -640,7 +640,7 @@
      "date": "2027-01-13",
      "time": "17:00"
     },
-    "seenAt": "2026-12-15T15:00:25.270Z"
+    "seenAt": "2026-12-15T15:50:40.696Z"
    },
    {
     "id": 6913,
@@ -663,12 +663,12 @@
      "date": "2027-01-13",
      "time": "20:00"
     },
-    "seenAt": "2026-12-15T15:00:25.270Z"
+    "seenAt": "2026-12-15T16:36:02.082Z"
    },
    {
     "id": null,
     "name": "PA Budování osobního/firemního brandu na sociálních sítích (Bc./Ing.)",
-    "descrip": "Praktická aplikace. Termíny konání: 14.01.2027 (přednáška 09:00 - 12:00) 21.01.2027 (přednáška 09:00 - 12:00) 04.02.2027 (přednáška 09:00 - 12:00) 10.02.2027 (přednáška 14:00 - 17:00) 24.02.2027 (videocvičení 13:00 - 14:30) Vyučující: Mgr. Radka Mikulíková PŘIHLÁŠENÍ NA PA JE ZÁVAZNÉ S POVINNOU ÚČASTÍ, KTEROU STANOVUJE VYUČUJÍCÍ. Termíny praktické aplikace nesmí kolidovat s termíny výuky studijníc",
+    "descrip": "Praktická aplikace. Termíny konání: 14.01.2027 (přednáška 09:00 - 12:00) 21.01.2027 (přednáška 09:00 - 12:00) 04.02.2027 (přednáška 09:00 - 12:00) 10.02.2027 (přednáška 14:00 - 17:00) 24.02.2027 (videocvičení 13:00 - 14:30) Vyučující: Mgr. Radka Mikulíková PŘIHLÁŠENÍ NA PA JE ZÁVAZNÉ S POVINNOU ÚČASTÍ, KTEROU STANOVUJE VYUČUJÍCÍ. Termíny praktické aplikace nesmí kolidovat s termíny výuky studijních předmětů, které má student ve svém rozvrhu. Přihlášení/Odhlášení do: 3 dny před konáním PA (do 12:00). Není určeno pro studenty, kteří mají tento předmět jako součást zaměření studia. Kód pro připojení k videocvičení má student k dispozici v Portálu studenta VŠEM nejpozději 24 hod. před zahájením první výuky.",
     "capacity": 30,
     "signinFrom": {
      "date": "2026-12-17",
@@ -686,12 +686,12 @@
      "date": "2027-02-24",
      "time": "14:30"
     },
-    "seenAt": "2026-12-15T15:00:25.270Z"
+    "seenAt": "2026-12-15T16:36:02.082Z"
    },
    {
     "id": null,
     "name": "PA Influencer marketing a sociální sítě I (Bc./Ing.)",
-    "descrip": "Praktická aplikace. Termíny konání: 14.01.2027 (přednáška 14:00 - 17:00) 14.01.2027 (přednáška 14:00 - 17:00) 04.02.2027 (přednáška 14:00 - 17:00) 10.02.2027 (přednáška 09:00 - 12:00) 24.02.2027 (videocvičení 15:00 - 16:30) Vyučující: Mgr. Radka Mikulíková PŘIHLÁŠENÍ NA PA JE ZÁVAZNÉ S POVINNOU ÚČASTÍ, KTEROU STANOVUJE VYUČUJÍCÍ. Termíny praktické aplikace nesmí kolidovat s termíny výuky studijníc",
+    "descrip": "Praktická aplikace. Termíny konání: 14.01.2027 (přednáška 14:00 - 17:00) 14.01.2027 (přednáška 14:00 - 17:00) 04.02.2027 (přednáška 14:00 - 17:00) 10.02.2027 (přednáška 09:00 - 12:00) 24.02.2027 (videocvičení 15:00 - 16:30) Vyučující: Mgr. Radka Mikulíková PŘIHLÁŠENÍ NA PA JE ZÁVAZNÉ S POVINNOU ÚČASTÍ, KTEROU STANOVUJE VYUČUJÍCÍ. Termíny praktické aplikace nesmí kolidovat s termíny výuky studijních předmětů, které má student ve svém rozvrhu. Přihlášení/Odhlášení do: 3 dny před konáním PA (do 12:00). Není určeno pro studenty, kteří mají tento předmět jako součást zaměření studia. Kód pro připojení k videocvičení má student k dispozici v Portálu studenta VŠEM nejpozději 24 hod. před zahájením první výuky.",
     "capacity": 30,
     "signinFrom": {
      "date": "2026-12-17",
@@ -709,13 +709,13 @@
      "date": "2027-02-24",
      "time": "16:30"
     },
-    "seenAt": "2026-12-15T15:00:25.270Z"
+    "seenAt": "2026-12-15T16:36:02.082Z"
    },
    {
     "id": 6910,
     "name": "Opakování ke státnicím (bc/EM)",
     "descrip": "Seminář Opakování ke státnicím PhDr. Gabrielou Ježkovou Petrů, Ph.D. mohou studenti bakalářského programu využít v rámci přípravy na písemné a ústní závěrečné zkoušky. Seminář se bude týkat ZZK Management (zahájení studia od 04/2020), otázky 11 - 15. Realizace on-line prostřednictvím MS Teams, kdy kód pro přihlášení do týmu má student k dispozici v Portálu studenta VŠEM nejpozději v den konání akc",
-    "capacity": 181,
+    "capacity": 180,
     "signinFrom": {
      "date": "2026-12-11",
      "time": "12:00"
@@ -732,7 +732,7 @@
      "date": "2027-01-14",
      "time": "19:30"
     },
-    "seenAt": "2026-12-15T15:00:25.270Z"
+    "seenAt": "2026-12-15T15:50:40.696Z"
    },
    {
     "id": 6875,
@@ -755,12 +755,12 @@
      "date": "2027-02-12",
      "time": "12:00"
     },
-    "seenAt": "2026-12-15T15:00:25.270Z"
+    "seenAt": "2026-12-15T16:36:02.082Z"
    },
    {
     "id": null,
     "name": "PA Etika a společenská odpovědnost influencera (Bc./Ing.)",
-    "descrip": "Praktická aplikace. Termíny konání: 15.01.2027 (přednáška 14:00 - 17:00) 22.01.2027 (přednáška 14:00 - 17:00) 29.01.2027 (přednáška 14:00 - 17:00) 05.02.2027 (přednáška 14:00 - 17:00) 08.02.2027 (videocvičení 11:00 - 12:30) 19.02.2027 (videocvičení 13:00 - 14:30) 05.03.2027 (přednáška 14:00 - 17:00) Vyučující: Mgr. Radka Mikulíková PŘIHLÁŠENÍ NA PA JE ZÁVAZNÉ S POVINNOU ÚČASTÍ, KTEROU STANOVUJE VY",
+    "descrip": "Praktická aplikace. Termíny konání: 15.01.2027 (přednáška 14:00 - 17:00) 22.01.2027 (přednáška 14:00 - 17:00) 29.01.2027 (přednáška 14:00 - 17:00) 05.02.2027 (přednáška 14:00 - 17:00) 08.02.2027 (videocvičení 11:00 - 12:30) 19.02.2027 (videocvičení 13:00 - 14:30) 05.03.2027 (přednáška 14:00 - 17:00) Vyučující: Mgr. Radka Mikulíková PŘIHLÁŠENÍ NA PA JE ZÁVAZNÉ S POVINNOU ÚČASTÍ, KTEROU STANOVUJE VYUČUJÍCÍ. Termíny praktické aplikace nesmí kolidovat s termíny výuky studijních předmětů, které má student ve svém rozvrhu. Přihlášení/Odhlášení do: 3 dny před konáním PA (do 12:00). Není určeno pro studenty, kteří mají tento předmět jako součást zaměření studia. Kód pro připojení k videocvičení má student k dispozici v Portálu studenta VŠEM nejpozději 24 hod. před zahájením první výuky.",
     "capacity": 30,
     "signinFrom": {
      "date": "2026-12-17",
@@ -778,7 +778,7 @@
      "date": "2027-03-05",
      "time": "17:00"
     },
-    "seenAt": "2026-12-15T15:00:25.270Z"
+    "seenAt": "2026-12-15T16:36:02.082Z"
    },
    {
     "id": 6914,
@@ -801,7 +801,7 @@
      "date": "2027-01-15",
      "time": "18:30"
     },
-    "seenAt": "2026-12-15T15:00:25.270Z"
+    "seenAt": "2026-12-15T16:36:02.082Z"
    },
    {
     "id": 6860,
@@ -824,12 +824,12 @@
      "date": "2027-01-16",
      "time": "15:00"
     },
-    "seenAt": "2026-12-15T15:00:25.270Z"
+    "seenAt": "2026-12-15T16:36:02.082Z"
    },
    {
     "id": 6917,
     "name": "Opakování ke státnicím (ing/LZ)",
-    "descrip": "Seminář Opakování ke státnicím s PhDr. Marcelou Palíškovou, Ph.D. mohou studenti magisterského programu využít v rámci přípravy na písemné a ústní závěrečné zkoušky. Seminář se bude týkat ZZK Lidské zdroje (zahájení studia od 10/2024), otázky 11 - 15. Realizace on-line prostřednictvím MS Teams, kdy kód pro přihlášení do týmu má student k dispozici v Portálu studenta VŠEM nejpozději v den konání ak",
+    "descrip": "Seminář Opakování ke státnicím s PhDr. Marcelou Palíškovou, Ph.D. mohou studenti magisterského programu využít v rámci přípravy na písemné a ústní závěrečné zkoušky. Seminář se bude týkat ZZK Lidské zdroje (zahájení studia od 10/2024), otázky 11 - 15. Realizace on-line prostřednictvím MS Teams, kdy kód pro přihlášení do týmu má student k dispozici v Portálu studenta VŠEM nejpozději v den konání akce.",
     "capacity": 199,
     "signinFrom": {
      "date": "2026-12-11",
@@ -847,12 +847,12 @@
      "date": "2027-01-16",
      "time": "14:30"
     },
-    "seenAt": "2026-12-15T15:00:25.270Z"
+    "seenAt": "2026-12-15T16:36:02.082Z"
    },
    {
     "id": 6918,
     "name": "Opakování ke státnicím (ing/LZ)",
-    "descrip": "Seminář Opakování ke státnicím s PhDr. Marcelou Palíškovou, Ph.D. mohou studenti magisterského programu využít v rámci přípravy na písemné a ústní závěrečné zkoušky. Seminář se bude týkat ZZK Lidské zdroje (zahájení studia od 10/2024), otázky 16 - 20. Realizace on-line prostřednictvím MS Teams, kdy kód pro přihlášení do týmu má student k dispozici v Portálu studenta VŠEM nejpozději v den konání ak",
+    "descrip": "Seminář Opakování ke státnicím s PhDr. Marcelou Palíškovou, Ph.D. mohou studenti magisterského programu využít v rámci přípravy na písemné a ústní závěrečné zkoušky. Seminář se bude týkat ZZK Lidské zdroje (zahájení studia od 10/2024), otázky 16 - 20. Realizace on-line prostřednictvím MS Teams, kdy kód pro přihlášení do týmu má student k dispozici v Portálu studenta VŠEM nejpozději v den konání akce.",
     "capacity": 199,
     "signinFrom": {
      "date": "2026-12-11",
@@ -870,7 +870,7 @@
      "date": "2027-01-16",
      "time": "16:30"
     },
-    "seenAt": "2026-12-15T15:00:25.270Z"
+    "seenAt": "2026-12-15T16:36:02.082Z"
    },
    {
     "id": 6877,
@@ -893,7 +893,7 @@
      "date": "2027-01-17",
      "time": "11:00"
     },
-    "seenAt": "2026-12-15T15:00:25.270Z"
+    "seenAt": "2026-12-15T16:36:02.082Z"
    },
    {
     "id": 6876,
@@ -916,12 +916,12 @@
      "date": "2027-01-17",
      "time": "12:30"
     },
-    "seenAt": "2026-12-15T15:00:25.270Z"
+    "seenAt": "2026-12-15T16:36:02.082Z"
    },
    {
     "id": null,
     "name": "Applied Artificial Intelligence in Business: Working with Claude",
-    "descrip": "Předmět v anglickém jazyce. Termíny konání: 19.01.2027 (přednáška 17:15 - 20:15) 02.02.2027 (online 17:15 - 20:15) 16.02.2027 (online 17:15 - 20:15) 02.03.2027 (online 17:15 - 20:15) 23.03.2027 (přednáška 17:15 - 20:15) Vyučující: Nathaniel Lukas Jonathan Berky, BBA Přihlášení na tento předmět je závazné s povinnou účastí, kterou stanovuje vyučující. Kód pro připojení k videocvičení má student k d",
+    "descrip": "Předmět v anglickém jazyce. Termíny konání: 19.01.2027 (přednáška 17:15 - 20:15) 02.02.2027 (online 17:15 - 20:15) 16.02.2027 (online 17:15 - 20:15) 02.03.2027 (online 17:15 - 20:15) 23.03.2027 (přednáška 17:15 - 20:15) Vyučující: Nathaniel Lukas Jonathan Berky, BBA Přihlášení na tento předmět je závazné s povinnou účastí, kterou stanovuje vyučující. Kód pro připojení k videocvičení má student k dispozici v Portálu studenta VŠEM nejpozději 24 hod. před zahájením první výuky.",
     "capacity": 40,
     "signinFrom": {
      "date": "2026-12-18",
@@ -939,7 +939,7 @@
      "date": "2027-03-23",
      "time": "20:15"
     },
-    "seenAt": "2026-12-15T15:00:25.270Z"
+    "seenAt": "2026-12-15T16:36:02.082Z"
    },
    {
     "id": null,
@@ -962,7 +962,7 @@
      "date": "2027-01-19",
      "time": "19:00"
     },
-    "seenAt": "2026-12-15T15:00:25.270Z"
+    "seenAt": "2026-12-15T15:50:40.696Z"
    },
    {
     "id": 6900,
@@ -1008,7 +1008,7 @@
      "date": "2027-02-26",
      "time": "17:00"
     },
-    "seenAt": "2026-12-15T15:00:25.270Z"
+    "seenAt": "2026-12-15T16:36:02.082Z"
    },
    {
     "id": 6878,
@@ -1031,12 +1031,12 @@
      "date": "2027-01-21",
      "time": "13:30"
     },
-    "seenAt": "2026-12-15T15:00:25.270Z"
+    "seenAt": "2026-12-15T16:36:02.082Z"
    },
    {
     "id": null,
     "name": "PA Správa sociálních sítí a videomaking (Bc./Ing.)",
-    "descrip": "Praktická aplikace. Termíny konání: 22.01.2027 (13:00 - 16:00) 29.01.2027 (13:00 - 16:00) 05.02.2027 (13:00 - 16:00) 12.02.2027 (13:00 - 16:00) Vyučující: Mgr. Tomáš Ajksner PŘIHLÁŠENÍ NA PA JE ZÁVAZNÉ S POVINNOU ÚČASTÍ, KTEROU STANOVUJE VYUČUJÍCÍ. Termíny praktické aplikace nesmí kolidovat s termíny výuky studijních předmětů, které má student ve svém rozvrhu. Přihlášení/Odhlášení do: 3 dny před k",
+    "descrip": "Praktická aplikace. Termíny konání: 22.01.2027 (13:00 - 16:00) 29.01.2027 (13:00 - 16:00) 05.02.2027 (13:00 - 16:00) 12.02.2027 (13:00 - 16:00) Vyučující: Mgr. Tomáš Ajksner PŘIHLÁŠENÍ NA PA JE ZÁVAZNÉ S POVINNOU ÚČASTÍ, KTEROU STANOVUJE VYUČUJÍCÍ. Termíny praktické aplikace nesmí kolidovat s termíny výuky studijních předmětů, které má student ve svém rozvrhu. Přihlášení/Odhlášení do: 3 dny před konáním PA (do 12:00). Konání prezenční formou v budově VŠEM.",
     "capacity": 24,
     "signinFrom": {
      "date": "2026-12-17",
@@ -1054,12 +1054,12 @@
      "date": "2027-02-12",
      "time": "16:00"
     },
-    "seenAt": "2026-12-15T15:00:25.270Z"
+    "seenAt": "2026-12-15T16:36:02.082Z"
    },
    {
     "id": null,
     "name": "PA Sociální práce v lidských zdrojích (Bc./Ing.)",
-    "descrip": "Praktická aplikace. Termíny konání: 22.01.2027 (14:00 - 17:00) 29.01.2027 (14:00 - 17:00) 05.02.2027 (14:00 - 17:00) 12.02.2027 (14:00 - 17:00) 19.02.2027 (14:00 - 17:00) Vyučující: Ing. Barbora Michálková, MBA PŘIHLÁŠENÍ NA PA JE ZÁVAZNÉ S POVINNOU ÚČASTÍ, KTEROU STANOVUJE VYUČUJÍCÍ. Termíny praktické aplikace nesmí kolidovat s termíny výuky studijních předmětů, které má student ve svém rozvrhu.",
+    "descrip": "Praktická aplikace. Termíny konání: 22.01.2027 (14:00 - 17:00) 29.01.2027 (14:00 - 17:00) 05.02.2027 (14:00 - 17:00) 12.02.2027 (14:00 - 17:00) 19.02.2027 (14:00 - 17:00) Vyučující: Ing. Barbora Michálková, MBA PŘIHLÁŠENÍ NA PA JE ZÁVAZNÉ S POVINNOU ÚČASTÍ, KTEROU STANOVUJE VYUČUJÍCÍ. Termíny praktické aplikace nesmí kolidovat s termíny výuky studijních předmětů, které má student ve svém rozvrhu. Přihlášení/Odhlášení do: 3 dny před konáním PA (do 12:00). Konání prezenční formou v budově VŠEM.",
     "capacity": 30,
     "signinFrom": {
      "date": "2026-12-17",
@@ -1077,12 +1077,12 @@
      "date": "2027-02-19",
      "time": "17:00"
     },
-    "seenAt": "2026-12-15T15:00:25.270Z"
+    "seenAt": "2026-12-15T16:36:02.082Z"
    },
    {
     "id": null,
     "name": "Lean Business Strategy",
-    "descrip": "Předmět v anglickém jazyce. Termíny konání: 16.01.2027 09:00 - 12:00 23.01.2027 09:00 - 12:00 30.01.2027 09:00 - 12:00 06.02.2027 09:00 - 12:00 13.02.2027 09:00 - 12:00 Vyučující: Ing. Paul Čejka, PhD, MSt, MRes, MBA. Přihlášení na tento předmět je závazné s povinnou účastí, kterou stanovuje vyučující. Realizace výuky on-line prostřednictvím MS Teams, kdy kód pro přihlášení do týmu má student k di",
+    "descrip": "Předmět v anglickém jazyce. Termíny konání: 16.01.2027 09:00 - 12:00 23.01.2027 09:00 - 12:00 30.01.2027 09:00 - 12:00 06.02.2027 09:00 - 12:00 13.02.2027 09:00 - 12:00 Vyučující: Ing. Paul Čejka, PhD, MSt, MRes, MBA. Přihlášení na tento předmět je závazné s povinnou účastí, kterou stanovuje vyučující. Realizace výuky on-line prostřednictvím MS Teams, kdy kód pro přihlášení do týmu má student k dispozici v Portálu studenta VŠEM nejpozději 24 hod. před zahájením první výuky.",
     "capacity": 50,
     "signinFrom": {
      "date": "2026-12-18",
@@ -1100,12 +1100,12 @@
      "date": "2027-02-13",
      "time": "12:00"
     },
-    "seenAt": "2026-12-15T15:00:25.270Z"
+    "seenAt": "2026-12-15T16:36:02.082Z"
    },
    {
     "id": null,
     "name": "PA Sociální služby (Bc./Ing.)",
-    "descrip": "Praktická aplikace. Termíny konání: 23.01.2027 (09:00 - 12:00) 07.02.2027 (13:00 - 16:00) 21.03.2027 (09:00 - 10:30) Vyučující: PhDr. Gabriela Ježková Petrů, Ph.D. PŘIHLÁŠENÍ NA PA JE ZÁVAZNÉ S POVINNOU ÚČASTÍ, KTEROU STANOVUJE VYUČUJÍCÍ. Termíny praktické aplikace nesmí kolidovat s termíny výuky studijních předmětů, které má student ve svém rozvrhu. Přihlášení/Odhlášení do: 3 dny před konáním PA",
+    "descrip": "Praktická aplikace. Termíny konání: 23.01.2027 (09:00 - 12:00) 07.02.2027 (13:00 - 16:00) 21.03.2027 (09:00 - 10:30) Vyučující: PhDr. Gabriela Ježková Petrů, Ph.D. PŘIHLÁŠENÍ NA PA JE ZÁVAZNÉ S POVINNOU ÚČASTÍ, KTEROU STANOVUJE VYUČUJÍCÍ. Termíny praktické aplikace nesmí kolidovat s termíny výuky studijních předmětů, které má student ve svém rozvrhu. Přihlášení/Odhlášení do: 3 dny před konáním PA (do 12:00). Není určeno pro studenty, kteří mají tento předmět jako součást zaměření studia. Realizace výuky on-line prostřednictvím MS Teams, kdy kód pro přihlášení do týmu má student k dispozici v Portálu studenta VŠEM nejpozději 24 hod. před zahájením první výuky.",
     "capacity": 30,
     "signinFrom": {
      "date": "2026-12-17",
@@ -1123,12 +1123,12 @@
      "date": "2027-03-21",
      "time": "10:30"
     },
-    "seenAt": "2026-12-15T15:00:25.270Z"
+    "seenAt": "2026-12-15T16:36:02.082Z"
    },
    {
     "id": null,
     "name": "PA Marketing na sociálních sítích (Bc./Ing.)",
-    "descrip": "Praktická aplikace. Termíny konání: 24.01.2027 (přednáška 9:00 - 12:00) 06.02.2027 (videocvičení 09:00 - 10:30) 07.02.2027 (přednáška 09:00 - 12:00) Vyučující: Mgr. David Matoušek, MBA PŘIHLÁŠENÍ NA PA JE ZÁVAZNÉ S POVINNOU ÚČASTÍ, KTEROU STANOVUJE VYUČUJÍCÍ. Termíny praktické aplikace nesmí kolidovat s termíny výuky studijních předmětů, které má student ve svém rozvrhu. Přihlášení/Odhlášení do: 3",
+    "descrip": "Praktická aplikace. Termíny konání: 24.01.2027 (přednáška 9:00 - 12:00) 06.02.2027 (videocvičení 09:00 - 10:30) 07.02.2027 (přednáška 09:00 - 12:00) Vyučující: Mgr. David Matoušek, MBA PŘIHLÁŠENÍ NA PA JE ZÁVAZNÉ S POVINNOU ÚČASTÍ, KTEROU STANOVUJE VYUČUJÍCÍ. Termíny praktické aplikace nesmí kolidovat s termíny výuky studijních předmětů, které má student ve svém rozvrhu. Přihlášení/Odhlášení do: 3 dny před konáním PA (do 12:00). Není určeno pro studenty, kteří mají tento předmět jako součást zaměření studia. Kód pro připojení k videocvičení má student k dispozici v Portálu studenta VŠEM nejpozději 24 hod. před zahájením první výuky.",
     "capacity": 30,
     "signinFrom": {
      "date": "2026-12-17",
@@ -1146,12 +1146,12 @@
      "date": "2027-02-07",
      "time": "12:00"
     },
-    "seenAt": "2026-12-15T15:00:25.270Z"
+    "seenAt": "2026-12-15T16:36:02.082Z"
    },
    {
     "id": null,
     "name": "PA Management a marketing služeb (Bc./Ing.)",
-    "descrip": "Praktická aplikace. Termíny konání: 24.01.2027 (13:00 - 16:00) 20.02.2027 (13:00 - 16:00) 14.03.2027 (15:00 - 16:30) Vyučující: Mgr. Kateřina Chvátalová, Ph.D. PŘIHLÁŠENÍ NA PA JE ZÁVAZNÉ S POVINNOU ÚČASTÍ, KTEROU STANOVUJE VYUČUJÍCÍ. Termíny praktické aplikace nesmí kolidovat s termíny výuky studijních předmětů, které má student ve svém rozvrhu. Přihlášení/Odhlášení do: 3 dny před konáním PA (do",
+    "descrip": "Praktická aplikace. Termíny konání: 24.01.2027 (13:00 - 16:00) 20.02.2027 (13:00 - 16:00) 14.03.2027 (15:00 - 16:30) Vyučující: Mgr. Kateřina Chvátalová, Ph.D. PŘIHLÁŠENÍ NA PA JE ZÁVAZNÉ S POVINNOU ÚČASTÍ, KTEROU STANOVUJE VYUČUJÍCÍ. Termíny praktické aplikace nesmí kolidovat s termíny výuky studijních předmětů, které má student ve svém rozvrhu. Přihlášení/Odhlášení do: 3 dny před konáním PA (do 12:00). Není určeno pro studenty, kteří mají tento předmět jako součást zaměření studia. Realizace výuky on-line prostřednictvím MS Teams, kdy kód pro přihlášení do týmu má student k dispozici v Portálu studenta VŠEM nejpozději 24 hod. před zahájením první výuky.",
     "capacity": 30,
     "signinFrom": {
      "date": "2026-12-17",
@@ -1169,12 +1169,12 @@
      "date": "2027-03-14",
      "time": "16:30"
     },
-    "seenAt": "2026-12-15T15:00:25.270Z"
+    "seenAt": "2026-12-15T16:36:02.082Z"
    },
    {
     "id": null,
     "name": "PA Marketing na instagramu (Bc./Ing.)",
-    "descrip": "Praktická aplikace. Termíny konání: 24.01.2027 (přednáška 14:00 - 17:00) 06.02.2027 (videocvičení 11:00 - 12:30) 07.02.2027 (přednáška 14:00 - 17:00) Vyučující: Mgr. David Matoušek, MBA PŘIHLÁŠENÍ NA PA JE ZÁVAZNÉ S POVINNOU ÚČASTÍ, KTEROU STANOVUJE VYUČUJÍCÍ. Termíny praktické aplikace nesmí kolidovat s termíny výuky studijních předmětů, které má student ve svém rozvrhu. Přihlášení/Odhlášení do:",
+    "descrip": "Praktická aplikace. Termíny konání: 24.01.2027 (přednáška 14:00 - 17:00) 06.02.2027 (videocvičení 11:00 - 12:30) 07.02.2027 (přednáška 14:00 - 17:00) Vyučující: Mgr. David Matoušek, MBA PŘIHLÁŠENÍ NA PA JE ZÁVAZNÉ S POVINNOU ÚČASTÍ, KTEROU STANOVUJE VYUČUJÍCÍ. Termíny praktické aplikace nesmí kolidovat s termíny výuky studijních předmětů, které má student ve svém rozvrhu. Přihlášení/Odhlášení do: 3 dny před konáním PA (do 12:00). Není určeno pro studenty, kteří mají tento předmět jako součást zaměření studia. Kód pro připojení k videocvičení má student k dispozici v Portálu studenta VŠEM nejpozději 24 hod. před zahájením první výuky.",
     "capacity": 30,
     "signinFrom": {
      "date": "2026-12-17",
@@ -1192,12 +1192,12 @@
      "date": "2027-02-07",
      "time": "17:00"
     },
-    "seenAt": "2026-12-15T15:00:25.270Z"
+    "seenAt": "2026-12-15T16:36:02.082Z"
    },
    {
     "id": null,
     "name": "PA Vědomá komunikace (Bc./Ing.)",
-    "descrip": "Praktická aplikace. Termíny konání: 01.02.2027 (17:30 - 19:30) 08.03.2027 (17:30 - 19:30) 05.04.2027 (17:30 - 19:30) 26.04.2027 (17:30 - 19:30) 17.05.2027 (17:30 - 19:30) Vyučující: Simona Babčáková PŘIHLÁŠENÍ NA PA JE ZÁVAZNÉ S POVINNOU ÚČASTÍ, KTEROU STANOVUJE VYUČUJÍCÍ. Termíny praktické aplikace nesmí kolidovat s termíny výuky studijních předmětů, které má student ve svém rozvrhu. Přihlášení/O",
+    "descrip": "Praktická aplikace. Termíny konání: 01.02.2027 (17:30 - 19:30) 08.03.2027 (17:30 - 19:30) 05.04.2027 (17:30 - 19:30) 26.04.2027 (17:30 - 19:30) 17.05.2027 (17:30 - 19:30) Vyučující: Simona Babčáková PŘIHLÁŠENÍ NA PA JE ZÁVAZNÉ S POVINNOU ÚČASTÍ, KTEROU STANOVUJE VYUČUJÍCÍ. Termíny praktické aplikace nesmí kolidovat s termíny výuky studijních předmětů, které má student ve svém rozvrhu. Přihlášení/Odhlášení do: 3 dny před konáním PA (do 12:00). Konání prezenční formou v budově VŠEM.",
     "capacity": 40,
     "signinFrom": {
      "date": "2026-12-17",
@@ -1215,7 +1215,7 @@
      "date": "2027-05-17",
      "time": "19:30"
     },
-    "seenAt": "2026-12-15T15:00:25.270Z"
+    "seenAt": "2026-12-15T16:36:02.082Z"
    },
    {
     "id": null,
@@ -1238,12 +1238,12 @@
      "date": "2027-03-03",
      "time": "12:00"
     },
-    "seenAt": "2026-12-15T15:00:25.270Z"
+    "seenAt": "2026-12-15T16:36:02.082Z"
    },
    {
     "id": null,
     "name": "PA Mentální hygiena (Bc./Ing.)",
-    "descrip": "Praktická aplikace. Termíny konání: 07.02.2027 (09:00 - 12:00) 21.02.2027 (09:00 - 12:00) 07.03.2027 (09:00 - 10:30) Vyučující: Mgr. Petra Kafková, MBA, MBE PŘIHLÁŠENÍ NA PA JE ZÁVAZNÉ S POVINNOU ÚČASTÍ, KTEROU STANOVUJE VYUČUJÍCÍ. Termíny praktické aplikace nesmí kolidovat s termíny výuky studijních předmětů, které má student ve svém rozvrhu. Přihlášení/Odhlášení do: 3 dny před konáním PA (do 12:",
+    "descrip": "Praktická aplikace. Termíny konání: 07.02.2027 (09:00 - 12:00) 21.02.2027 (09:00 - 12:00) 07.03.2027 (09:00 - 10:30) Vyučující: Mgr. Petra Kafková, MBA, MBE PŘIHLÁŠENÍ NA PA JE ZÁVAZNÉ S POVINNOU ÚČASTÍ, KTEROU STANOVUJE VYUČUJÍCÍ. Termíny praktické aplikace nesmí kolidovat s termíny výuky studijních předmětů, které má student ve svém rozvrhu. Přihlášení/Odhlášení do: 3 dny před konáním PA (do 12:00). Není určeno pro studenty, kteří mají tento předmět jako součást zaměření studia. Realizace výuky on-line prostřednictvím MS Teams, kdy kód pro přihlášení do týmu má student k dispozici v Portálu studenta VŠEM nejpozději 24 hod. před zahájením první výuky.",
     "capacity": 30,
     "signinFrom": {
      "date": "2026-12-17",
@@ -1261,12 +1261,12 @@
      "date": "2027-03-07",
      "time": "10:30"
     },
-    "seenAt": "2026-12-15T15:00:25.270Z"
+    "seenAt": "2026-12-15T16:36:02.082Z"
    },
    {
     "id": null,
     "name": "PA Rozvoj lidských zdrojů (Bc./Ing.)",
-    "descrip": "Praktická aplikace. Termíny konání: 07.02.2027 (09:00 - 12:00) 07.03.2027 (09:00 - 12:00) 21.03.2027 (11:00 - 12:30) Vyučující: Ing. Robin Čejka, Ph.D., MBA PŘIHLÁŠENÍ NA PA JE ZÁVAZNÉ S POVINNOU ÚČASTÍ, KTEROU STANOVUJE VYUČUJÍCÍ. Termíny praktické aplikace nesmí kolidovat s termíny výuky studijních předmětů, které má student ve svém rozvrhu. Přihlášení/Odhlášení do: 3 dny před konáním PA (do 12:",
+    "descrip": "Praktická aplikace. Termíny konání: 07.02.2027 (09:00 - 12:00) 07.03.2027 (09:00 - 12:00) 21.03.2027 (11:00 - 12:30) Vyučující: Ing. Robin Čejka, Ph.D., MBA PŘIHLÁŠENÍ NA PA JE ZÁVAZNÉ S POVINNOU ÚČASTÍ, KTEROU STANOVUJE VYUČUJÍCÍ. Termíny praktické aplikace nesmí kolidovat s termíny výuky studijních předmětů, které má student ve svém rozvrhu. Přihlášení/Odhlášení do: 3 dny před konáním PA (do 12:00). Není určeno pro studenty, kteří mají tento předmět jako součást zaměření studia. Realizace výuky on-line prostřednictvím MS Teams, kdy kód pro přihlášení do týmu má student k dispozici v Portálu studenta VŠEM nejpozději 24 hod. před zahájením první výuky.",
     "capacity": 20,
     "signinFrom": {
      "date": "2026-12-17",
@@ -1284,12 +1284,12 @@
      "date": "2027-03-21",
      "time": "12:30"
     },
-    "seenAt": "2026-12-15T15:00:25.270Z"
+    "seenAt": "2026-12-15T16:36:02.082Z"
    },
    {
     "id": null,
     "name": "PA Vzdělávání a rozvoj zaměstnanců (Bc./Ing.)",
-    "descrip": "Praktická aplikace. Termíny konání: 07.02.2027 (09:00 - 12:00) 20.02.2027 (13:00 - 16:00) 07.03.2027 (11:00 - 12:30) Vyučující: PhDr. Gabriela Ježková Petrů, Ph.D. PŘIHLÁŠENÍ NA PA JE ZÁVAZNÉ S POVINNOU ÚČASTÍ, KTEROU STANOVUJE VYUČUJÍCÍ. Termíny praktické aplikace nesmí kolidovat s termíny výuky studijních předmětů, které má student ve svém rozvrhu. Přihlášení/Odhlášení do: 3 dny před konáním PA",
+    "descrip": "Praktická aplikace. Termíny konání: 07.02.2027 (09:00 - 12:00) 20.02.2027 (13:00 - 16:00) 07.03.2027 (11:00 - 12:30) Vyučující: PhDr. Gabriela Ježková Petrů, Ph.D. PŘIHLÁŠENÍ NA PA JE ZÁVAZNÉ S POVINNOU ÚČASTÍ, KTEROU STANOVUJE VYUČUJÍCÍ. Termíny praktické aplikace nesmí kolidovat s termíny výuky studijních předmětů, které má student ve svém rozvrhu. Přihlášení/Odhlášení do: 3 dny před konáním PA (do 12:00). Není určeno pro studenty, kteří mají tento předmět jako součást zaměření studia. Realizace výuky on-line prostřednictvím MS Teams, kdy kód pro přihlášení do týmu má student k dispozici v Portálu studenta VŠEM nejpozději 24 hod. před zahájením první výuky.",
     "capacity": 30,
     "signinFrom": {
      "date": "2026-12-17",
@@ -1307,7 +1307,7 @@
      "date": "2027-03-07",
      "time": "12:30"
     },
-    "seenAt": "2026-12-15T15:00:25.270Z"
+    "seenAt": "2026-12-15T16:36:02.082Z"
    },
    {
     "id": 6874,
@@ -1330,7 +1330,7 @@
      "date": "2027-03-14",
      "time": "16:00"
     },
-    "seenAt": "2026-12-15T15:00:25.270Z"
+    "seenAt": "2026-12-15T16:36:02.082Z"
    },
    {
     "id": 6872,
@@ -1353,12 +1353,12 @@
      "date": "2027-03-13",
      "time": "12:00"
     },
-    "seenAt": "2026-12-15T15:00:25.270Z"
+    "seenAt": "2026-12-15T16:36:02.082Z"
    },
    {
     "id": null,
     "name": "PA Studentské kampaně v Sklik (Bc./Ing.)",
-    "descrip": "Praktická aplikace. Termíny konání: 19.02.2027 (10:00 - 11:30) 26.02.2027 (10:00 - 11:30) 05.03.2027 (10:00 - 11:30) 12.03.2027 (10:00 - 11:30) 19.03.2027 (10:00 - 11:30) 22.03.2027 (09:00 - 10:30) Vyučující: Specialista z S-klik PŘIHLÁŠENÍ NA PA JE ZÁVAZNÉ S POVINNOU ÚČASTÍ, KTEROU STANOVUJE VYUČUJÍCÍ. Termíny praktické aplikace nesmí kolidovat s termíny výuky studijních předmětů, které má studen",
+    "descrip": "Praktická aplikace. Termíny konání: 19.02.2027 (10:00 - 11:30) 26.02.2027 (10:00 - 11:30) 05.03.2027 (10:00 - 11:30) 12.03.2027 (10:00 - 11:30) 19.03.2027 (10:00 - 11:30) 22.03.2027 (09:00 - 10:30) Vyučující: Specialista z S-klik PŘIHLÁŠENÍ NA PA JE ZÁVAZNÉ S POVINNOU ÚČASTÍ, KTEROU STANOVUJE VYUČUJÍCÍ. Termíny praktické aplikace nesmí kolidovat s termíny výuky studijních předmětů, které má student ve svém rozvrhu. Přihlášení/Odhlášení do: 3 dny před konáním PA (do 12:00). Konání prezenční formou v budově VŠEM.",
     "capacity": 25,
     "signinFrom": {
      "date": "2026-12-17",
@@ -1376,12 +1376,12 @@
      "date": "2027-03-22",
      "time": "10:30"
     },
-    "seenAt": "2026-12-15T15:00:25.270Z"
+    "seenAt": "2026-12-15T16:36:02.082Z"
    },
    {
     "id": null,
     "name": "PA Kryptoměny (Bc./Ing.)",
-    "descrip": "Praktická aplikace. Termíny konání: 19.02.2027 (přednáška 14:00 - 17:00) 26.02.2027 (přednáška 14:00 - 17:00) 05.03.2027 (přednáška 14:00 - 17:00) 12.03.2027 (přednáška 14:00 - 17:00) 19.03.2027 (videocvičení 13:00 - 14:30) Vyučující: Ing. et Mgr. Václav Baroch, Ph.D. PŘIHLÁŠENÍ NA PA JE ZÁVAZNÉ S POVINNOU ÚČASTÍ, KTEROU STANOVUJE VYUČUJÍCÍ. Termíny praktické aplikace nesmí kolidovat s termíny výu",
+    "descrip": "Praktická aplikace. Termíny konání: 19.02.2027 (přednáška 14:00 - 17:00) 26.02.2027 (přednáška 14:00 - 17:00) 05.03.2027 (přednáška 14:00 - 17:00) 12.03.2027 (přednáška 14:00 - 17:00) 19.03.2027 (videocvičení 13:00 - 14:30) Vyučující: Ing. et Mgr. Václav Baroch, Ph.D. PŘIHLÁŠENÍ NA PA JE ZÁVAZNÉ S POVINNOU ÚČASTÍ, KTEROU STANOVUJE VYUČUJÍCÍ. Termíny praktické aplikace nesmí kolidovat s termíny výuky studijních předmětů, které má student ve svém rozvrhu. Přihlášení/Odhlášení do: 3 dny před konáním PA (do 12:00). Není určeno pro studenty, kteří mají tento předmět jako součást zaměření studia. Kód pro připojení k videocvičení má student k dispozici v Portálu studenta VŠEM nejpozději 24 hod. před zahájením první výuky.",
     "capacity": 30,
     "signinFrom": {
      "date": "2026-12-17",
@@ -1399,12 +1399,12 @@
      "date": "2027-03-19",
      "time": "14:30"
     },
-    "seenAt": "2026-12-15T15:00:25.270Z"
+    "seenAt": "2026-12-15T16:36:02.082Z"
    },
    {
     "id": null,
     "name": "PA Podnikatelský plán a startup (Bc./Ing.)",
-    "descrip": "Praktická aplikace. Termíny konání: 20.02.2027 (09:00 - 12:00) 06.03.2027 (13:00 - 16:00) 07.03.2027 (09:00 - 10:30) Vyučující: doc. Ing. Petra Taušl Procházková, Ph.D. PŘIHLÁŠENÍ NA PA JE ZÁVAZNÉ S POVINNOU ÚČASTÍ, KTEROU STANOVUJE VYUČUJÍCÍ. Termíny praktické aplikace nesmí kolidovat s termíny výuky studijních předmětů, které má student ve svém rozvrhu. Přihlášení/Odhlášení do: 3 dny před konání",
+    "descrip": "Praktická aplikace. Termíny konání: 20.02.2027 (09:00 - 12:00) 06.03.2027 (13:00 - 16:00) 07.03.2027 (09:00 - 10:30) Vyučující: doc. Ing. Petra Taušl Procházková, Ph.D. PŘIHLÁŠENÍ NA PA JE ZÁVAZNÉ S POVINNOU ÚČASTÍ, KTEROU STANOVUJE VYUČUJÍCÍ. Termíny praktické aplikace nesmí kolidovat s termíny výuky studijních předmětů, které má student ve svém rozvrhu. Přihlášení/Odhlášení do: 3 dny před konáním PA (do 12:00). Není určeno pro studenty, kteří mají tento předmět jako součást zaměření studia. Realizace výuky on-line prostřednictvím MS Teams, kdy kód pro přihlášení do týmu má student k dispozici v Portálu studenta VŠEM nejpozději 24 hod. před zahájením první výuky.",
     "capacity": 30,
     "signinFrom": {
      "date": "2026-12-17",
@@ -1422,12 +1422,12 @@
      "date": "2027-03-07",
      "time": "10:30"
     },
-    "seenAt": "2026-12-15T15:00:25.270Z"
+    "seenAt": "2026-12-15T16:36:02.082Z"
    },
    {
     "id": null,
     "name": "PA Zajištění lidských zdrojů (Bc./Ing.)",
-    "descrip": "Praktická aplikace. Termíny konání: 20.02.2027 (09:00 - 12:00) 06.03.2027 (09:00 - 12:00) 07.03.2027 (09:00 - 10:30) Vyučující: PhDr. Gabriela Ježková Petrů, Ph.D. PŘIHLÁŠENÍ NA PA JE ZÁVAZNÉ S POVINNOU ÚČASTÍ, KTEROU STANOVUJE VYUČUJÍCÍ. Termíny praktické aplikace nesmí kolidovat s termíny výuky studijních předmětů, které má student ve svém rozvrhu. Přihlášení/Odhlášení do: 3 dny před konáním PA",
+    "descrip": "Praktická aplikace. Termíny konání: 20.02.2027 (09:00 - 12:00) 06.03.2027 (09:00 - 12:00) 07.03.2027 (09:00 - 10:30) Vyučující: PhDr. Gabriela Ježková Petrů, Ph.D. PŘIHLÁŠENÍ NA PA JE ZÁVAZNÉ S POVINNOU ÚČASTÍ, KTEROU STANOVUJE VYUČUJÍCÍ. Termíny praktické aplikace nesmí kolidovat s termíny výuky studijních předmětů, které má student ve svém rozvrhu. Přihlášení/Odhlášení do: 3 dny před konáním PA (do 12:00). Není určeno pro studenty, kteří mají tento předmět jako součást zaměření studia. Realizace výuky on-line prostřednictvím MS Teams, kdy kód pro přihlášení do týmu má student k dispozici v Portálu studenta VŠEM nejpozději 24 hod. před zahájením první výuky.",
     "capacity": 30,
     "signinFrom": {
      "date": "2026-12-17",
@@ -1445,7 +1445,7 @@
      "date": "2027-03-07",
      "time": "10:30"
     },
-    "seenAt": "2026-12-15T15:00:25.270Z"
+    "seenAt": "2026-12-15T16:36:02.082Z"
    },
    {
     "id": 6873,
@@ -1468,7 +1468,7 @@
      "date": "2027-03-21",
      "time": "20:00"
     },
-    "seenAt": "2026-12-15T15:00:25.270Z"
+    "seenAt": "2026-12-15T16:36:02.082Z"
    },
    {
     "id": 6866,
@@ -1491,12 +1491,12 @@
      "date": "2027-02-26",
      "time": "15:00"
     },
-    "seenAt": "2026-12-15T15:00:25.270Z"
+    "seenAt": "2026-12-15T16:36:02.082Z"
    },
    {
     "id": null,
     "name": "PA Marketing inovací na webu (Bc./Ing.)",
-    "descrip": "Praktická aplikace. Termíny konání: 07.03.2027 (09:00 - 12:00) 07.03.2027 (13:00 - 16:00) 20.03.2027 (09:00 - 10:30) Vyučující: Ing. Olga Kutnohorská, Ph.D. PŘIHLÁŠENÍ NA PA JE ZÁVAZNÉ S POVINNOU ÚČASTÍ, KTEROU STANOVUJE VYUČUJÍCÍ. Termíny praktické aplikace nesmí kolidovat s termíny výuky studijních předmětů, které má student ve svém rozvrhu. Přihlášení/Odhlášení do: 3 dny před konáním PA (do 12:",
+    "descrip": "Praktická aplikace. Termíny konání: 07.03.2027 (09:00 - 12:00) 07.03.2027 (13:00 - 16:00) 20.03.2027 (09:00 - 10:30) Vyučující: Ing. Olga Kutnohorská, Ph.D. PŘIHLÁŠENÍ NA PA JE ZÁVAZNÉ S POVINNOU ÚČASTÍ, KTEROU STANOVUJE VYUČUJÍCÍ. Termíny praktické aplikace nesmí kolidovat s termíny výuky studijních předmětů, které má student ve svém rozvrhu. Přihlášení/Odhlášení do: 3 dny před konáním PA (do 12:00). Není určeno pro studenty, kteří mají tento předmět jako součást zaměření studia. Realizace výuky on-line prostřednictvím MS Teams, kdy kód pro přihlášení do týmu má student k dispozici v Portálu studenta VŠEM nejpozději 24 hod. před zahájením první výuky.",
     "capacity": 30,
     "signinFrom": {
      "date": "2026-12-17",
@@ -1514,7 +1514,7 @@
      "date": "2027-03-20",
      "time": "10:30"
     },
-    "seenAt": "2026-12-15T15:00:25.270Z"
+    "seenAt": "2026-12-15T16:36:02.082Z"
    },
    {
     "id": 6867,
@@ -1537,7 +1537,7 @@
      "date": "2027-03-21",
      "time": "15:00"
     },
-    "seenAt": "2026-12-15T15:00:25.270Z"
+    "seenAt": "2026-12-15T16:36:02.082Z"
    },
    {
     "id": null,
@@ -1560,7 +1560,7 @@
      "date": "2027-04-06",
      "time": "20:30"
     },
-    "seenAt": "2026-12-15T15:00:25.270Z"
+    "seenAt": "2026-12-15T16:36:02.082Z"
    },
    {
     "id": 6846,
@@ -1606,13 +1606,13 @@
      "date": "2027-04-26",
      "time": "15:00"
     },
-    "seenAt": "2026-12-15T15:00:25.270Z"
+    "seenAt": "2026-12-15T16:36:02.082Z"
    }
   ]
  },
  "stats": {
-  "at": "2026-12-15T15:00:24.269Z",
-  "online": 3,
+  "at": "2026-12-15T16:36:04.253Z",
+  "online": 2,
   "students": 3,
   "installs": 4
  }
