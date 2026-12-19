@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-19T18:51:30.434Z",
+ "updatedAt": "2026-12-19T19:51:45.428Z",
  "harmo": {
   "fetchedAt": "2026-12-19T18:51:29.123Z",
   "rows": [
@@ -98,7 +98,7 @@
   ]
  },
  "sis": {
-  "fetchedAt": "2026-12-19T18:51:23.498Z",
+  "fetchedAt": "2026-12-19T19:51:38.615Z",
   "rows": [
    {
     "id": null,
@@ -121,13 +121,13 @@
      "date": "2027-06-03",
      "time": "20:30"
     },
-    "seenAt": "2026-12-19T18:51:23.498Z"
+    "seenAt": "2026-12-19T19:51:38.615Z"
    },
    {
     "id": null,
     "name": "Bakalářský projekt",
     "descrip": "",
-    "capacity": -27,
+    "capacity": -28,
     "signinFrom": {
      "date": "2026-11-14",
      "time": "21:00"
@@ -144,7 +144,7 @@
      "date": "2026-12-24",
      "time": "20:00"
     },
-    "seenAt": "2026-12-19T18:51:23.498Z"
+    "seenAt": "2026-12-19T19:51:38.615Z"
    },
    {
     "id": null,
@@ -167,13 +167,13 @@
      "date": "2027-06-15",
      "time": "20:30"
     },
-    "seenAt": "2026-12-19T18:51:23.498Z"
+    "seenAt": "2026-12-19T19:51:38.615Z"
    },
    {
     "id": null,
     "name": "Bakalářský projekt",
     "descrip": "",
-    "capacity": -16,
+    "capacity": -19,
     "signinFrom": {
      "date": "2026-11-23",
      "time": "20:05"
@@ -190,7 +190,7 @@
      "date": "2026-12-31",
      "time": "22:00"
     },
-    "seenAt": "2026-12-19T18:51:23.498Z"
+    "seenAt": "2026-12-19T19:51:38.615Z"
    },
    {
     "id": null,
@@ -213,7 +213,7 @@
      "date": "2027-05-17",
      "time": "20:30"
     },
-    "seenAt": "2026-12-19T18:51:23.498Z"
+    "seenAt": "2026-12-19T19:51:38.615Z"
    },
    {
     "id": null,
@@ -236,7 +236,7 @@
      "date": "2027-06-02",
      "time": "20:30"
     },
-    "seenAt": "2026-12-19T18:51:23.498Z"
+    "seenAt": "2026-12-19T19:51:38.615Z"
    },
    {
     "id": null,
@@ -282,7 +282,7 @@
      "date": "2027-01-05",
      "time": "19:30"
     },
-    "seenAt": "2026-12-19T18:51:23.498Z"
+    "seenAt": "2026-12-19T19:51:38.615Z"
    },
    {
     "id": 6911,
@@ -305,13 +305,13 @@
      "date": "2027-01-06",
      "time": "20:00"
     },
-    "seenAt": "2026-12-19T18:51:23.498Z"
+    "seenAt": "2026-12-19T19:51:38.615Z"
    },
    {
     "id": 6879,
     "name": "PA Daně a daňová politika (Bc./Ing.)",
     "descrip": "Praktická aplikace. Termíny konání: 07.01.2027 (přednáška 09:00 - 12:00) 14.01.2027 (přednáška 09:00 - 12:00) 21.01.2027 (přednáška 09:00 - 12:00) 28.01.2027 (videocvičení 09:00 - 10:30) Vyučující: Ing. David Mareš, M.B.A., Ph.D. PŘIHLÁŠENÍ NA PA JE ZÁVAZNÉ S POVINNOU ÚČASTÍ, KTEROU STANOVUJE VYUČUJÍCÍ. Termíny praktické aplikace nesmí kolidovat s termíny výuky studijních předmětů, které má student ve svém rozvrhu. Přihlášení/Odhlášení do: 3 dny před konáním PA (do 12:00). Není určeno pro studenty, kteří mají tento předmět jako součást zaměření studia. Kód pro připojení k videocvičení má student k dispozici v Portálu studenta VŠEM nejpozději 24 hod. před zahájením první výuky.",
-    "capacity": 24,
+    "capacity": 25,
     "signinFrom": {
      "date": "2026-12-17",
      "time": "10:00"
@@ -328,7 +328,7 @@
      "date": "2027-01-28",
      "time": "10:30"
     },
-    "seenAt": "2026-12-19T18:51:23.498Z"
+    "seenAt": "2026-12-19T19:51:38.615Z"
    },
    {
     "id": 6904,
@@ -351,7 +351,7 @@
      "date": "2027-02-12",
      "time": "12:00"
     },
-    "seenAt": "2026-12-19T18:51:23.498Z"
+    "seenAt": "2026-12-19T19:51:38.615Z"
    },
    {
     "id": 6892,
@@ -374,7 +374,7 @@
      "date": "2027-02-20",
      "time": "16:00"
     },
-    "seenAt": "2026-12-19T18:51:23.498Z"
+    "seenAt": "2026-12-19T19:51:38.615Z"
    },
    {
     "id": 6891,
@@ -397,7 +397,7 @@
      "date": "2027-02-06",
      "time": "16:30"
     },
-    "seenAt": "2026-12-19T18:51:23.498Z"
+    "seenAt": "2026-12-19T19:51:38.615Z"
    },
    {
     "id": 6886,
@@ -420,7 +420,7 @@
      "date": "2027-02-13",
      "time": "12:00"
     },
-    "seenAt": "2026-12-19T18:51:23.498Z"
+    "seenAt": "2026-12-19T19:51:38.615Z"
    },
    {
     "id": 6893,
@@ -443,7 +443,7 @@
      "date": "2027-02-07",
      "time": "12:00"
     },
-    "seenAt": "2026-12-19T18:51:23.498Z"
+    "seenAt": "2026-12-19T19:51:38.615Z"
    },
    {
     "id": null,
@@ -466,7 +466,7 @@
      "date": "2027-02-06",
      "time": "12:00"
     },
-    "seenAt": "2026-12-19T18:51:23.498Z"
+    "seenAt": "2026-12-19T19:51:38.615Z"
    },
    {
     "id": 6887,
@@ -489,7 +489,7 @@
      "date": "2027-02-07",
      "time": "12:00"
     },
-    "seenAt": "2026-12-19T18:51:23.498Z"
+    "seenAt": "2026-12-19T19:51:38.615Z"
    },
    {
     "id": null,
@@ -512,7 +512,7 @@
      "date": "2027-02-21",
      "time": "17:00"
     },
-    "seenAt": "2026-12-19T18:51:23.498Z"
+    "seenAt": "2026-12-19T19:51:38.615Z"
    },
    {
     "id": 6916,
@@ -535,7 +535,7 @@
      "date": "2027-01-12",
      "time": "19:30"
     },
-    "seenAt": "2026-12-19T18:51:23.498Z"
+    "seenAt": "2026-12-19T19:51:38.615Z"
    },
    {
     "id": 6912,
@@ -558,7 +558,7 @@
      "date": "2027-01-12",
      "time": "20:00"
     },
-    "seenAt": "2026-12-19T18:51:23.498Z"
+    "seenAt": "2026-12-19T19:51:38.615Z"
    },
    {
     "id": 6913,
@@ -581,7 +581,7 @@
      "date": "2027-01-13",
      "time": "20:00"
     },
-    "seenAt": "2026-12-19T18:51:23.498Z"
+    "seenAt": "2026-12-19T19:51:38.615Z"
    },
    {
     "id": 6902,
@@ -604,7 +604,7 @@
      "date": "2027-02-24",
      "time": "14:30"
     },
-    "seenAt": "2026-12-19T18:51:23.498Z"
+    "seenAt": "2026-12-19T19:51:38.615Z"
    },
    {
     "id": 6903,
@@ -627,7 +627,7 @@
      "date": "2027-02-24",
      "time": "16:30"
     },
-    "seenAt": "2026-12-19T18:51:23.498Z"
+    "seenAt": "2026-12-19T19:51:38.615Z"
    },
    {
     "id": null,
@@ -673,7 +673,7 @@
      "date": "2027-02-12",
      "time": "12:00"
     },
-    "seenAt": "2026-12-19T18:51:23.498Z"
+    "seenAt": "2026-12-19T19:51:38.615Z"
    },
    {
     "id": 6901,
@@ -696,7 +696,7 @@
      "date": "2027-03-05",
      "time": "17:00"
     },
-    "seenAt": "2026-12-19T18:51:23.498Z"
+    "seenAt": "2026-12-19T19:51:38.615Z"
    },
    {
     "id": 6914,
@@ -719,7 +719,7 @@
      "date": "2027-01-15",
      "time": "18:30"
     },
-    "seenAt": "2026-12-19T18:51:23.498Z"
+    "seenAt": "2026-12-19T19:51:38.615Z"
    },
    {
     "id": 6919,
@@ -742,7 +742,7 @@
      "date": "2027-02-13",
      "time": "12:00"
     },
-    "seenAt": "2026-12-19T18:51:23.498Z"
+    "seenAt": "2026-12-19T19:51:38.615Z"
    },
    {
     "id": null,
@@ -788,7 +788,7 @@
      "date": "2027-01-16",
      "time": "15:00"
     },
-    "seenAt": "2026-12-19T18:51:23.498Z"
+    "seenAt": "2026-12-19T19:51:38.615Z"
    },
    {
     "id": 6917,
@@ -811,7 +811,7 @@
      "date": "2027-01-16",
      "time": "14:30"
     },
-    "seenAt": "2026-12-19T18:51:23.498Z"
+    "seenAt": "2026-12-19T19:51:38.615Z"
    },
    {
     "id": 6918,
@@ -834,7 +834,7 @@
      "date": "2027-01-16",
      "time": "16:30"
     },
-    "seenAt": "2026-12-19T18:51:23.498Z"
+    "seenAt": "2026-12-19T19:51:38.615Z"
    },
    {
     "id": 6877,
@@ -857,7 +857,7 @@
      "date": "2027-01-17",
      "time": "11:00"
     },
-    "seenAt": "2026-12-19T18:51:23.498Z"
+    "seenAt": "2026-12-19T19:51:38.615Z"
    },
    {
     "id": 6876,
@@ -880,7 +880,7 @@
      "date": "2027-01-17",
      "time": "12:30"
     },
-    "seenAt": "2026-12-19T18:51:23.498Z"
+    "seenAt": "2026-12-19T19:51:38.615Z"
    },
    {
     "id": 6920,
@@ -903,7 +903,7 @@
      "date": "2027-03-23",
      "time": "20:15"
     },
-    "seenAt": "2026-12-19T18:51:23.498Z"
+    "seenAt": "2026-12-19T19:51:38.615Z"
    },
    {
     "id": 6921,
@@ -926,7 +926,7 @@
      "date": "2027-02-26",
      "time": "17:00"
     },
-    "seenAt": "2026-12-19T18:51:23.498Z"
+    "seenAt": "2026-12-19T19:51:38.615Z"
    },
    {
     "id": 6878,
@@ -949,7 +949,7 @@
      "date": "2027-01-21",
      "time": "13:30"
     },
-    "seenAt": "2026-12-19T18:51:23.498Z"
+    "seenAt": "2026-12-19T19:51:38.615Z"
    },
    {
     "id": 6905,
@@ -972,7 +972,7 @@
      "date": "2027-02-12",
      "time": "16:00"
     },
-    "seenAt": "2026-12-19T18:51:23.498Z"
+    "seenAt": "2026-12-19T19:51:38.615Z"
    },
    {
     "id": 6898,
@@ -995,7 +995,7 @@
      "date": "2027-02-19",
      "time": "17:00"
     },
-    "seenAt": "2026-12-19T18:51:23.498Z"
+    "seenAt": "2026-12-19T19:51:38.615Z"
    },
    {
     "id": 6881,
@@ -1018,7 +1018,7 @@
      "date": "2027-03-21",
      "time": "10:30"
     },
-    "seenAt": "2026-12-19T18:51:23.498Z"
+    "seenAt": "2026-12-19T19:51:38.615Z"
    },
    {
     "id": 6864,
@@ -1041,7 +1041,7 @@
      "date": "2027-02-07",
      "time": "12:00"
     },
-    "seenAt": "2026-12-19T18:51:23.498Z"
+    "seenAt": "2026-12-19T19:51:38.615Z"
    },
    {
     "id": 6885,
@@ -1064,7 +1064,7 @@
      "date": "2027-03-14",
      "time": "16:30"
     },
-    "seenAt": "2026-12-19T18:51:23.498Z"
+    "seenAt": "2026-12-19T19:51:38.615Z"
    },
    {
     "id": null,
@@ -1087,7 +1087,7 @@
      "date": "2027-02-07",
      "time": "17:00"
     },
-    "seenAt": "2026-12-19T18:51:23.498Z"
+    "seenAt": "2026-12-19T19:51:38.615Z"
    },
    {
     "id": 6899,
@@ -1110,7 +1110,7 @@
      "date": "2027-05-17",
      "time": "19:30"
     },
-    "seenAt": "2026-12-19T18:51:23.498Z"
+    "seenAt": "2026-12-19T19:51:38.615Z"
    },
    {
     "id": 6922,
@@ -1133,7 +1133,7 @@
      "date": "2027-03-03",
      "time": "12:00"
     },
-    "seenAt": "2026-12-19T18:51:23.498Z"
+    "seenAt": "2026-12-19T19:51:38.615Z"
    },
    {
     "id": null,
@@ -1156,7 +1156,7 @@
      "date": "2027-03-07",
      "time": "10:30"
     },
-    "seenAt": "2026-12-19T18:51:23.498Z"
+    "seenAt": "2026-12-19T19:51:38.615Z"
    },
    {
     "id": 6882,
@@ -1179,13 +1179,13 @@
      "date": "2027-03-21",
      "time": "12:30"
     },
-    "seenAt": "2026-12-19T18:51:23.498Z"
+    "seenAt": "2026-12-19T19:51:38.615Z"
    },
    {
     "id": 6883,
     "name": "PA Vzdělávání a rozvoj zaměstnanců (Bc./Ing.)",
     "descrip": "Praktická aplikace. Termíny konání: 07.02.2027 (09:00 - 12:00) 20.02.2027 (13:00 - 16:00) 07.03.2027 (11:00 - 12:30) Vyučující: PhDr. Gabriela Ježková Petrů, Ph.D. PŘIHLÁŠENÍ NA PA JE ZÁVAZNÉ S POVINNOU ÚČASTÍ, KTEROU STANOVUJE VYUČUJÍCÍ. Termíny praktické aplikace nesmí kolidovat s termíny výuky studijních předmětů, které má student ve svém rozvrhu. Přihlášení/Odhlášení do: 3 dny před konáním PA (do 12:00). Není určeno pro studenty, kteří mají tento předmět jako součást zaměření studia. Realizace výuky on-line prostřednictvím MS Teams, kdy kód pro přihlášení do týmu má student k dispozici v Portálu studenta VŠEM nejpozději 24 hod. před zahájením první výuky.",
-    "capacity": 11,
+    "capacity": 9,
     "signinFrom": {
      "date": "2026-12-17",
      "time": "10:00"
@@ -1202,7 +1202,7 @@
      "date": "2027-03-07",
      "time": "12:30"
     },
-    "seenAt": "2026-12-19T18:51:23.498Z"
+    "seenAt": "2026-12-19T19:51:38.615Z"
    },
    {
     "id": 6874,
@@ -1225,7 +1225,7 @@
      "date": "2027-03-14",
      "time": "16:00"
     },
-    "seenAt": "2026-12-19T18:51:23.498Z"
+    "seenAt": "2026-12-19T19:51:38.615Z"
    },
    {
     "id": 6880,
@@ -1248,7 +1248,7 @@
      "date": "2027-03-19",
      "time": "14:30"
     },
-    "seenAt": "2026-12-19T18:51:23.498Z"
+    "seenAt": "2026-12-19T19:51:38.615Z"
    },
    {
     "id": 6872,
@@ -1271,7 +1271,7 @@
      "date": "2027-03-13",
      "time": "12:00"
     },
-    "seenAt": "2026-12-19T18:51:23.498Z"
+    "seenAt": "2026-12-19T19:51:38.615Z"
    },
    {
     "id": 6906,
@@ -1294,7 +1294,7 @@
      "date": "2027-03-22",
      "time": "10:30"
     },
-    "seenAt": "2026-12-19T18:51:23.498Z"
+    "seenAt": "2026-12-19T19:51:38.615Z"
    },
    {
     "id": null,
@@ -1317,13 +1317,13 @@
      "date": "2027-03-07",
      "time": "10:30"
     },
-    "seenAt": "2026-12-19T18:51:23.498Z"
+    "seenAt": "2026-12-19T19:51:38.615Z"
    },
    {
     "id": 6884,
     "name": "PA Zajištění lidských zdrojů (Bc./Ing.)",
     "descrip": "Praktická aplikace. Termíny konání: 20.02.2027 (09:00 - 12:00) 06.03.2027 (09:00 - 12:00) 07.03.2027 (09:00 - 10:30) Vyučující: PhDr. Gabriela Ježková Petrů, Ph.D. PŘIHLÁŠENÍ NA PA JE ZÁVAZNÉ S POVINNOU ÚČASTÍ, KTEROU STANOVUJE VYUČUJÍCÍ. Termíny praktické aplikace nesmí kolidovat s termíny výuky studijních předmětů, které má student ve svém rozvrhu. Přihlášení/Odhlášení do: 3 dny před konáním PA (do 12:00). Není určeno pro studenty, kteří mají tento předmět jako součást zaměření studia. Realizace výuky on-line prostřednictvím MS Teams, kdy kód pro přihlášení do týmu má student k dispozici v Portálu studenta VŠEM nejpozději 24 hod. před zahájením první výuky.",
-    "capacity": 14,
+    "capacity": 15,
     "signinFrom": {
      "date": "2026-12-17",
      "time": "10:00"
@@ -1340,7 +1340,7 @@
      "date": "2027-03-07",
      "time": "10:30"
     },
-    "seenAt": "2026-12-19T18:51:23.498Z"
+    "seenAt": "2026-12-19T19:51:38.615Z"
    },
    {
     "id": 6873,
@@ -1363,13 +1363,13 @@
      "date": "2027-03-21",
      "time": "20:00"
     },
-    "seenAt": "2026-12-19T18:51:23.498Z"
+    "seenAt": "2026-12-19T19:51:38.615Z"
    },
    {
     "id": 6923,
     "name": "Psychology of emotions",
     "descrip": "Předmět v anglickém jazyce. Termíny konání: 25.02.2027 13:00 - 16:00 02.03.2027 13:00 - 16:00 04.03.2027 13:00 - 16:00 09.03.2027 13:00 - 16:00 16.03.2027 13:00 - 16:00 Vyučující: Mgr. Barbora Kučerová Přihlášení na tento předmět je závazné s povinnou účastí, kterou stanovuje vyučující. Realizace výuky on-line prostřednictvím MS Teams, kdy kód pro přihlášení do týmu má student k dispozici v Portálu studenta VŠEM nejpozději 24 hod. před zahájením první výuky.",
-    "capacity": 14,
+    "capacity": 13,
     "signinFrom": {
      "date": "2026-12-18",
      "time": "10:00"
@@ -1386,7 +1386,7 @@
      "date": "2027-03-16",
      "time": "16:00"
     },
-    "seenAt": "2026-12-19T18:51:23.498Z"
+    "seenAt": "2026-12-19T19:51:38.615Z"
    },
    {
     "id": 6866,
@@ -1409,13 +1409,13 @@
      "date": "2027-02-26",
      "time": "15:00"
     },
-    "seenAt": "2026-12-19T18:51:23.498Z"
+    "seenAt": "2026-12-19T19:51:38.615Z"
    },
    {
     "id": 6888,
     "name": "PA Marketing inovací na webu (Bc./Ing.)",
     "descrip": "Praktická aplikace. Termíny konání: 07.03.2027 (09:00 - 12:00) 07.03.2027 (13:00 - 16:00) 20.03.2027 (09:00 - 10:30) Vyučující: Ing. Olga Kutnohorská, Ph.D. PŘIHLÁŠENÍ NA PA JE ZÁVAZNÉ S POVINNOU ÚČASTÍ, KTEROU STANOVUJE VYUČUJÍCÍ. Termíny praktické aplikace nesmí kolidovat s termíny výuky studijních předmětů, které má student ve svém rozvrhu. Přihlášení/Odhlášení do: 3 dny před konáním PA (do 12:00). Není určeno pro studenty, kteří mají tento předmět jako součást zaměření studia. Realizace výuky on-line prostřednictvím MS Teams, kdy kód pro přihlášení do týmu má student k dispozici v Portálu studenta VŠEM nejpozději 24 hod. před zahájením první výuky.",
-    "capacity": 5,
+    "capacity": 4,
     "signinFrom": {
      "date": "2026-12-17",
      "time": "10:00"
@@ -1432,7 +1432,7 @@
      "date": "2027-03-20",
      "time": "10:30"
     },
-    "seenAt": "2026-12-19T18:51:23.498Z"
+    "seenAt": "2026-12-19T19:51:38.615Z"
    },
    {
     "id": 6867,
@@ -1455,7 +1455,7 @@
      "date": "2027-03-21",
      "time": "15:00"
     },
-    "seenAt": "2026-12-19T18:51:23.498Z"
+    "seenAt": "2026-12-19T19:51:38.615Z"
    },
    {
     "id": null,
@@ -1478,7 +1478,7 @@
      "date": "2027-04-06",
      "time": "20:30"
     },
-    "seenAt": "2026-12-19T18:51:23.498Z"
+    "seenAt": "2026-12-19T19:51:38.615Z"
    },
    {
     "id": 6868,
@@ -1501,12 +1501,12 @@
      "date": "2027-04-26",
      "time": "15:00"
     },
-    "seenAt": "2026-12-19T18:51:23.498Z"
+    "seenAt": "2026-12-19T19:51:38.615Z"
    }
   ]
  },
  "stats": {
-  "at": "2026-12-19T18:51:30.434Z",
+  "at": "2026-12-19T19:51:45.428Z",
   "online": 2,
   "students": 3,
   "installs": 4
