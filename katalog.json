@@ -1,8 +1,8 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-24T22:39:43.675Z",
+ "updatedAt": "2026-12-25T01:59:12.985Z",
  "harmo": {
-  "fetchedAt": "2026-12-24T19:56:49.222Z",
+  "fetchedAt": "2026-12-25T01:59:12.153Z",
   "rows": [
    {
     "key": "2027-01-12|17:00|setkani se studenty vsem",
@@ -1598,8 +1598,8 @@
   ]
  },
  "stats": {
-  "at": "2026-12-24T22:39:43.675Z",
-  "online": 3,
+  "at": "2026-12-25T01:59:12.985Z",
+  "online": 2,
   "students": 3,
   "installs": 5
  }
